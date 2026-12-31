@@ -74,6 +74,9 @@ RUN git clone --depth 1 --branch "${DOVI_TOOL_REF}" https://github.com/quietvoid
        fi \
     && git -C dovi_tool rev-parse HEAD > /tmp/dovi_tool.commit
 
+ENV CARGO_NET_RETRY=5 \
+    CARGO_HTTP_MULTIPLEXING=false
+
 WORKDIR /src/dovi_tool
 RUN set -eu; \
     case "${TARGETARCH}" in \
@@ -83,13 +86,13 @@ RUN set -eu; \
     esac; \
     mkdir -p /out/bin /out/meta; \
     if [ "${BUILDARCH}" = "${TARGETARCH}" ]; then \
-      cargo build --release --locked --no-default-features --features internal-font; \
+      for attempt in 1 2 3; do cargo build --release --locked --no-default-features --features internal-font && break || sleep 5; done; \
       install -m 0755 "target/release/dovi_tool" /out/bin/dovi_tool; \
     else \
       rustup target add "${RUST_TRIPLE}"; \
       LINKER_VAR="CARGO_TARGET_$(echo "${RUST_TRIPLE}" | tr 'a-z-' 'A-Z_')_LINKER"; \
       export "${LINKER_VAR}=${LINKER}"; \
-      cargo build --release --locked --target "${RUST_TRIPLE}" --no-default-features --features internal-font; \
+      for attempt in 1 2 3; do cargo build --release --locked --target "${RUST_TRIPLE}" --no-default-features --features internal-font && break || sleep 5; done; \
       install -m 0755 "target/${RUST_TRIPLE}/release/dovi_tool" /out/bin/dovi_tool; \
     fi; \
     cp /tmp/dovi_tool.commit /out/meta/dovi_tool.commit
