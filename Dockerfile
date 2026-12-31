@@ -28,7 +28,7 @@ ARG BDINFO_COMMIT
 WORKDIR /src
 RUN git clone --depth 1 --branch "${BDINFO_REF}" https://github.com/UniqProject/BDInfo.git vendor/BDInfo \
     && if [ -n "${BDINFO_COMMIT}" ]; then \
-         git -C vendor/BDInfo fetch --depth 1 origin "${BDINFO_COMMIT}" \
+         (git -C vendor/BDInfo fetch --depth 1 origin "${BDINFO_COMMIT}" || git -C vendor/BDInfo fetch --unshallow) \
          && git -C vendor/BDInfo checkout "${BDINFO_COMMIT}"; \
        fi \
     && git -C vendor/BDInfo rev-parse HEAD > /tmp/bdinfo.commit
@@ -69,7 +69,7 @@ RUN set -eu; \
 WORKDIR /src
 RUN git clone --depth 1 --branch "${DOVI_TOOL_REF}" https://github.com/quietvoid/dovi_tool.git dovi_tool \
     && if [ -n "${DOVI_TOOL_COMMIT}" ]; then \
-         git -C dovi_tool fetch --depth 1 origin "${DOVI_TOOL_COMMIT}" \
+         (git -C dovi_tool fetch --depth 1 origin "${DOVI_TOOL_COMMIT}" || git -C dovi_tool fetch --unshallow) \
          && git -C dovi_tool checkout "${DOVI_TOOL_COMMIT}"; \
        fi \
     && git -C dovi_tool rev-parse HEAD > /tmp/dovi_tool.commit
@@ -126,13 +126,13 @@ RUN set -eu; \
 WORKDIR /src
 RUN set -eu; \
     git clone --depth 1 --branch "${ZENLIB_REF}" https://github.com/MediaArea/ZenLib.git ZenLib; \
-    if [ -n "${ZENLIB_COMMIT}" ]; then git -C ZenLib fetch --depth 1 origin "${ZENLIB_COMMIT}" && git -C ZenLib checkout "${ZENLIB_COMMIT}"; fi; \
+    if [ -n "${ZENLIB_COMMIT}" ]; then (git -C ZenLib fetch --depth 1 origin "${ZENLIB_COMMIT}" || git -C ZenLib fetch --unshallow) && git -C ZenLib checkout "${ZENLIB_COMMIT}"; fi; \
     git -C ZenLib rev-parse HEAD > /tmp/zenlib.commit; \
     git clone --depth 1 --branch "${MEDIAINFOLIB_REF}" https://github.com/MediaArea/MediaInfoLib.git MediaInfoLib; \
-    if [ -n "${MEDIAINFOLIB_COMMIT}" ]; then git -C MediaInfoLib fetch --depth 1 origin "${MEDIAINFOLIB_COMMIT}" && git -C MediaInfoLib checkout "${MEDIAINFOLIB_COMMIT}"; fi; \
+    if [ -n "${MEDIAINFOLIB_COMMIT}" ]; then (git -C MediaInfoLib fetch --depth 1 origin "${MEDIAINFOLIB_COMMIT}" || git -C MediaInfoLib fetch --unshallow) && git -C MediaInfoLib checkout "${MEDIAINFOLIB_COMMIT}"; fi; \
     git -C MediaInfoLib rev-parse HEAD > /tmp/mediainfolib.commit; \
     git clone --depth 1 --branch "${MEDIAINFO_REF}" https://github.com/MediaArea/MediaInfo.git MediaInfo; \
-    if [ -n "${MEDIAINFO_COMMIT}" ]; then git -C MediaInfo fetch --depth 1 origin "${MEDIAINFO_COMMIT}" && git -C MediaInfo checkout "${MEDIAINFO_COMMIT}"; fi; \
+    if [ -n "${MEDIAINFO_COMMIT}" ]; then (git -C MediaInfo fetch --depth 1 origin "${MEDIAINFO_COMMIT}" || git -C MediaInfo fetch --unshallow) && git -C MediaInfo checkout "${MEDIAINFO_COMMIT}"; fi; \
     git -C MediaInfo rev-parse HEAD > /tmp/mediainfo.commit
 
 RUN set -eu; \
@@ -187,7 +187,7 @@ RUN set -eu; \
 WORKDIR /src
 RUN git clone --depth 1 --branch "${FFMPEG_REF}" https://github.com/FFmpeg/FFmpeg.git ffmpeg \
     && if [ -n "${FFMPEG_COMMIT}" ]; then \
-         git -C ffmpeg fetch --depth 1 origin "${FFMPEG_COMMIT}" \
+         (git -C ffmpeg fetch --depth 1 origin "${FFMPEG_COMMIT}" || git -C ffmpeg fetch --unshallow) \
          && git -C ffmpeg checkout "${FFMPEG_COMMIT}"; \
        fi \
     && git -C ffmpeg rev-parse HEAD > /tmp/ffmpeg.commit

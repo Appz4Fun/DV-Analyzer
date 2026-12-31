@@ -13,13 +13,19 @@ from pathlib import Path
 
 def _capture(cmd: list[str]) -> str:
     proc = subprocess.run(cmd, capture_output=True, text=True, check=True)
-    text = (proc.stdout or proc.stderr).strip()
-    return text
+    return (proc.stdout or proc.stderr).strip()
 
 
 def _parse_version_line(output: str) -> str:
     lines = [line.strip() for line in output.splitlines() if line.strip()]
     return lines[0] if lines else ""
+
+
+def _parse_ffmpeg_version(first_line: str) -> str:
+    parts = first_line.split()
+    if len(parts) >= 3 and parts[0].lower() in {"ffmpeg", "ffprobe"} and parts[1].lower() == "version":
+        return parts[2]
+    return first_line
 
 
 def main() -> None:
@@ -31,9 +37,9 @@ def main() -> None:
         if "MediaInfoLib" in line:
             mediainfolib_ver = line.split("v")[-1].strip() if "v" in line else line
 
-    ffprobe_out = _capture(["ffprobe", "-version"])
-    ffmpeg_out = _capture(["ffmpeg", "-version"])
-    dovi_out = _capture(["dovi_tool", "--version"])
+    ffprobe_line = _parse_version_line(_capture(["ffprobe", "-version"]))
+    ffmpeg_line = _parse_version_line(_capture(["ffmpeg", "-version"]))
+    dovi_line = _parse_version_line(_capture(["dovi_tool", "--version"]))
     bdinfo_out = _capture(["bdinfo-cli", "--version"])
 
     manifest = {
@@ -49,47 +55,47 @@ def main() -> None:
             "bdinfo": {
                 "version": bdinfo_out.replace("BDInfo ", "").strip(),
                 "version_raw": bdinfo_out,
-                "repo": "https://github.com/UniqProject/BDInfo",
+                "repo": "UniqProject/BDInfo",
                 "branch": os.environ.get("BDINFO_REF", "dev"),
                 "commit": os.environ.get("BDINFO_COMMIT", "unknown"),
             },
             "mediainfo": {
                 "version": mediainfolib_ver or mediainfo_ver,
                 "version_raw": mediainfo_out,
-                "repo": "https://github.com/MediaArea/MediaInfo",
+                "repo": "MediaArea/MediaInfo",
                 "branch": os.environ.get("MEDIAINFO_REF", "master"),
                 "commit": os.environ.get("MEDIAINFO_COMMIT", "unknown"),
             },
             "mediainfolib": {
                 "version": mediainfolib_ver or mediainfo_ver,
-                "repo": "https://github.com/MediaArea/MediaInfoLib",
+                "repo": "MediaArea/MediaInfoLib",
                 "branch": os.environ.get("MEDIAINFOLIB_REF", "master"),
                 "commit": os.environ.get("MEDIAINFOLIB_COMMIT", "unknown"),
             },
             "zenlib": {
                 "version": os.environ.get("ZENLIB_VERSION", ""),
-                "repo": "https://github.com/MediaArea/ZenLib",
+                "repo": "MediaArea/ZenLib",
                 "branch": os.environ.get("ZENLIB_REF", "master"),
                 "commit": os.environ.get("ZENLIB_COMMIT", "unknown"),
             },
             "ffmpeg": {
-                "version": _parse_version_line(ffmpeg_out),
-                "version_raw": _parse_version_line(ffmpeg_out),
-                "repo": "https://github.com/FFmpeg/FFmpeg",
+                "version": _parse_ffmpeg_version(ffmpeg_line),
+                "version_raw": ffmpeg_line,
+                "repo": "FFmpeg/FFmpeg",
                 "branch": os.environ.get("FFMPEG_REF", "master"),
                 "commit": os.environ.get("FFMPEG_COMMIT", "unknown"),
             },
             "ffprobe": {
-                "version": _parse_version_line(ffprobe_out),
-                "version_raw": _parse_version_line(ffprobe_out),
-                "repo": "https://github.com/FFmpeg/FFmpeg",
+                "version": _parse_ffmpeg_version(ffprobe_line),
+                "version_raw": ffprobe_line,
+                "repo": "FFmpeg/FFmpeg",
                 "branch": os.environ.get("FFMPEG_REF", "master"),
                 "commit": os.environ.get("FFMPEG_COMMIT", "unknown"),
             },
             "dovi_tool": {
-                "version": _parse_version_line(dovi_out),
-                "version_raw": _parse_version_line(dovi_out),
-                "repo": "https://github.com/quietvoid/dovi_tool",
+                "version": dovi_line,
+                "version_raw": dovi_line,
+                "repo": "quietvoid/dovi_tool",
                 "branch": os.environ.get("DOVI_TOOL_REF", "main"),
                 "commit": os.environ.get("DOVI_TOOL_COMMIT", "unknown"),
             },

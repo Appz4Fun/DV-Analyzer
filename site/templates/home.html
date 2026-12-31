@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block main %}
+<article class="content content-wide">
+  <section class="hero">
+    <div>
+      <p class="eyebrow">{{ page.meta.eyebrow }}</p>
+      <h1>{{ page.meta.headline }}<br><span>{{ page.meta.headline_accent }}</span></h1>
+      <p class="lede">{{ page.meta.lede }}</p>
+      <div class="actions">
+        <a class="button primary" href="usage.html">Quick start &amp; CLI</a>
+        <a class="button" href="samples.html">Downloadable samples</a>
+        <a class="button" href="changelog.html">Nightly changelog</a>
+      </div>
+      <ul class="facts">
+        {% for fact in page.meta.facts %}<li>{{ fact }}</li>{% endfor %}
+      </ul>
+    </div>
+    <figure class="readout" aria-label="Example DV-Analyzer evidence scan summary">
+      <figcaption>dv-analyze analyze dv-p7-fel-sample.iso --verify-residuals</figcaption>
+<pre><span class="v">    Image</span> xbmc4lyfe/dv-analyzer:{{ latest_tag }}
+<span class="v">   BDInfo</span> 0.8.0.1 · HEVC 2160p + FEL 1080p
+<span class="v">MediaInfo</span> 26.12 · BL+FEL+RPU · TrueHD Atmos
+<span class="v">  FFprobe</span> hevc + thd_atmos + thd71 + eac3
+<span class="v">dovi_tool</span> 24 FEL / 0 MEL · RPU SHA verified
+<span class="r">Residuals</span> 24 / 24 non-neutral (1920×1080 EL)
+<span class="v">Subtitles</span> PGS (eng/fra/jpn) · SRT (eng/fra/deu)
+<span class="m">   Bundle</span> evidence.json · 7 exact git commits</pre>
+    </figure>
+  </section>
+  <div class="prose">
+{{ page.body | safe }}
+  </div>
+</article>
+{% endblock %}

@@ -1,0 +1,19 @@
+// Serves the built DV-Analyzer documentation site & sample assets on Cloudflare.
+// workers.dev and preview URLs stay off so all traffic serves on dv-analyzer.xbmc4lyfe.com.
+{
+  "name": "dv-analyzer-docs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "dv-analyzer.xbmc4lyfe.com",
+      "custom_domain": true
+    }
+  ],
+  "assets": {
+    "directory": "../_site",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

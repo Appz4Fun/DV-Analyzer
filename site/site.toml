@@ -1,0 +1,25 @@
+# Site settings for DV-Analyzer (Appz4Fun Oxide Chrome Cyan theme).
+
+[site]
+name = "DV-Analyzer"
+name_head = "DV-"
+name_tail = "Analyzer"
+crate = "dv_analyzer"
+tagline = "bleeding-edge multi-arch Dolby Vision & Blu-ray analyzer"
+status = "nightly"
+repo = "https://github.com/Appz4Fun/DV-Analyzer"
+docker_repo = "https://hub.docker.com/r/xbmc4lyfe/dv-analyzer"
+branch = "main"
+base_url = "https://dv-analyzer.xbmc4lyfe.com/"
+
+[[nav]]
+title = "Overview"
+pages = ["index", "usage", "tools"]
+
+[[nav]]
+title = "Samples"
+pages = ["samples", "sample-dv-p7-fel", "sample-dv-p7-mel", "sample-dv-p5"]
+
+[[nav]]
+title = "Reference"
+pages = ["schema", "changelog", "about"]

@@ -3,10 +3,30 @@ name: Build and Push Nightly Multi-Arch Image
 on:
   push:
     branches: [main]
+    paths:
+      - "Dockerfile"
+      - "bdinfo-cli/**"
+      - "scripts/dv_analyze.py"
+      - "scripts/generate_manifest.py"
+      - ".dockerignore"
   schedule:
     # Run nightly at 06:00 UTC
     - cron: "0 6 * * *"
   workflow_dispatch:
+    inputs:
+      build_date:
+        description: "UTC build date (YYYY-MM-DD); defaults to today"
+        required: false
+        default: ""
+      cutoff_iso:
+        description: "Optional ISO-8601 UTC commit cutoff for historical backfills"
+        required: false
+        default: ""
+      update_nightly_tag:
+        description: "Also update rolling :nightly tag"
+        type: boolean
+        required: false
+        default: true
 
 concurrency:
   group: build-nightly-${{ github.ref }}
@@ -17,47 +37,53 @@ jobs:
     runs-on: [self-hosted, home-linux-docker-builder]
     timeout-minutes: 90
     permissions:
-      contents: read
+      contents: write
 
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: true
 
-      - name: Resolve upstream HEAD commits and tags
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Resolve upstream commits and image tags
         id: meta
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          INPUT_BUILD_DATE: ${{ inputs.build_date }}
+          INPUT_CUTOFF_ISO: ${{ inputs.cutoff_iso }}
+          INPUT_UPDATE_NIGHTLY: ${{ inputs.update_nightly_tag }}
         shell: bash
         run: |
           set -euo pipefail
-          ls_commit() {
-            git ls-remote "$1" "$2" | awk '{print $1}' | head -n 1
-          }
-          BDINFO_COMMIT="$(ls_commit https://github.com/UniqProject/BDInfo.git refs/heads/dev)"
-          ZENLIB_COMMIT="$(ls_commit https://github.com/MediaArea/ZenLib.git refs/heads/master)"
-          MEDIAINFOLIB_COMMIT="$(ls_commit https://github.com/MediaArea/MediaInfoLib.git refs/heads/master)"
-          MEDIAINFO_COMMIT="$(ls_commit https://github.com/MediaArea/MediaInfo.git refs/heads/master)"
-          FFMPEG_COMMIT="$(ls_commit https://github.com/FFmpeg/FFmpeg.git refs/heads/master)"
-          DOVI_TOOL_COMMIT="$(ls_commit https://github.com/quietvoid/dovi_tool.git refs/heads/main)"
-          DATE_TAG="$(date -u +%Y-%m-%d)-nightly"
-          BUILD_DATE="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          python3 scripts/resolve_upstream.py \
+            --build-date "${INPUT_BUILD_DATE}" \
+            --cutoff-iso "${INPUT_CUTOFF_ISO}" \
+            --github-output "$GITHUB_OUTPUT"
 
-          {
-            echo "bdinfo_commit=$BDINFO_COMMIT"
-            echo "zenlib_commit=$ZENLIB_COMMIT"
-            echo "mediainfolib_commit=$MEDIAINFOLIB_COMMIT"
-            echo "mediainfo_commit=$MEDIAINFO_COMMIT"
-            echo "ffmpeg_commit=$FFMPEG_COMMIT"
-            echo "dovi_tool_commit=$DOVI_TOOL_COMMIT"
-            echo "date_tag=$DATE_TAG"
-            echo "build_date=$BUILD_DATE"
-          } >> "$GITHUB_OUTPUT"
-
-          echo "Building nightly tag $DATE_TAG"
-          echo "BDInfo@dev: $BDINFO_COMMIT"
-          echo "ZenLib@master: $ZENLIB_COMMIT"
-          echo "MediaInfoLib@master: $MEDIAINFOLIB_COMMIT"
-          echo "MediaInfo@master: $MEDIAINFO_COMMIT"
-          echo "FFmpeg@master: $FFMPEG_COMMIT"
-          echo "dovi_tool@main: $DOVI_TOOL_COMMIT"
+          BUILD_DATE_VAL="$(grep '^build_date=' "$GITHUB_OUTPUT" | tail -n 1 | cut -d= -f2-)"
+          DATE_TAG="${BUILD_DATE_VAL}-nightly"
+          UPDATE_NIGHTLY="${INPUT_UPDATE_NIGHTLY:-true}"
+          if [ "$UPDATE_NIGHTLY" = "true" ]; then
+            {
+              echo "tags<<EOF"
+              echo "${{ secrets.DOCKERHUB_USERNAME }}/dv-analyzer:${DATE_TAG}"
+              echo "${{ secrets.DOCKERHUB_USERNAME }}/dv-analyzer:nightly"
+              echo "EOF"
+            } >> "$GITHUB_OUTPUT"
+          else
+            {
+              echo "tags<<EOF"
+              echo "${{ secrets.DOCKERHUB_USERNAME }}/dv-analyzer:${DATE_TAG}"
+              echo "EOF"
+            } >> "$GITHUB_OUTPUT"
+          fi
+          echo "update_nightly_resolved=${UPDATE_NIGHTLY}" >> "$GITHUB_OUTPUT"
 
       - name: Set up QEMU
         uses: docker/setup-qemu-action@v3
@@ -92,9 +118,7 @@ jobs:
           push: true
           provenance: false
           sbom: false
-          tags: |
-            ${{ secrets.DOCKERHUB_USERNAME }}/dv-analyzer:${{ steps.meta.outputs.date_tag }}
-            ${{ secrets.DOCKERHUB_USERNAME }}/dv-analyzer:nightly
+          tags: ${{ steps.meta.outputs.tags }}
           build-args: |
             BDINFO_REF=dev
             BDINFO_COMMIT=${{ steps.meta.outputs.bdinfo_commit }}
@@ -110,7 +134,7 @@ jobs:
             DOVI_TOOL_COMMIT=${{ steps.meta.outputs.dovi_tool_commit }}
             IMAGE_NAME=${{ secrets.DOCKERHUB_USERNAME }}/dv-analyzer
             IMAGE_TAG=${{ steps.meta.outputs.date_tag }}
-            BUILD_DATE=${{ steps.meta.outputs.build_date }}
+            BUILD_DATE=${{ steps.meta.outputs.build_timestamp }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
@@ -126,3 +150,72 @@ jobs:
             echo "=== Testing $plat ==="
             docker run --rm --platform "$plat" "$IMAGE" selftest
           done
+          docker run --rm "$IMAGE" manifest > "$RUNNER_TEMP/manifest.json"
+
+      - name: Update AI changelog via Claude Opus 5.6 (medium)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/update_changelog.py \
+            --changelog site/data/changelog.json \
+            --manifest "$RUNNER_TEMP/manifest.json" \
+            --build-date "${{ steps.meta.outputs.build_date }}" \
+            --cutoff-iso "${{ steps.meta.outputs.cutoff_iso }}" \
+            --image-tag "${{ steps.meta.outputs.date_tag }}" \
+            --image-digest "${{ steps.build.outputs.digest }}" \
+            --updated-nightly-tag "${{ steps.meta.outputs.update_nightly_resolved }}" \
+            --repo-commit "${{ github.sha }}"
+
+      - name: Build and verify docs site with updated changelog
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/site-venv"
+          "$RUNNER_TEMP/site-venv/bin/pip" install --quiet -r site/requirements.txt
+          "$RUNNER_TEMP/site-venv/bin/python" site/build.py --out _site
+          "$RUNNER_TEMP/site-venv/bin/python" site/check.py _site
+
+      - name: Commit updated changelog to main
+        if: github.ref == 'refs/heads/main'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/changelog.json
+          if git diff --cached --quiet; then
+            echo "No changelog changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(changelog): record ${{ steps.meta.outputs.build_date }} nightly build [skip ci]"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 3
+          done
+          echo "Failed to push changelog update after 3 attempts" >&2
+          exit 1
+
+      - name: Set up Node.js for Cloudflare deploy
+        if: github.ref == 'refs/heads/main' && secrets.CLOUDFLARE_API_TOKEN != ''
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Deploy docs site to Cloudflare
+        if: github.ref == 'refs/heads/main'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: "false"
+        shell: bash
+        run: |
+          if [ -z "${CLOUDFLARE_API_TOKEN:-}" ]; then
+            echo "::notice::CLOUDFLARE_API_TOKEN is not set; built the site and updated changelog.json without deploying."
+            exit 0
+          fi
+          npx --yes wrangler@4.173.1 deploy --config site/wrangler.jsonc
