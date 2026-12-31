@@ -1,0 +1,128 @@
+name: Build and Push Nightly Multi-Arch Image
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Run nightly at 06:00 UTC
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: build-nightly-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-and-push:
+    runs-on: [self-hosted, home-linux-docker-builder]
+    timeout-minutes: 90
+    permissions:
+      contents: read
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Resolve upstream HEAD commits and tags
+        id: meta
+        shell: bash
+        run: |
+          set -euo pipefail
+          ls_commit() {
+            git ls-remote "$1" "$2" | awk '{print $1}' | head -n 1
+          }
+          BDINFO_COMMIT="$(ls_commit https://github.com/UniqProject/BDInfo.git refs/heads/dev)"
+          ZENLIB_COMMIT="$(ls_commit https://github.com/MediaArea/ZenLib.git refs/heads/master)"
+          MEDIAINFOLIB_COMMIT="$(ls_commit https://github.com/MediaArea/MediaInfoLib.git refs/heads/master)"
+          MEDIAINFO_COMMIT="$(ls_commit https://github.com/MediaArea/MediaInfo.git refs/heads/master)"
+          FFMPEG_COMMIT="$(ls_commit https://github.com/FFmpeg/FFmpeg.git refs/heads/master)"
+          DOVI_TOOL_COMMIT="$(ls_commit https://github.com/quietvoid/dovi_tool.git refs/heads/main)"
+          DATE_TAG="$(date -u +%Y-%m-%d)-nightly"
+          BUILD_DATE="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+
+          {
+            echo "bdinfo_commit=$BDINFO_COMMIT"
+            echo "zenlib_commit=$ZENLIB_COMMIT"
+            echo "mediainfolib_commit=$MEDIAINFOLIB_COMMIT"
+            echo "mediainfo_commit=$MEDIAINFO_COMMIT"
+            echo "ffmpeg_commit=$FFMPEG_COMMIT"
+            echo "dovi_tool_commit=$DOVI_TOOL_COMMIT"
+            echo "date_tag=$DATE_TAG"
+            echo "build_date=$BUILD_DATE"
+          } >> "$GITHUB_OUTPUT"
+
+          echo "Building nightly tag $DATE_TAG"
+          echo "BDInfo@dev: $BDINFO_COMMIT"
+          echo "ZenLib@master: $ZENLIB_COMMIT"
+          echo "MediaInfoLib@master: $MEDIAINFOLIB_COMMIT"
+          echo "MediaInfo@master: $MEDIAINFO_COMMIT"
+          echo "FFmpeg@master: $FFMPEG_COMMIT"
+          echo "dovi_tool@main: $DOVI_TOOL_COMMIT"
+
+      - name: Set up QEMU
+        uses: docker/setup-qemu-action@v3
+
+      - name: Check runner BuildKit config
+        id: buildkit
+        shell: bash
+        run: |
+          if [ -f /etc/buildkit/buildkitd.toml ]; then
+            echo "config=/etc/buildkit/buildkitd.toml" >> "$GITHUB_OUTPUT"
+          else
+            echo "config=" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+        with:
+          config: ${{ steps.buildkit.outputs.config }}
+
+      - name: Log in to Docker Hub
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+
+      - name: Build and push multi-arch image
+        id: build
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          platforms: linux/amd64,linux/arm64
+          push: true
+          provenance: false
+          sbom: false
+          tags: |
+            ${{ secrets.DOCKERHUB_USERNAME }}/dv-analyzer:${{ steps.meta.outputs.date_tag }}
+            ${{ secrets.DOCKERHUB_USERNAME }}/dv-analyzer:nightly
+          build-args: |
+            BDINFO_REF=dev
+            BDINFO_COMMIT=${{ steps.meta.outputs.bdinfo_commit }}
+            ZENLIB_REF=master
+            ZENLIB_COMMIT=${{ steps.meta.outputs.zenlib_commit }}
+            MEDIAINFOLIB_REF=master
+            MEDIAINFOLIB_COMMIT=${{ steps.meta.outputs.mediainfolib_commit }}
+            MEDIAINFO_REF=master
+            MEDIAINFO_COMMIT=${{ steps.meta.outputs.mediainfo_commit }}
+            FFMPEG_REF=master
+            FFMPEG_COMMIT=${{ steps.meta.outputs.ffmpeg_commit }}
+            DOVI_TOOL_REF=main
+            DOVI_TOOL_COMMIT=${{ steps.meta.outputs.dovi_tool_commit }}
+            IMAGE_NAME=${{ secrets.DOCKERHUB_USERNAME }}/dv-analyzer
+            IMAGE_TAG=${{ steps.meta.outputs.date_tag }}
+            BUILD_DATE=${{ steps.meta.outputs.build_date }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: Verify pushed dual-arch manifests and selftest
+        shell: bash
+        run: |
+          set -euo pipefail
+          IMAGE="${{ secrets.DOCKERHUB_USERNAME }}/dv-analyzer:${{ steps.meta.outputs.date_tag }}"
+          echo "Image: $IMAGE"
+          echo "Digest: ${{ steps.build.outputs.digest }}"
+          docker buildx imagetools inspect "$IMAGE"
+          for plat in linux/amd64 linux/arm64; do
+            echo "=== Testing $plat ==="
+            docker run --rm --platform "$plat" "$IMAGE" selftest
+          done

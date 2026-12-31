@@ -1,0 +1,12 @@
+.git
+.github
+vendor
+*.iso
+*.mkv
+*.m2ts
+*.hevc
+*.bin
+out
+dist
+__pycache__
+.DS_Store
