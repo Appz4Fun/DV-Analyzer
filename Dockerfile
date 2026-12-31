@@ -59,11 +59,16 @@ ARG TARGETARCH
 ARG DOVI_TOOL_REF
 ARG DOVI_TOOL_COMMIT
 
+ENV CARGO_NET_RETRY=5 \
+    CARGO_HTTP_MULTIPLEXING=false
+
 RUN set -eu; \
     if [ "${BUILDARCH}" != "${TARGETARCH}" ]; then \
       apt-get update && apt-get install -y --no-install-recommends \
         $([ "${TARGETARCH}" = "arm64" ] && echo "gcc-aarch64-linux-gnu libc6-dev-arm64-cross" || echo "gcc-x86-64-linux-gnu libc6-dev-amd64-cross") \
       && rm -rf /var/lib/apt/lists/*; \
+      RUST_TRIPLE="$([ "${TARGETARCH}" = "arm64" ] && echo "aarch64-unknown-linux-gnu" || echo "x86_64-unknown-linux-gnu")"; \
+      rustup target add "${RUST_TRIPLE}"; \
     fi
 
 WORKDIR /src
@@ -74,11 +79,10 @@ RUN git clone --depth 1 --branch "${DOVI_TOOL_REF}" https://github.com/quietvoid
        fi \
     && git -C dovi_tool rev-parse HEAD > /tmp/dovi_tool.commit
 
-ENV CARGO_NET_RETRY=5 \
-    CARGO_HTTP_MULTIPLEXING=false
-
 WORKDIR /src/dovi_tool
-RUN set -eu; \
+RUN --mount=type=cache,id=cargo-reg-${TARGETARCH},target=/usr/local/cargo/registry \
+    --mount=type=cache,id=cargo-git-${TARGETARCH},target=/usr/local/cargo/git \
+    set -eu; \
     case "${TARGETARCH}" in \
       amd64) RUST_TRIPLE="x86_64-unknown-linux-gnu"; LINKER="x86_64-linux-gnu-gcc" ;; \
       arm64) RUST_TRIPLE="aarch64-unknown-linux-gnu"; LINKER="aarch64-linux-gnu-gcc" ;; \
@@ -89,7 +93,6 @@ RUN set -eu; \
       for attempt in 1 2 3; do cargo build --release --locked --no-default-features --features internal-font && break || sleep 5; done; \
       install -m 0755 "target/release/dovi_tool" /out/bin/dovi_tool; \
     else \
-      rustup target add "${RUST_TRIPLE}"; \
       LINKER_VAR="CARGO_TARGET_$(echo "${RUST_TRIPLE}" | tr 'a-z-' 'A-Z_')_LINKER"; \
       export "${LINKER_VAR}=${LINKER}"; \
       for attempt in 1 2 3; do cargo build --release --locked --target "${RUST_TRIPLE}" --no-default-features --features internal-font && break || sleep 5; done; \
