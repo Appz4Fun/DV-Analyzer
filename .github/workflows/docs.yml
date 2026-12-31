@@ -47,7 +47,7 @@ jobs:
           "$RUNNER_TEMP/site-venv/bin/python" site/check.py _site
 
       - uses: actions/setup-node@v4
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && secrets.CLOUDFLARE_API_TOKEN != ''
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
           node-version: "22"
 
