@@ -2,6 +2,880 @@
   "schema_version": 1,
   "entries": [
     {
+      "build_date": "2026-12-30",
+      "built_at": "2026-12-30T06:00:00Z",
+      "cutoff_iso": "2026-12-30T06:00:00Z",
+      "image_tag": "2026-12-30-nightly",
+      "updated_nightly_tag": false,
+      "image_digest": "sha256:479fffe55e5f000531853b024709fa04928916c7de2c9de6a581d47511d374ef",
+      "repo_commit": "f3da6855d61b8d1455dcc342ef132bf5244f1d9e",
+      "tools": {
+        "bdinfo": {
+          "version": "0.8.0.1",
+          "version_raw": "BDInfo 0.8.0.1",
+          "repo": "UniqProject/BDInfo",
+          "branch": "dev",
+          "commit": "c27439014d11262c4202062954b3702666671f74"
+        },
+        "mediainfo": {
+          "version": "26.12",
+          "version_raw": "MediaInfo Command line, \nMediaInfoLib - v26.12",
+          "repo": "MediaArea/MediaInfo",
+          "branch": "master",
+          "commit": "e0ccfec27981e982d8e34313f087eaec71bf39e7"
+        },
+        "mediainfolib": {
+          "version": "26.12",
+          "repo": "MediaArea/MediaInfoLib",
+          "branch": "master",
+          "commit": "d59a6d91b3fb21cf45f16d0e3b880bff6d16e2e6"
+        },
+        "zenlib": {
+          "version": "0.4.42",
+          "repo": "MediaArea/ZenLib",
+          "branch": "master",
+          "commit": "53240460123cd7ad04b9376aae7ab3e9ff9e1a04"
+        },
+        "ffmpeg": {
+          "version": "git-2026-12-30-8249ce4",
+          "version_raw": "ffmpeg version git-2026-12-30-8249ce4 Copyright (c) 2000-2026 the FFmpeg developers",
+          "repo": "FFmpeg/FFmpeg",
+          "branch": "master",
+          "commit": "8249ce40aa4a43c993ae5176b6b5acf0e17387c1"
+        },
+        "ffprobe": {
+          "version": "git-2026-12-30-8249ce4",
+          "version_raw": "ffprobe version git-2026-12-30-8249ce4 Copyright (c) 2007-2026 the FFmpeg developers",
+          "repo": "FFmpeg/FFmpeg",
+          "branch": "master",
+          "commit": "8249ce40aa4a43c993ae5176b6b5acf0e17387c1"
+        },
+        "dovi_tool": {
+          "version": "dovi_tool 9752fa9",
+          "version_raw": "dovi_tool 9752fa9",
+          "repo": "quietvoid/dovi_tool",
+          "branch": "main",
+          "commit": "9752fa9dc11c5536c24ae683f869c2e058a823d3"
+        }
+      },
+      "commit_counts": {
+        "Appz4Fun/DV-Analyzer": 0,
+        "UniqProject/BDInfo": 0,
+        "MediaArea/MediaInfo": 8,
+        "MediaArea/MediaInfoLib": 19,
+        "MediaArea/ZenLib": 0,
+        "FFmpeg/FFmpeg": 105,
+        "quietvoid/dovi_tool": 0
+      },
+      "commits_by_repo": {
+        "Appz4Fun/DV-Analyzer": [],
+        "UniqProject/BDInfo": [],
+        "MediaArea/MediaInfo": [
+          {
+            "sha": "e0ccfec27981e982d8e34313f087eaec71bf39e7",
+            "date": "2026-12-30T01:30:23Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #1394 from g-maxime/dmg-skel"
+          },
+          {
+            "sha": "68a7f4943aa5c7a378fd27ba15677da7e0c13baf",
+            "date": "2026-12-30T01:13:18Z",
+            "author": "Maxime Gervais",
+            "subject": "Use 512x512 macOS dmg viewport"
+          },
+          {
+            "sha": "70829b1355e175f553f174a4710ad0464dea1010",
+            "date": "2026-12-29T19:31:40Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #1382 from g-maxime/darktheme"
+          },
+          {
+            "sha": "4318c1c7f20de8cd3433108f53c69e96acfb4523",
+            "date": "2026-12-29T19:31:21Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #1391 from g-maxime/dmg-skel"
+          },
+          {
+            "sha": "f40c9370eca4b4c63307dc7dd94e931bb95acab6",
+            "date": "2026-12-29T19:30:52Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #1388 from g-maxime/scripts3"
+          },
+          {
+            "sha": "de95c96222355e19ea9f6e1e7cc51440a48ce729",
+            "date": "2026-12-26T02:42:26Z",
+            "author": "Maxime Gervais",
+            "subject": "Use pre-generated skeleton for macOS dmg layout"
+          },
+          {
+            "sha": "68ce371633cfe803ea8381123b06129719fe5617",
+            "date": "2026-12-22T01:53:03Z",
+            "author": "Maxime Gervais",
+            "subject": "Update Release_GUI_AppImage.sh"
+          },
+          {
+            "sha": "2256044d64fad7ed86d9772aa6b49ed203672934",
+            "date": "2026-12-18T15:06:01Z",
+            "author": "Maxime Gervais",
+            "subject": "Qt GUI: Get the right color palette when the theme reports wrong colors"
+          }
+        ],
+        "MediaArea/MediaInfoLib": [
+          {
+            "sha": "d59a6d91b3fb21cf45f16d0e3b880bff6d16e2e6",
+            "date": "2026-12-30T01:10:34Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3259 from JeromeMartinez/TiVo_Ty"
+          },
+          {
+            "sha": "bd377203972cfe55369ea24215d8f952f8b7a9e0",
+            "date": "2026-12-30T00:49:22Z",
+            "author": "Jerome Martinez",
+            "subject": "TiVo: parser for TY streams and TMF transfer files"
+          },
+          {
+            "sha": "79c846131db6b2e4f3ef7fa75f96a05ffae48fdc",
+            "date": "2026-12-29T21:16:34Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3263 from JeromeMartinez/Fuzzing_Findings"
+          },
+          {
+            "sha": "975baea5d8b1a5702c2cfba97e49c78334d3a27a",
+            "date": "2026-12-29T20:38:11Z",
+            "author": "Jerome Martinez",
+            "subject": "ARIB STD-B24/B37: fix out-of-bounds read with a data group cut before its CRC"
+          },
+          {
+            "sha": "67df694bfd5c96214c697c0ae4a22306ec99c672",
+            "date": "2026-12-29T20:38:11Z",
+            "author": "Jerome Martinez",
+            "subject": "Reference files: fix progress in packet per packet mode with 1000 or more references"
+          },
+          {
+            "sha": "4ab5ca3a9dcc54e3875caebdfc6f2cbc3eadc6cc",
+            "date": "2026-12-29T20:38:11Z",
+            "author": "Jerome Martinez",
+            "subject": "ADM: fix place of the conformance messages about names with a colon"
+          },
+          {
+            "sha": "c6a0c60e05847ba97a84caa36614581b2f1affe6",
+            "date": "2026-12-29T20:38:11Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-PS: fix ARIB STD-B24/B37 captions not detected"
+          },
+          {
+            "sha": "5c4ac2c19e7ba5a24ed9f637fcda837ac4fa9aa7",
+            "date": "2026-12-29T20:38:11Z",
+            "author": "Jerome Martinez",
+            "subject": "NISO Z39.87: fix integer sampling frequencies losing their trailing zeros"
+          },
+          {
+            "sha": "585f907500fbfa63e44206e31fdc53fa30081e16",
+            "date": "2026-12-29T20:38:11Z",
+            "author": "Jerome Martinez",
+            "subject": "WAV: fix lost channel mapping with a bxml chunk bigger than the buffer"
+          },
+          {
+            "sha": "cfc1de8df15b12b81c4cf7f3bd63fed393a79308",
+            "date": "2026-12-29T20:38:11Z",
+            "author": "Jerome Martinez",
+            "subject": "JPEG: fix primary image filled in the general part when there is a multi-picture index without Exif or XMP before it"
+          },
+          {
+            "sha": "eada8b87d35e0779992899fa536944afcb6e386e",
+            "date": "2026-12-29T19:50:24Z",
+            "author": "Jerome Martinez",
+            "subject": "Mach-O: fix universal binaries not detected when the buffer is provided in small parts"
+          },
+          {
+            "sha": "b75b70851820f178c1c7784a0bd997a5c319b8b0",
+            "date": "2026-12-29T19:50:24Z",
+            "author": "Jerome Martinez",
+            "subject": "Mach-O: fix displayed alignment below 1 KiB"
+          },
+          {
+            "sha": "c0fa868f892fc9f3c7d318bbdbeb75b95ee975e6",
+            "date": "2026-12-29T19:50:23Z",
+            "author": "Jerome Martinez",
+            "subject": "HEVC: fix memory leak with a sequence parameter set of a L-HEVC configuration box already known"
+          },
+          {
+            "sha": "ed58e4fbda125d00b3997b46bd54c2ccac5ccf84",
+            "date": "2026-12-29T19:50:23Z",
+            "author": "Jerome Martinez",
+            "subject": "MediaInfo: fix crash when a file is opened after a buffer without detected format"
+          },
+          {
+            "sha": "df1a7e45cbd7d8f8c54709d63b5f69d019af94bd",
+            "date": "2026-12-29T19:06:39Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3261 from JeromeMartinez/Fuzzing_Fixes2"
+          },
+          {
+            "sha": "901bf75dfb42c783a6297a75e5dda694fe2283c5",
+            "date": "2026-12-29T01:28:40Z",
+            "author": "Jerome Martinez",
+            "subject": "Reference files: fix time quadratic with the count of references"
+          },
+          {
+            "sha": "b288d7ca4cd4920a660433b25bef6023dfe11997",
+            "date": "2026-12-29T01:28:40Z",
+            "author": "Jerome Martinez",
+            "subject": "FFV1: fix crash and huge memory allocation with an invalid width"
+          },
+          {
+            "sha": "e7415305e156d5f1faaa5b422725e289276dc18d",
+            "date": "2026-12-29T01:28:39Z",
+            "author": "Jerome Martinez",
+            "subject": "DV: fix heap buffer overflow in the additional data of the frame analysis event"
+          },
+          {
+            "sha": "8f2bd7d732f08067583d0ba4a6866d337c600441",
+            "date": "2026-12-29T01:28:39Z",
+            "author": "Jerome Martinez",
+            "subject": "ADM: fix time and memory doubling with each loudnessMetadata element"
+          }
+        ],
+        "MediaArea/ZenLib": [],
+        "FFmpeg/FFmpeg": [
+          {
+            "sha": "8249ce40aa4a43c993ae5176b6b5acf0e17387c1",
+            "date": "2026-12-30T03:55:25Z",
+            "author": "Olivier Ayache",
+            "subject": "avformat/mov: improve internal documentation"
+          },
+          {
+            "sha": "bc57526844f0ff1e97ab56e3f75df604c254f60e",
+            "date": "2026-12-30T03:55:25Z",
+            "author": "Michael Niedermayer",
+            "subject": "fate/mov: check serialized saiz sizes for all three versions"
+          },
+          {
+            "sha": "04a16ec28da61c3a980d78a3b7e0879ae62e78d3",
+            "date": "2026-12-30T03:55:25Z",
+            "author": "Olivier Ayache",
+            "subject": "fate/mov: check H.264 terminal NALs and Annex B trailing zeros"
+          },
+          {
+            "sha": "a6fd79cf53ea36d3dc4e65145d8dc2523927e654",
+            "date": "2026-12-30T03:55:25Z",
+            "author": "Olivier Ayache",
+            "subject": "fate/mov: add tests saiz versions"
+          },
+          {
+            "sha": "7dc39576dcb01bf5ddd90ca54f6fe802f3e693fc",
+            "date": "2026-12-30T03:55:25Z",
+            "author": "Olivier Ayache",
+            "subject": "avformat/mov: add allow_saiz_version option"
+          },
+          {
+            "sha": "b68f8c67483fa268c60806788cae1a2ada35c58e",
+            "date": "2026-12-30T03:55:25Z",
+            "author": "Olivier Ayache",
+            "subject": "avformat/mov: add support CENC specification versions"
+          },
+          {
+            "sha": "dad5893701b5a115365c958a85c9721c15ab2c21",
+            "date": "2026-12-30T01:19:35Z",
+            "author": "Trevor Hansen",
+            "subject": "avcodec/pngdec: treat skip_frame above AVDISCARD_ALL as AVDISCARD_ALL"
+          },
+          {
+            "sha": "af5a59b3094dc1e465d28855bc825e39bf2202c3",
+            "date": "2026-12-29T23:38:43Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "avcodec/h264dec: potential gray gap must delay frame handoff"
+          },
+          {
+            "sha": "6485f73ce0c42aa9845f874771cce238edb5e781",
+            "date": "2026-12-29T23:38:40Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "avcodec/h264dec: derive picture_intra_only from the last inter slice"
+          },
+          {
+            "sha": "cb3736410d26f620b3ac48e45276843656e6e21c",
+            "date": "2026-12-29T23:38:40Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "avcodec/h264dec: expand get_last_needed_nal into a NAL indices helper"
+          },
+          {
+            "sha": "f1f40ab0e572c34df52bb6f21a9b6be5537930c3",
+            "date": "2026-12-29T23:38:40Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "avcodec/h264dec: document H264Picture.gray"
+          },
+          {
+            "sha": "21cfb63ae76031b7b197413cbc89124263f2515a",
+            "date": "2026-12-29T23:38:40Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "avcodec/h264dec: rename non_gray to intra_seen"
+          },
+          {
+            "sha": "c6f248350df0bc52957f0426efab12f5d8282a7f",
+            "date": "2026-12-29T23:38:40Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "avutil/internal: fix warning in FF_PTR_ADD"
+          },
+          {
+            "sha": "a0dfdb5e0979d893f0267de7b7bde08f275d2b5b",
+            "date": "2026-12-29T23:01:19Z",
+            "author": "Baptiste Coudurier",
+            "subject": "tests/fate: update segment, tee and fifo references for the MPEG-4 level"
+          },
+          {
+            "sha": "c4322d8cc6ced42d169574b2a489fff6dab19096",
+            "date": "2026-12-29T22:47:11Z",
+            "author": "Don",
+            "subject": "avcodec/svq1enc: round up chroma dimensions for 4:1:0 subsampling"
+          },
+          {
+            "sha": "91ea7f0a4067efaabcb46d1bdb515ac421341adc",
+            "date": "2026-12-29T22:47:11Z",
+            "author": "Don",
+            "subject": "avcodec/svq1dec: round up chroma dimensions before block alignment"
+          },
+          {
+            "sha": "7f4497b90dd232bc1f51330ddbadd3b1a7b07c2f",
+            "date": "2026-12-29T22:16:27Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/sdp: signal the MPEG-4 Visual profile and level"
+          },
+          {
+            "sha": "9b25572ca30cdec210124ff1537d1689dae10cdd",
+            "date": "2026-12-29T22:16:27Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/mpeg4videoenc: select the level from the encoder settings"
+          },
+          {
+            "sha": "6b7b3128df38d218843e7fac8fe770cffdad69f6",
+            "date": "2026-12-29T21:50:27Z",
+            "author": "Dale Curtis",
+            "subject": "avcodec/flac_parser: avoid FIFO pointer wraparound"
+          },
+          {
+            "sha": "79dde473d1f44e148808a892654ac3cb22ee3d38",
+            "date": "2026-12-29T20:39:06Z",
+            "author": "Baptiste Coudurier",
+            "subject": "tests/fifo_muxer: make the packet dropping check reliable"
+          },
+          {
+            "sha": "58a7577078a2d24768c75a8c2b7827c771a50660",
+            "date": "2026-12-29T20:39:06Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avutil/eval: evaluate the argument of sgn() only once"
+          },
+          {
+            "sha": "44dc40bb8853d82efa2f61349ea62dd922f7eb70",
+            "date": "2026-12-29T20:39:06Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avutil/eval: evaluate the arguments of two-argument functions in order"
+          },
+          {
+            "sha": "bcd15f116d0842c2bdec17c30fa3119a473a6178",
+            "date": "2026-12-29T20:39:06Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/g2meet: read the top-left pixel in a defined order"
+          },
+          {
+            "sha": "370e61a10956e974b31585c4556ef753bd1be9be",
+            "date": "2026-12-29T20:39:06Z",
+            "author": "Baptiste Coudurier",
+            "subject": "tests/fate-run: ignore a carriage return in mxf_field_order()"
+          },
+          {
+            "sha": "1d620de027db7bc638fcc02f5f8dbc199ded1bbc",
+            "date": "2026-12-29T20:39:06Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avutil/softfloat_ieee754: normalize without a shift loop"
+          },
+          {
+            "sha": "270e1b7ae641a081ff5b305b9ec61847189159c1",
+            "date": "2026-12-29T20:39:06Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/vvc/cabac: read two bypass bins in a defined order"
+          },
+          {
+            "sha": "9861c80c97ea8e617c6ca651ae585a2ad0ede803",
+            "date": "2026-12-29T20:39:06Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/dvenc: do not shadow the variable of AV_WB16()"
+          },
+          {
+            "sha": "f5cdc655115cd9e9cdca9f715465ca597717444c",
+            "date": "2026-12-29T20:21:44Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate: use relative output paths in the muxer tests"
+          },
+          {
+            "sha": "59ec610d212714759c6878217ca3ae62699c5843",
+            "date": "2026-12-29T20:19:51Z",
+            "author": "Don",
+            "subject": "avcodec/dnxhdenc: remove invalid qscale retry loop in dnxhd_encode_fast"
+          },
+          {
+            "sha": "318d0bae31f0089ce4e9758460968a0aadba8dab",
+            "date": "2026-12-29T20:07:41Z",
+            "author": "Anish Aggarwal",
+            "subject": "avcodec/ljpegenc: avoid int overflow in packet size calculation"
+          },
+          {
+            "sha": "8c2c4e5d4fc4c2f50f1cb6c600d4c6e2bf2fe615",
+            "date": "2026-12-29T20:07:41Z",
+            "author": "Anish Aggarwal",
+            "subject": "avcodec/huffyuvenc: avoid int overflow in packet size calculation"
+          },
+          {
+            "sha": "805a9b8a3cec1ce72ecdb70ed8db844044396298",
+            "date": "2026-12-29T20:07:41Z",
+            "author": "Anish Aggarwal",
+            "subject": "avfilter/bilateral: check slice_factor_b and line_factor_b allocations"
+          },
+          {
+            "sha": "1ac7514f9a0fbf34a42c0b1ffc8dcfcbfc0ea8b8",
+            "date": "2026-12-29T20:07:17Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate: add lut and lut2 tests"
+          },
+          {
+            "sha": "94e6771b6babee49ad7b0e605f4fdfd8da8f6717",
+            "date": "2026-12-29T20:07:17Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate: add lut3d, lut1d and haldclut tests"
+          },
+          {
+            "sha": "0313e905ec4a7f4729076f387e23c96f384513ae",
+            "date": "2026-12-29T20:07:17Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_lut2: check the output depth"
+          },
+          {
+            "sha": "eb5c3635bcf2de55c33ceb12510a139fa1e6c6e8",
+            "date": "2026-12-29T20:07:17Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_lut: use the full range for planar RGB and gray above 8 bits"
+          },
+          {
+            "sha": "ce8ab11dfcc1c5f70557478e6d36b8e6279ad8f1",
+            "date": "2026-12-29T20:07:17Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_lut3d: fix m3d files with rotated columns"
+          },
+          {
+            "sha": "533cdde2630b6d6b59abd8aa4b39767f4c6f26b4",
+            "date": "2026-12-29T20:07:17Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_lut3d: fix an assertion failure with csp preluts"
+          },
+          {
+            "sha": "8a38475ea17f3db4cd8315a13442b62b5025963d",
+            "date": "2026-12-29T20:07:17Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_lut3d: scale the position between csp prelut points"
+          },
+          {
+            "sha": "ae2003c2e4b923e006d2f2f80e0b9ffc13b89f13",
+            "date": "2026-12-29T20:07:17Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_lut3d: fix pyramid interpolation on the red and green diagonal"
+          },
+          {
+            "sha": "dd52218e9c249f8698c64e0c73b24028020fc25a",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/filter: reuse a static zero table for fixed ALF clipping"
+          },
+          {
+            "sha": "217b8e6e022bcdb4ca61fa1fbb5ae4b4f4754b21",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/ctu: pack coded flags and size thresholds for deblocking"
+          },
+          {
+            "sha": "a4cfbfd4f5e6ec5deb46782e26b062a361991177",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/filter: group CTU edge strengths to skip inactive edges"
+          },
+          {
+            "sha": "24bb508cb5010b88f72d74da33e696b080735a97",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/filter: pack luma strength and filter lengths into one byte"
+          },
+          {
+            "sha": "291954de86164d3ba981a8b640fe305f8c2d3e97",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/ctu: pack prediction flags and motion model into one byte"
+          },
+          {
+            "sha": "f9c26e7c8cda219caab93d7f2fc78f449120d87c",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/mvs: store at most three motion vector fields per GPM CU"
+          },
+          {
+            "sha": "908ec08dc4a9638e9d6844d3b36e49c9d17aa1a2",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/mvs: reuse affine motion vector fields by row or column"
+          },
+          {
+            "sha": "74dffcf302d61010995774cff318ad78833d2ab8",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/mvs: inline motion vector rounding and clipping"
+          },
+          {
+            "sha": "0c4cdb3070c4a8cdc9e3567af84461fba297f6ee",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/ctu: use row endpoints for unscaled affine reference bounds"
+          },
+          {
+            "sha": "d68a20459df7af902af0b2914a0d5f9b62bce338",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/mvs: reuse one motion vector field for uniform affine CUs"
+          },
+          {
+            "sha": "f0c971ae682f20087ab71062518917ac11e41ec4",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/inter: access affine motion vectors directly on the 4x4 grid"
+          },
+          {
+            "sha": "d46e4ec44be235b337ba34cfcc3e1f83ab108de9",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/mvs: keep affine control points only at CTU right edges"
+          },
+          {
+            "sha": "2ae172b325505b0a6f04d41487e9f6449982d141",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/mvs: use motion vector field padding for affine CU origins"
+          },
+          {
+            "sha": "cbb78c6b85d3081386237a2583ffcafe0137ba55",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/ctu: share one motion vector field per prediction region"
+          },
+          {
+            "sha": "98367b076b6caf61b10092a6469a827672edbdbd",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/ctu: move CU and TU page cleanup next to allocation"
+          },
+          {
+            "sha": "44eba430ba542e04d25a24bf6c53b00e2ba17c2b",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/mvs: skip motion derivation for unused SbTMVP candidates"
+          },
+          {
+            "sha": "775d1cd07f2e66a3f2452d06ba8c25ceca70bde5",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/cabac: limit the Rice level buffer to the coded 32x32 area"
+          },
+          {
+            "sha": "67ee9d4827150504070b05d06f845d93eec92464",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/cabac: reuse the nonzero count for transform skip signs"
+          },
+          {
+            "sha": "7b240f4b092cbce9f8acb3a7ec35d7ee138436bd",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/cabac: reuse the output buffer for transform skip levels"
+          },
+          {
+            "sha": "cd4e1d15f7ad9a14e210709c2705c1e62b006647",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/cabac: skip trailing zero rows when packing coefficients"
+          },
+          {
+            "sha": "a8f9c4d87952a210bd079c4fbb6c4dd7dea1716d",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/cabac: use a bitmask for coefficients with remainders"
+          },
+          {
+            "sha": "a4fb09522124d73bbeda0cede842e5aa13d86ce4",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/intra_template: use signed rounding for LMCS chroma scaling"
+          },
+          {
+            "sha": "5c485a277ad470e8e1d6f4880d842ab625d3699c",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/intra_template: use a right shift for MIP upsampling"
+          },
+          {
+            "sha": "cd8b980d0e285a46b89f25c331daf9d4bc4fdbb1",
+            "date": "2026-12-29T19:44:37Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/videodsp_template: skip the loop for unused horizontal padding"
+          },
+          {
+            "sha": "a3a37077bdba6d3376601c21f143496c0ab4e01d",
+            "date": "2026-12-29T19:30:19Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "avcodec/ffv1dec: fix overlapping chroma samples between slices"
+          },
+          {
+            "sha": "f750462719569ecc180bee2e614765dbd893a956",
+            "date": "2026-12-29T19:30:19Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "avcodec/ffv1: simplify ff_slice_coord()"
+          },
+          {
+            "sha": "3fee1934f917ab9a894dea0991ce98da5994b3f9",
+            "date": "2026-12-29T19:30:19Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "avcodec/ffv1dec: use FFSWAP for sample buffers"
+          },
+          {
+            "sha": "34e11d7e76e8cc66bf963ed0986ac91e44bc4093",
+            "date": "2026-12-29T19:30:19Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "avcodec/ffv1: make ff_slice_coord() arguments axis agnostic"
+          },
+          {
+            "sha": "05f5660c6c643c7b4b36893fcb527d2964b394c5",
+            "date": "2026-12-29T19:30:19Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "avutil/common: document ROUNDED_DIV"
+          },
+          {
+            "sha": "0c42b2267e925d9396d1bcb6d275f12dffdf2929",
+            "date": "2026-12-29T18:10:51Z",
+            "author": "Andreas Rheinhardt",
+            "subject": "avcodec/idctdsp: Remove FF_IDCT_PERM_SSE2"
+          },
+          {
+            "sha": "19f8b009889b5506f964e74c76b2c3f1b0f30503",
+            "date": "2026-12-29T18:04:35Z",
+            "author": "Kieran Kunhya",
+            "subject": "avcodec/hevc/pred_template: use the neutral value for CIP placeholders"
+          },
+          {
+            "sha": "334826583e38e033b1c8b2f1423a6649a102bd57",
+            "date": "2026-12-29T18:03:22Z",
+            "author": "Kieran Kunhya",
+            "subject": "avcodec/hevc/hevcdec: return the first WPP row error instead of the sum"
+          },
+          {
+            "sha": "37c9f1878fb57eda6c5743f52d4bb2ced63cb603",
+            "date": "2026-12-29T17:39:17Z",
+            "author": "Lukas Klingsbo",
+            "subject": "fate/filter-video: test tmedian video hints and center frame properties"
+          },
+          {
+            "sha": "85b8e8244b7d3480f3229227c8b5cc4eebcecd4b",
+            "date": "2026-12-29T17:39:17Z",
+            "author": "Lukas Klingsbo",
+            "subject": "avfilter/vf_xmedian: use the center frame for tmedian output properties"
+          },
+          {
+            "sha": "e0ff267fec8a611128ef33b8dcfb8a122daaf8ca",
+            "date": "2026-12-29T17:38:41Z",
+            "author": "prasanna8585",
+            "subject": "avfilter/deband,edgedetect,pullup: fix overflowing allocation sizes"
+          },
+          {
+            "sha": "ec563a2e06fe10fb36363e34d01a81616dc0de4f",
+            "date": "2026-12-29T16:49:49Z",
+            "author": "Romain Beauxis",
+            "subject": "avcodec/dcadec: declare a seek pre-roll of 8192 core samples"
+          },
+          {
+            "sha": "22dd4ca76f6a1f0bfbd0992322a219f3019c2f57",
+            "date": "2026-12-29T16:49:49Z",
+            "author": "Romain Beauxis",
+            "subject": "avcodec/ac3dec: declare a seek pre-roll of one block"
+          },
+          {
+            "sha": "722fe71b38b90ac9cf2ef0b1f768c6fd0b0767ab",
+            "date": "2026-12-29T16:49:49Z",
+            "author": "Romain Beauxis",
+            "subject": "tests/fate/preroll: cover AC-3, E-AC-3 and DTS"
+          },
+          {
+            "sha": "230aa01de68f0e6ab64855f23f5297cc4016519d",
+            "date": "2026-12-29T16:49:49Z",
+            "author": "Romain Beauxis",
+            "subject": "fftools/ffmpeg: add a seek_preroll option"
+          },
+          {
+            "sha": "d1f95188a4f2e224828a490e292ad1217ff72a96",
+            "date": "2026-12-29T16:49:49Z",
+            "author": "Romain Beauxis",
+            "subject": "avformat/ogg/demuxer/opus: keep the pre-roll across chained links"
+          },
+          {
+            "sha": "46062ff80f5adbca23276369b82c97c11dcbf044",
+            "date": "2026-12-29T16:49:49Z",
+            "author": "Romain Beauxis",
+            "subject": "tests/fate/preroll: set the pre-roll after probing"
+          },
+          {
+            "sha": "6478a496179e2c9f098afcfb9aa2397994c45f58",
+            "date": "2026-12-29T16:49:49Z",
+            "author": "Romain Beauxis",
+            "subject": "avformat/mov: seek audio with non-key samples to the PTS of the video key"
+          },
+          {
+            "sha": "e2f6e2b8e6aca62bf3779e10d5e93effc1c2d8d4",
+            "date": "2026-12-29T16:49:49Z",
+            "author": "Romain Beauxis",
+            "subject": "tests/fate/preroll: add video seeks next to USAC"
+          },
+          {
+            "sha": "f9da968147e491b185c5e41b99c708e68fb10b27",
+            "date": "2026-12-29T16:36:08Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/x86: add AVX-512 yuv2yuvX"
+          },
+          {
+            "sha": "3aefe5885b943f4fb6bfcdf5557ffb93ffc7e3e7",
+            "date": "2026-12-29T16:36:08Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/x86: add AVX-512 hscale"
+          },
+          {
+            "sha": "83f407fdd732cc5b9540d2e8e9722157f42b64ab",
+            "date": "2026-12-29T16:36:08Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/utils: generalize hscale filter padding"
+          },
+          {
+            "sha": "d3ef9ea492a06db286023bd1dddc92a733ee3f8c",
+            "date": "2026-12-29T16:36:08Z",
+            "author": "Niklas Haas",
+            "subject": "swscale: use SIMD alignment for the V line buffers"
+          },
+          {
+            "sha": "1626425f2339aedfb9c8ded055decfa7ddc567e7",
+            "date": "2026-12-29T16:36:08Z",
+            "author": "Niklas Haas",
+            "subject": "swscale: pass the filter positions to ff_sws_hscale_dsp_init()"
+          },
+          {
+            "sha": "1d2910e485a0e2b476265b46317dadf1c413baf9",
+            "date": "2026-12-29T16:36:08Z",
+            "author": "Niklas Haas",
+            "subject": "tests/checkasm/sw_scale: test hscale with all input bit depths"
+          },
+          {
+            "sha": "706c72fb32596c7f82c08b77f8e9da0948d829cb",
+            "date": "2026-12-29T16:36:08Z",
+            "author": "Niklas Haas",
+            "subject": "tests/checkasm/sw_scale: fix hscale coefficient sum"
+          },
+          {
+            "sha": "0482928788cc7379db705ab0aaacb6cc4618b44d",
+            "date": "2026-12-29T16:36:08Z",
+            "author": "Niklas Haas",
+            "subject": "tests/checkasm/sw_scale: use 64-byte buffer alignment"
+          },
+          {
+            "sha": "68374fc0be957d0b3c4f6cc363b7d518b498b5e6",
+            "date": "2026-12-29T16:36:08Z",
+            "author": "Niklas Haas",
+            "subject": "tests/checkasm/sw_scale: test hscale with 10-bit input"
+          },
+          {
+            "sha": "38de4ca96d30b23ff534cfbae051815e5f425c83",
+            "date": "2026-12-29T16:36:08Z",
+            "author": "Niklas Haas",
+            "subject": "tests/checkasm/sw_scale: use checkasm_randomize()"
+          },
+          {
+            "sha": "418710a43725676053ad5fb4d288f588cac4c449",
+            "date": "2026-12-29T16:30:47Z",
+            "author": "Ramiro Polla",
+            "subject": "swscale/uops: remove SWS_UOP_FLAG_VEC4"
+          },
+          {
+            "sha": "d01aa20eac00abebbe500448801c79e93bedb839",
+            "date": "2026-12-29T16:30:47Z",
+            "author": "Ramiro Polla",
+            "subject": "swscale/vulkan/ops: use SwsVec4UOp for the add/min/max uops"
+          },
+          {
+            "sha": "5391b19457c05ee0ff331eae2c9bb337e09996e4",
+            "date": "2026-12-29T16:30:47Z",
+            "author": "Ramiro Polla",
+            "subject": "swscale/aarch64/uops: use SwsVec4UOp for the add/min/max uops"
+          },
+          {
+            "sha": "cf07a74182d0138d8cc992366a5a0a31d905f389",
+            "date": "2026-12-29T16:30:47Z",
+            "author": "Ramiro Polla",
+            "subject": "swscale/aarch64/uops: rename const vectors in asmgen comments"
+          },
+          {
+            "sha": "3b36c91b2d959386db75e1fad13a100bdb2e41f8",
+            "date": "2026-12-29T16:30:47Z",
+            "author": "Ramiro Polla",
+            "subject": "swscale/aarch64/uops: add helper macro for vec4 const vector names"
+          },
+          {
+            "sha": "964c3c57c1dd960f855b8cb55a62c19402d3bad9",
+            "date": "2026-12-29T16:30:47Z",
+            "author": "Ramiro Polla",
+            "subject": "swscale/aarch64/uops: split asmgen_setup_vec4() out of asmgen_setup_{add,min,max}()"
+          },
+          {
+            "sha": "ed1b8d2416f5919d17154d0d4dc4a024dac91306",
+            "date": "2026-12-29T16:30:47Z",
+            "author": "Ramiro Polla",
+            "subject": "swscale/x86/uops: use SwsVec4UOp for the add/min/max uops"
+          },
+          {
+            "sha": "6894033700bb9181bad02422e2cd85dc10a12fa3",
+            "date": "2026-12-29T16:30:47Z",
+            "author": "Ramiro Polla",
+            "subject": "swscale/uops: use SwsVec4UOp for the add/min/max uops"
+          },
+          {
+            "sha": "3edbbff363c92e6d975406ea79d827b7ed4f99c6",
+            "date": "2026-12-29T16:30:47Z",
+            "author": "Ramiro Polla",
+            "subject": "swscale/uops: introduce SwsVec4UOp and use it for add/min/max uops"
+          },
+          {
+            "sha": "6c81307cf5d38f02b993b0ad81feb9fe000c9060",
+            "date": "2026-12-29T14:27:31Z",
+            "author": "James Almer",
+            "subject": "avcodec/itut35: fix buffer size check for active_format_flag"
+          },
+          {
+            "sha": "d54a7f72202e186fa0e575fd24f6a083a4140938",
+            "date": "2026-12-29T09:58:28Z",
+            "author": "Marton Balint",
+            "subject": "tests/fate: add fate tests for alphableed filter"
+          },
+          {
+            "sha": "c0403fe837a66ff5604b5c6f194d7bb7641e14c4",
+            "date": "2026-12-29T09:58:28Z",
+            "author": "Marton Balint",
+            "subject": "avfilter/vf_alphableed: add a new filter for alpha bleeding"
+          }
+        ],
+        "quietvoid/dovi_tool": []
+      },
+      "ai_model": "claude-opus-5-6",
+      "ai_effort": "medium",
+      "summary_md": "# DV-Analyzer Nightly: 2026-12-30\n\n**Image:** `xbmc4lyfe/dv-analyzer:2026-12-30-nightly`\n**Changes since:** 2026-12-29\n\n## Highlights\n- **MediaInfoLib** adds a TiVo TY/TMF parser and fixes several crashes, memory-safety bugs, and performance problems.\n- **FFmpeg** adds CENC specification version support to the MOV muxer/demuxer code, fixes LUT filters, and reworks much of the VVC decoder's internals.\n\n## MediaInfoLib (19 commits)\n- **New format support**\n  - TiVo: parser for TY streams and TMF transfer files\n- **Crash, memory, and performance fixes**\n  - DV: heap buffer overflow in the additional data of the frame analysis event\n  - FFV1: crash and huge memory allocation with an invalid width\n  - ARIB STD-B24/B37: out-of-bounds read with a data group cut before its CRC\n  - HEVC: memory leak with an already known sequence parameter set in an L-HEVC configuration box\n  - Crash when a file is opened after a buffer without a detected format\n  - ADM: time and memory doubling with each `loudnessMetadata` element\n  - Reference files: processing time quadratic with the reference count\n- **Detection and reporting fixes**\n  - MPEG-PS: ARIB STD-B24/B37 captions not detected\n  - WAV: channel mapping lost when a `bxml` chunk is bigger than the buffer\n  - NISO Z39.87: integer sampling frequencies losing trailing zeros\n  - JPEG: primary image placed in the general part when a multi-picture index has no Exif or XMP before it\n  - Mach-O: universal binaries not detected with small buffer parts, and incorrect displayed alignment below 1 KiB\n  - ADM: placement of conformance messages about names with a colon\n  - Reference files: progress in packet-per-packet mode with 1000 or more references\n\n## MediaInfo (8 commits)\n- Qt GUI: correct color palette when the theme reports wrong colors\n- macOS DMG: pre-generated layout skeleton and 512x512 viewport\n- Updated `Release_GUI_AppImage.sh`\n\n## FFmpeg / ffprobe (105 commits)\n*The supplied log lists 60 of the 105 commits; this section covers only those.*\n\n- **MOV/MP4**\n  - Support for CENC specification versions, with a new `allow_saiz_version` option\n  - New FATE coverage for `saiz` versions and sizes, H.264 terminal NALs, and Annex B trailing zeros\n- **H.264 decoder**\n  - Frame handoff is delayed for potential gray gaps\n  - `picture_intra_only` is derived from the last inter slice\n  - NAL index helper refactoring and related cleanup\n- **VVC decoder**\n  - More compact storage and reuse of motion vector, affine, and prediction data\n  - Deblocking changes, including skipping inactive edges, and a static zero table for fixed ALF clipping\n  - CABAC coefficient handling changes and a defined read order for bypass bins\n- **MPEG-4**\n  - Encoder selects the level from its settings\n  - SDP signals the MPEG-4 Visual profile and level\n- **Other codecs**\n  - SVQ1: chroma dimension rounding fixes in the encoder and decoder\n  - HuffYUV and Lossless JPEG encoders: integer overflow avoided in packet size calculation\n  - FLAC parser: FIFO pointer wraparound avoided\n  - DNxHD encoder: invalid qscale retry loop removed\n  - PNG decoder: `skip_frame` values above `AVDISCARD_ALL` treated as `AVDISCARD_ALL`\n  - G2Meet: top-left pixel read in a defined order\n- **Filters**\n  - `lut3d`: fixes for rotated-column m3d files, csp prelut assertion failure and scaling, and pyramid interpolation\n  - `lut`: full range used for planar RGB and gray above 8 bits\n  - `lut2`: output depth check\n  - `bilateral`: allocation checks\n- **Utilities and tests**\n  - Expression evaluator: defined argument order for two-argument functions, and single evaluation of the `sgn()` argument\n  - New FATE tests for `lut`, `lut2`, `lut3d`, `lut1d`, and `haldclut`, plus test reliability and path fixes\n\n## No Changes\n- DV-Analyzer\n- BDInfo\n- ZenLib\n- dovi_tool\n\n## Tool Versions\n\n| Tool | Version | Source commit |\n|---|---|---|\n| BDInfo | 0.8.0.1 | `c27439014d11` |\n| MediaInfo | 26.12 | `e0ccfec27981` |\n| MediaInfoLib | 26.12 | `d59a6d91b3fb` |\n| ZenLib | 0.4.42 | `53240460123c` |\n| FFmpeg / ffprobe | git-2026-12-30-8249ce4 | `8249ce40aa4a` |\n| dovi_tool | 9752fa9 | `9752fa9dc11c` |"
+    },
+    {
       "build_date": "2026-12-29",
       "built_at": "2026-12-29T06:00:00Z",
       "cutoff_iso": "2026-12-29T06:00:00Z",
