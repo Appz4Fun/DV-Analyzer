@@ -103,7 +103,7 @@ jobs:
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
         with:
-          config: ${{ steps.buildkit.outputs.config }}
+          buildkitd-config: ${{ steps.buildkit.outputs.config }}
           driver-opts: |
             network=buildx-mtu
 
@@ -156,7 +156,10 @@ jobs:
           done
           docker run --rm "$IMAGE" manifest > "$RUNNER_TEMP/manifest.json"
 
+      # Push builds publish the image immediately. Scheduled and manual
+      # builds own the AI summary so code merges never spend model quota.
       - name: Update AI changelog via Claude Opus 5.6 (medium)
+        if: github.event_name != 'push'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
@@ -195,7 +198,7 @@ jobs:
             exit 0
           fi
           git commit -m "chore(changelog): record ${{ steps.meta.outputs.build_date }} nightly build [skip ci]"
-          for attempt in 1 2 3; do
+          for _ in 1 2 3; do
             if git pull --rebase origin main && git push origin HEAD:main; then
               exit 0
             fi
