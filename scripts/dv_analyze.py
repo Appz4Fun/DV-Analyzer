@@ -178,6 +178,38 @@ def _run_mediainfo(
     }
 
 
+def classify(dovi: dict[str, Any]) -> str:
+    """Classify one complete Profile 7 stream. Activity is not a quality score."""
+    unknown = "Unverified"
+    total = dovi.get("total_rpus")
+    if (dovi.get("status") != "ok" or not dovi.get("complete_stream")
+            or type(total) is not int or total <= 0 or total != dovi.get("base_frames")):
+        return unknown
+    counts = {"FEL": 0, "MEL": 0}
+    for key, n in dovi.get("rpu_classification_counts", {}).items():
+        match = re.fullmatch(r"profile=7\|el_type=(FEL|MEL)\|disable_residual_flag=(True|False)", key)
+        if not match or type(n) is not int or n < 0:
+            return unknown
+        counts[match[1]] += n
+    if (sum(counts.values()) != total or counts["FEL"] != dovi.get("fel_frames")
+            or counts["MEL"] != dovi.get("mel_frames")):
+        return unknown
+    rc = dovi.get("residual_check") or {}
+    active = rc.get("non_neutral_frames")
+    if rc and (rc.get("ffmpeg_errors") != "" or rc.get("decoded_frames") != total
+               or rc.get("neutral_sample_value") != 512 or rc.get("pixel_format") != "yuv420p10le"
+               or type(active) is not int or not 0 <= active <= total
+               or rc.get("neutral_frames") != total - active):
+        return unknown
+    if counts["MEL"]:
+        return "Mixed" if counts["FEL"] else "MEL"
+    if not rc:
+        return unknown
+    if active == 0:
+        return "FEL – Flat"
+    return "FEL – Sparse" if active * 100 < total else "FEL – Active"
+
+
 def _count_el_residuals(el_hevc: Path, width: int, height: int) -> dict[str, Any]:
     frame_bytes = width * height * 3  # yuv420p10le: Y(2) + U(0.5) + V(0.5) = 3 bytes/px
     neutral_frame = b"\x00\x02" * (frame_bytes // 2)
@@ -280,6 +312,12 @@ def _run_dovi_tool(
             "reason": f"ffmpeg HEVC extraction failed: {_sanitize_text(ff_proc.stderr, replacements)}",
         }
 
+    # Count access units independently so a short RPU export cannot pass.
+    base = _run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-count_packets",
+                 "-show_entries", "stream=nb_read_packets", "-of", "csv=p=0", str(hevc_path)],
+                check=False)
+    base_frames = (int(base.stdout) if not base.returncode and not base.stderr
+                   and base.stdout.strip().isdigit() else None)
     hevc_sha256 = _sha256_file(hevc_path)
     rpu_proc = _run(
         ["dovi_tool", "extract-rpu", str(hevc_path), "-o", str(rpu_path)],
@@ -344,6 +382,7 @@ def _run_dovi_tool(
         "rpu_sha256": rpu_sha256,
         "rpu_summary_raw": _sanitize_text(info_proc.stdout or info_proc.stderr, replacements),
         "total_rpus": total_rpus,
+        "base_frames": base_frames,
         "fel_frames": fel_count,
         "mel_frames": mel_count,
         "residuals_enabled_frames": residuals_enabled,
@@ -385,7 +424,10 @@ def _run_dovi_tool(
                 if el_streams:
                     el_w = int(el_streams[0].get("width") or 1920)
                     el_h = int(el_streams[0].get("height") or 1080)
-            result["residual_check"] = _count_el_residuals(el_path, el_w, el_h)
+            try:
+                result["residual_check"] = _count_el_residuals(el_path, el_w, el_h)
+            except RuntimeError as exc:
+                result["residual_check"] = {"status": "error", "reason": _sanitize_text(str(exc), replacements)}
         else:
             result["residual_check"] = {
                 "status": "unavailable",
@@ -469,6 +511,7 @@ def _build_summary_markdown(bundle: dict[str, Any]) -> str:
         dovi = bundle["dovi_tool"]
         lines.extend(["", "## Dolby Vision Summary", ""])
         lines.append(f"- Status: `{dovi.get('status')}`")
+        lines.append(f"- Classification: {dovi.get('classification', 'Unverified')}")
         if "total_rpus" in dovi:
             lines.append(
                 f"- RPUs: {dovi['total_rpus']} total, {dovi['fel_frames']} FEL, "
@@ -612,6 +655,15 @@ def cmd_analyze(args: argparse.Namespace) -> int:
         elif args.skip_dovi:
             dovi_result = {"status": "skipped", "reason": "Skipped by --skip-dovi."}
 
+    # Disc probes currently inspect only the first clip. Never describe a
+    # capped ISO probe or one part of a branched playlist as the whole title.
+    if dovi_result is None:
+        dovi_result = {"status": "unavailable"}
+    dovi_result["complete_stream"] = bdinfo_result is None or (
+        bdinfo_result["returncode"] == 0 and len(clips) == 1
+        and not (input_kind == "iso" and args.probe_mb)
+    )
+    dovi_result["classification"] = classify(dovi_result)
     bundle = {
         "schema_version": 1,
         "input_name": sanitize_name,
