@@ -38,11 +38,11 @@ class ResolveUpstreamTests(unittest.TestCase):
     def test_resolve_all_passes_cutoff_iso(self) -> None:
         calls: list[tuple[str, str, str]] = []
 
-        def fake_gh(repo: str, branch: str, cutoff_iso: str, token: str | None) -> str:
+        def fake_fp(repo: str, branch: str, cutoff_iso: str) -> str:
             calls.append((repo, branch, cutoff_iso))
             return f"deadbeef_{repo.split('/')[-1]}"
 
-        with mock.patch.object(resolve_upstream, "_resolve_via_github", side_effect=fake_gh):
+        with mock.patch.object(resolve_upstream, "_resolve_first_parent_via_git", side_effect=fake_fp):
             out = resolve_upstream.resolve_all(
                 build_date="2026-12-25",
                 cutoff_iso="2026-12-25T06:00:00Z",
@@ -52,6 +52,49 @@ class ResolveUpstreamTests(unittest.TestCase):
         self.assertEqual(out["build_timestamp"], "2026-12-25T06:00:00Z")
         self.assertEqual(len(calls), 6)
         self.assertTrue(all(c[2] == "2026-12-25T06:00:00Z" for c in calls))
+
+    def test_resolve_first_parent_ignores_out_of_order_branch_commit(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            repo_dir = Path(tmp) / "upstream"
+            subprocess.run(["git", "init", "-b", "master", str(repo_dir)], check=True, capture_output=True)
+            subprocess.run(["git", "-C", str(repo_dir), "config", "user.name", "Test User"], check=True)
+            subprocess.run(["git", "-C", str(repo_dir), "config", "user.email", "test@example.com"], check=True)
+
+            def commit(msg: str, date_iso: str, filename: str = "file.txt", content: str | None = None) -> str:
+                if content is not None:
+                    (repo_dir / filename).write_text(content, encoding="utf-8")
+                    subprocess.run(["git", "-C", str(repo_dir), "add", filename], check=True)
+                env = {**os.environ, "GIT_AUTHOR_DATE": date_iso, "GIT_COMMITTER_DATE": date_iso}
+                subprocess.run(["git", "-C", str(repo_dir), "commit", "--allow-empty", "-m", msg], check=True, env=env, capture_output=True)
+                return subprocess.check_output(["git", "-C", str(repo_dir), "rev-parse", "HEAD"], text=True).strip()
+
+            sha_a = commit("base commit A", "2026-12-28T00:00:00Z", content="a\n")
+            subprocess.run(["git", "-C", str(repo_dir), "checkout", "-b", "feature"], check=True, capture_output=True)
+            commit("branch commit B", "2026-12-29T01:00:00Z", filename="branch.txt", content="b\n")
+            subprocess.run(["git", "-C", str(repo_dir), "checkout", "master"], check=True, capture_output=True)
+            sha_c = commit("master commit C", "2026-12-30T10:00:00Z", content="c\n")
+
+            merge_env = {**os.environ, "GIT_AUTHOR_DATE": "2026-12-30T12:00:00Z", "GIT_COMMITTER_DATE": "2026-12-30T12:00:00Z"}
+            subprocess.run(
+                ["git", "-C", str(repo_dir), "merge", "--no-ff", "-m", "merge feature M", "feature"],
+                check=True,
+                env=merge_env,
+                capture_output=True,
+            )
+            sha_m = subprocess.check_output(["git", "-C", str(repo_dir), "rev-parse", "HEAD"], text=True).strip()
+
+            self.assertEqual(
+                resolve_upstream._resolve_first_parent_via_git("test/repo", "master", "2026-12-29T06:00:00Z", repo_url=str(repo_dir)),
+                sha_a,
+            )
+            self.assertEqual(
+                resolve_upstream._resolve_first_parent_via_git("test/repo", "master", "2026-12-30T11:00:00Z", repo_url=str(repo_dir)),
+                sha_c,
+            )
+            self.assertEqual(
+                resolve_upstream._resolve_first_parent_via_git("test/repo", "master", "2026-12-30T13:00:00Z", repo_url=str(repo_dir)),
+                sha_m,
+            )
 
 
 class UpdateChangelogTests(unittest.TestCase):
