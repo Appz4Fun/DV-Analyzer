@@ -6,13 +6,17 @@ on:
     paths:
       - "site/**"
       - "samples/**"
-      - "tests/test_changelog_and_site.py"
+      - "bin/**"
+      - "install.sh"
+      - "tests/test_*.py"
       - ".github/workflows/docs.yml"
   pull_request:
     paths:
       - "site/**"
       - "samples/**"
-      - "tests/test_changelog_and_site.py"
+      - "bin/**"
+      - "install.sh"
+      - "tests/test_*.py"
       - ".github/workflows/docs.yml"
   workflow_dispatch:
 

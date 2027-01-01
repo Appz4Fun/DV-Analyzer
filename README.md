@@ -36,6 +36,33 @@ Built atop `debian:trixie-slim` for both `linux/amd64` and `linux/arm64`:
 
 ## Quick Start
 
+### Install the Host CLI (`dv_analyze`)
+
+Install the zero-dependency wrapper CLI (`dv_analyze` + `dv-analyze` symlink) into `~/.local/bin` on macOS or Linux:
+
+```sh
+curl -fsSL https://dv-analyzer.xbmc4lyfe.com/install.sh | sh
+```
+
+Pass a release folder or media file directly — `dv_analyze` auto-discovers the main `.iso` / `BDMV` / `.mkv` (skipping sample files), manages Docker read-only mounts, and emits `evidence.json` to `stdout`:
+
+```sh
+# Emit evidence JSON to stdout from a folder or file
+dv_analyze media_folder/
+dv_analyze media_folder/ | jq '{input_name, fel_frames: .dovi_tool.fel_frames}'
+
+# Decode full enhancement-layer residuals and/or persist all raw outputs to ./out
+dv_analyze movie.mkv --verify-residuals
+dv_analyze disc.iso --probe-mb 1024 -o ./out
+dv_analyze disc.iso --temp-dir /fast/tmp
+
+# Pull the newest nightly image or check embedded tool commits
+dv_analyze update
+dv_analyze manifest
+```
+
+### Direct `docker run`
+
 Pull the rolling nightly multi-arch image from Docker Hub:
 
 ```sh

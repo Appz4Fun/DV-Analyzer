@@ -1,0 +1,410 @@
+#!/usr/bin/env python3
+"""Host CLI wrapper for running the xbmc4lyfe/dv-analyzer container like a native tool."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import shlex
+import subprocess
+import sys
+from pathlib import Path
+from typing import NamedTuple
+
+CLI_VERSION = "1.0.0"
+DEFAULT_IMAGE = "xbmc4lyfe/dv-analyzer:nightly"
+MEDIA_EXTS = {".iso", ".mkv", ".m2ts", ".ts", ".mts"}
+KIND_PRIORITY = {".iso": 4, "bdmv": 3, ".mkv": 2, ".m2ts": 1, ".ts": 1, ".mts": 1}
+SAMPLE_RE = re.compile(r"(?:^|[._\s-])sample(?:[._\s-]|$)", re.IGNORECASE)
+
+
+class _MediaCandidate(NamedTuple):
+    path: Path
+    kind: str
+    size_bytes: int
+    is_sample: bool
+
+
+def _format_size(num_bytes: int) -> str:
+    value = float(num_bytes)
+    for unit in ("B", "KiB", "MiB", "GiB", "TiB"):
+        if value < 1024.0 or unit == "TiB":
+            if unit == "B":
+                return f"{int(value)} B"
+            return f"{value:.1f} {unit}"
+        value /= 1024.0
+    return f"{num_bytes} B"
+
+
+def _is_bdmv_dir(path: Path) -> bool:
+    return (path / "BDMV" / "PLAYLIST").is_dir() or (path / "BDMV" / "index.bdmv").is_file() or (path / "PLAYLIST").is_dir()
+
+
+def _bdmv_stream_size(path: Path) -> int:
+    stream_dir = path / "BDMV" / "STREAM" if (path / "BDMV" / "STREAM").is_dir() else path / "STREAM"
+    if not stream_dir.is_dir():
+        return 0
+    total = 0
+    for entry in stream_dir.iterdir():
+        try:
+            if entry.is_file():
+                total += entry.stat().st_size
+        except OSError:
+            continue
+    return total
+
+
+def _has_sample_marker(rel_path: Path) -> bool:
+    return any(SAMPLE_RE.search(part) for part in rel_path.parts)
+
+
+def resolve_media_target(raw_path: str) -> tuple[Path, str, bool]:
+    """Resolve a media file, BDMV root, or release folder to an analyzable target."""
+    path = Path(raw_path).expanduser().resolve()
+    if not path.exists():
+        raise FileNotFoundError(f"input not found: {path}")
+
+    if path.is_file():
+        suffix = path.suffix.lower()
+        if suffix not in MEDIA_EXTS:
+            raise ValueError(f"unsupported file type: {path.name}")
+        return path, suffix, False
+
+    if path.is_dir():
+        if _is_bdmv_dir(path):
+            return path, "bdmv", False
+
+        candidates: list[_MediaCandidate] = []
+
+        def _walk(cur: Path, depth: int) -> None:
+            if depth > 3:
+                return
+            try:
+                entries = sorted(cur.iterdir(), key=lambda p: p.name)
+            except OSError:
+                return
+            for entry in entries:
+                if entry.name.startswith("."):
+                    continue
+                try:
+                    if entry.is_dir():
+                        rel = entry.relative_to(path)
+                        if _is_bdmv_dir(entry):
+                            candidates.append(
+                                _MediaCandidate(
+                                    path=entry,
+                                    kind="bdmv",
+                                    size_bytes=_bdmv_stream_size(entry),
+                                    is_sample=_has_sample_marker(rel),
+                                )
+                            )
+                            continue
+                        if depth < 3:
+                            _walk(entry, depth + 1)
+                    elif entry.is_file():
+                        suffix = entry.suffix.lower()
+                        if suffix in MEDIA_EXTS:
+                            rel = entry.relative_to(path)
+                            candidates.append(
+                                _MediaCandidate(
+                                    path=entry,
+                                    kind=suffix,
+                                    size_bytes=entry.stat().st_size,
+                                    is_sample=_has_sample_marker(rel),
+                                )
+                            )
+                except OSError:
+                    continue
+
+        _walk(path, 1)
+        if not candidates:
+            raise FileNotFoundError(f"No .iso, BDMV, .mkv, or .m2ts media found inside {path}")
+
+        non_samples = [c for c in candidates if not c.is_sample]
+        pool = non_samples if non_samples else candidates
+        winner = max(
+            pool,
+            key=lambda c: (c.size_bytes, KIND_PRIORITY.get(c.kind, 0), c.path.name),
+        )
+        return winner.path, winner.kind, True
+
+    raise ValueError(f"unsupported path type: {path}")
+
+
+def inspect_image_digest(image: str) -> str | None:
+    """Return the local sha256:... RepoDigest for image if available."""
+    try:
+        proc = subprocess.run(
+            ["docker", "image", "inspect", "--format", "{{json .RepoDigests}}", image],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+    except FileNotFoundError:
+        return None
+    if proc.returncode != 0 or not proc.stdout.strip():
+        return None
+    try:
+        digests = json.loads(proc.stdout.strip())
+    except json.JSONDecodeError:
+        return None
+    if not isinstance(digests, list):
+        return None
+
+    repo_prefix = image.split("@", 1)[0].rsplit(":", 1)[0]
+    preferred: str | None = None
+    fallback: str | None = None
+    for item in digests:
+        if not isinstance(item, str) or "@sha256:" not in item:
+            continue
+        digest = "sha256:" + item.split("@sha256:", 1)[1].strip()
+        if item.startswith(repo_prefix + "@sha256:"):
+            preferred = digest
+            break
+        if fallback is None:
+            fallback = digest
+    return preferred or fallback
+
+
+def ensure_image(image: str, *, pull: bool = False) -> None:
+    """Ensure image exists locally (or refresh when pull=True), keeping pull logs on stderr."""
+    needs_pull = pull
+    if not needs_pull:
+        proc = subprocess.run(
+            ["docker", "image", "inspect", image],
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+            check=False,
+        )
+        needs_pull = proc.returncode != 0
+    if needs_pull:
+        print(f"[dv_analyze] Pulling {image}...", file=sys.stderr)
+        subprocess.run(
+            ["docker", "pull", image],
+            stdout=sys.stderr,
+            stderr=sys.stderr,
+            check=True,
+        )
+
+
+def build_analyze_docker_cmd(
+    target: Path,
+    *,
+    image: str = DEFAULT_IMAGE,
+    output_dir: str | None = None,
+    temp_dir: str | None = None,
+    platform: str | None = None,
+    sanitize_name: str | None = None,
+    playlist: str | None = None,
+    all_playlists: bool = False,
+    quick_bdinfo: bool = False,
+    verify_residuals: bool = False,
+    skip_dovi: bool = False,
+    probe_mb: int | None = None,
+    image_digest: str | None = None,
+    stdout: bool = False,
+) -> list[str]:
+    """Build the docker run invocation for dv-analyze analyze."""
+    cmd: list[str] = ["docker", "run", "--rm"]
+    if platform:
+        cmd.extend(["--platform", platform])
+
+    parent_dir = target.parent
+    cmd.extend(["-v", f"{parent_dir}:/data:ro"])
+    container_input = f"/data/{target.name}"
+
+    extra_args: list[str] = []
+    if output_dir is not None:
+        out_path = Path(output_dir).expanduser().resolve()
+        out_path.mkdir(parents=True, exist_ok=True)
+        cmd.extend(["-v", f"{out_path}:/out"])
+        extra_args.extend(["--output-dir", "/out"])
+        if stdout:
+            extra_args.append("--stdout")
+    else:
+        extra_args.extend(["--output-dir", "/tmp/dv-out", "--stdout"])
+
+    effective_temp = temp_dir or os.environ.get("DV_ANALYZER_TMPDIR")
+    if effective_temp:
+        scratch_path = Path(effective_temp).expanduser().resolve()
+        scratch_path.mkdir(parents=True, exist_ok=True)
+        cmd.extend(["-v", f"{scratch_path}:/scratch"])
+        extra_args.extend(["--temp-dir", "/scratch"])
+
+    if sanitize_name:
+        extra_args.extend(["--sanitize-name", sanitize_name])
+    if playlist:
+        extra_args.extend(["--playlist", playlist])
+    if all_playlists:
+        extra_args.append("--all-playlists")
+    if quick_bdinfo:
+        extra_args.append("--quick-bdinfo")
+    if verify_residuals:
+        extra_args.append("--verify-residuals")
+    if skip_dovi:
+        extra_args.append("--skip-dovi")
+    if probe_mb is not None and probe_mb > 0:
+        extra_args.extend(["--probe-mb", str(probe_mb)])
+
+    resolved_digest = image_digest if image_digest is not None else inspect_image_digest(image)
+    if resolved_digest:
+        extra_args.extend(["--image-digest", resolved_digest])
+
+    cmd.extend([image, "analyze", container_input, *extra_args])
+    return cmd
+
+
+def _build_analyze_parser(*, prog: str = "dv_analyze") -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(
+        prog=prog,
+        description=(
+            "Analyze a media file (.mkv, .iso, .m2ts), BDMV directory, or release folder "
+            "via xbmc4lyfe/dv-analyzer and emit evidence JSON to stdout by default."
+        ),
+        epilog=(
+            "examples:\n"
+            "  dv_analyze media_folder/\n"
+            "  dv_analyze media_folder/ | jq .\n"
+            "  dv_analyze movie.mkv --verify-residuals\n"
+            "  dv_analyze disc.iso --probe-mb 1024 -o ./out\n"
+            "  dv_analyze disc.iso --temp-dir /fast/tmp\n"
+            "  dv_analyze update | manifest | selftest | version"
+        ),
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+    )
+    parser.add_argument("input_path", help="Media file (.iso/.mkv/.m2ts), BDMV root, or release folder.")
+    parser.add_argument("-o", "--output-dir", help="Also persist bundle files to this directory (disables implicit stdout).")
+    parser.add_argument("--temp-dir", help="Host scratch directory mounted at /scratch (or set DV_ANALYZER_TMPDIR).")
+    parser.add_argument("--image", default=DEFAULT_IMAGE, help=f"Docker image ref (default: {DEFAULT_IMAGE}).")
+    parser.add_argument("--platform", help="Override Docker platform (e.g. linux/amd64, linux/arm64).")
+    parser.add_argument("--pull", action="store_true", help="Pull image before running.")
+    parser.add_argument("--dry-run", action="store_true", help="Print the resolved Docker command to stderr without running it.")
+    parser.add_argument("--sanitize-name", help="Public filename/label replacing internal mount paths.")
+    parser.add_argument("--playlist", help="Specific BDInfo playlist (e.g. 00002.MPLS).")
+    parser.add_argument("--all-playlists", action="store_true", help="Scan all valid playlists in BDInfo.")
+    parser.add_argument("--quick-bdinfo", action="store_true", help="Skip full .m2ts bitrate scanning in BDInfo.")
+    parser.add_argument("--verify-residuals", action="store_true", help="Decode full 10-bit EL to count non-neutral frames.")
+    parser.add_argument("--skip-dovi", action="store_true", help="Skip HEVC extraction and dovi_tool analysis.")
+    parser.add_argument("--probe-mb", type=int, default=0, help="Cap extracted ISO main .m2ts size in MiB (0 = full clip).")
+    parser.add_argument("--image-digest", help="Override sha256:... image digest embedded in provenance.")
+    parser.add_argument("--stdout", action="store_true", help="Print full evidence.json to stdout even when -o/--output-dir is set.")
+    return parser
+
+
+def _build_util_parser(subcmd: str) -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(prog=f"dv_analyze {subcmd}")
+    parser.add_argument("--image", default=DEFAULT_IMAGE, help=f"Docker image ref (default: {DEFAULT_IMAGE}).")
+    parser.add_argument("--platform", help="Override Docker platform (e.g. linux/amd64, linux/arm64).")
+    parser.add_argument("--pull", action="store_true", help="Pull image before running.")
+    parser.add_argument("--dry-run", action="store_true", help="Print Docker command to stderr without running it.")
+    return parser
+
+
+def _run_simple_container_cmd(subcmd: str, rest: list[str]) -> int:
+    args = _build_util_parser(subcmd).parse_args(rest)
+    cmd = ["docker", "run", "--rm"]
+    if args.platform:
+        cmd.extend(["--platform", args.platform])
+    cmd.extend([args.image, subcmd])
+    if args.dry_run:
+        print(shlex.join(cmd), file=sys.stderr)
+        return 0
+    ensure_image(args.image, pull=args.pull)
+    return subprocess.run(cmd, check=False).returncode
+
+
+def main(argv: list[str] | None = None) -> int:
+    args_list = list(sys.argv[1:] if argv is None else argv)
+    if not args_list or args_list[0] in {"-h", "--help"}:
+        _build_analyze_parser().print_help()
+        return 0
+
+    first = args_list[0]
+    if first in {"version", "-V", "--version"}:
+        parser = argparse.ArgumentParser(prog="dv_analyze version")
+        parser.add_argument("--image", default=DEFAULT_IMAGE)
+        parsed = parser.parse_args(args_list[1:])
+        digest = inspect_image_digest(parsed.image) or "not-pulled"
+        print(f"dv_analyze {CLI_VERSION} ({parsed.image}, digest={digest})")
+        return 0
+
+    if first in {"update", "pull"}:
+        parser = argparse.ArgumentParser(prog=f"dv_analyze {first}")
+        parser.add_argument("--image", default=DEFAULT_IMAGE)
+        parser.add_argument("--platform", help="Override Docker platform during manifest inspect.")
+        parsed = parser.parse_args(args_list[1:])
+        subprocess.run(["docker", "pull", parsed.image], check=True)
+        digest = inspect_image_digest(parsed.image)
+        if digest:
+            print(f"Digest: {digest}")
+        cmd = ["docker", "run", "--rm"]
+        if parsed.platform:
+            cmd.extend(["--platform", parsed.platform])
+        cmd.extend([parsed.image, "manifest"])
+        return subprocess.run(cmd, check=False).returncode
+
+    if first in {"manifest", "selftest"}:
+        return _run_simple_container_cmd(first, args_list[1:])
+
+    if first == "analyze":
+        analyze_argv = args_list[1:]
+        parser = _build_analyze_parser(prog="dv_analyze analyze")
+    else:
+        analyze_argv = args_list
+        parser = _build_analyze_parser(prog="dv_analyze")
+
+    args = parser.parse_args(analyze_argv)
+    input_root = Path(args.input_path).expanduser().resolve()
+    try:
+        target, kind, was_discovered = resolve_media_target(args.input_path)
+    except (FileNotFoundError, ValueError) as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        return 1
+
+    if was_discovered:
+        try:
+            rel = target.relative_to(input_root)
+        except ValueError:
+            rel = target.name
+        size_bytes = _bdmv_stream_size(target) if kind == "bdmv" else target.stat().st_size
+        print(f"[dv_analyze] Selected: {rel} ({_format_size(size_bytes)})", file=sys.stderr)
+
+    if not args.dry_run:
+        try:
+            ensure_image(args.image, pull=args.pull)
+        except (FileNotFoundError, subprocess.CalledProcessError) as exc:
+            print(f"Error: failed to pull {args.image}: {exc}", file=sys.stderr)
+            return 1
+
+    cmd = build_analyze_docker_cmd(
+        target,
+        image=args.image,
+        output_dir=args.output_dir,
+        temp_dir=args.temp_dir,
+        platform=args.platform,
+        sanitize_name=args.sanitize_name,
+        playlist=args.playlist,
+        all_playlists=args.all_playlists,
+        quick_bdinfo=args.quick_bdinfo,
+        verify_residuals=args.verify_residuals,
+        skip_dovi=args.skip_dovi,
+        probe_mb=args.probe_mb,
+        image_digest=args.image_digest,
+        stdout=args.stdout,
+    )
+
+    if args.dry_run:
+        print(shlex.join(cmd), file=sys.stderr)
+        return 0
+
+    try:
+        return subprocess.run(cmd, check=False).returncode
+    except FileNotFoundError:
+        print("Error: docker executable not found in PATH", file=sys.stderr)
+        return 127
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

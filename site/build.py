@@ -604,6 +604,10 @@ def build(out: Path, base_url: str | None = None) -> None:
                 shutil.copy2(item, dst_samples / item.name)
     if evidence_dir.is_dir():
         shutil.copytree(evidence_dir, out / "samples" / "evidence")
+    if (ROOT / "install.sh").is_file():
+        shutil.copy2(ROOT / "install.sh", out / "install.sh")
+    if (ROOT / "bin" / "dv_analyze").is_file():
+        shutil.copy2(ROOT / "bin" / "dv_analyze", out / "dv_analyze")
     (out / ".assetsignore").write_text(f"{MARKER}\n**/.lock\n", encoding="utf-8")
 
     index = []

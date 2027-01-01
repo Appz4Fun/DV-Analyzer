@@ -16,7 +16,7 @@ from urllib.parse import unquote, urlsplit
 
 
 FORBIDDEN_RE = re.compile(
-    r"(?:/Users/|/mnt/|/home/|192\.168\.|10\.0\.0\.|http://[^/\s]+:5000|\.local[:/])",
+    r"(?:/Users/|/mnt/|/home/|192\.168\.|10\.0\.0\.|http://[^/\s]+:5000|[a-z0-9-]+\.local[:/])",
     re.I,
 )
 
@@ -80,6 +80,8 @@ def main() -> int:
         "index.html",
         "404.html",
         "search.json",
+        "install.sh",
+        "dv_analyze",
         "samples/dv-p7-fel-sample.mkv",
         "samples/dv-p7-fel-sample.iso",
         "samples/dv-p7-mel-sample.mkv",

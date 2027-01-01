@@ -6,6 +6,36 @@ eyebrow = "Overview · Usage"
 lede = "Pull once on either x86_64 Linux servers or Apple Silicon macOS and emit sanitized JSON plus raw BDInfo, MediaInfo, ffprobe, and dovi_tool reports."
 +++
 
+## Host CLI (`dv_analyze`)
+
+Install the zero-dependency wrapper CLI (`dv_analyze` + `dv-analyze`) into `~/.local/bin` on macOS or Linux (`python3` and `docker` required):
+
+```bash
+curl -fsSL https://dv-analyzer.xbmc4lyfe.com/install.sh | sh
+```
+
+Pass any release folder or media file directly — `dv_analyze` handles bind mounts automatically, selects the main `.iso` / `BDMV` / `.mkv` inside release folders (ignoring small `sample` clips), and writes pure `evidence.json` to `stdout`:
+
+```bash
+# Auto-discover main feature in a folder and emit evidence.json to stdout
+dv_analyze media_folder/
+
+# Pipe directly to jq without container log noise on stdout
+dv_analyze media_folder/ | jq '{input_name, fel_frames: .dovi_tool.fel_frames}'
+
+# Decode full 10-bit enhancement-layer residuals on an MKV or ISO
+dv_analyze movie.mkv --verify-residuals
+
+# Persist evidence.json + raw tool reports to a directory
+dv_analyze disc.iso --probe-mb 1024 -o ./out
+
+# Keep temporary ISO/HEVC extracts on a dedicated scratch disk; pull latest nightly
+dv_analyze disc.iso --temp-dir /fast/tmp
+dv_analyze update
+```
+
+You can override defaults with `--image`, `--pull`, `--platform`, `--dry-run`, or `DV_ANALYZER_TMPDIR`, and inspect image metadata via `dv_analyze manifest`, `dv_analyze selftest`, or `dv_analyze version`.
+
 ## Pull and verify the container
 
 DV-Analyzer publishes dual-architecture (`linux/amd64` and `linux/arm64`) OCI manifests under `xbmc4lyfe/dv-analyzer`:
