@@ -2,6 +2,344 @@
   "schema_version": 1,
   "entries": [
     {
+      "build_date": "2026-12-27",
+      "built_at": "2026-12-27T06:00:00Z",
+      "cutoff_iso": "2026-12-27T06:00:00Z",
+      "image_tag": "2026-12-27-nightly",
+      "updated_nightly_tag": false,
+      "image_digest": "sha256:4a183382b82c3630429412fcbfe8d30c1839a0d9ecc727d87d9207a1750ceb29",
+      "repo_commit": "d9d16a2fbea9b7f242e8f43bc82e6c16af2642c8",
+      "tools": {
+        "bdinfo": {
+          "version": "0.8.0.1",
+          "version_raw": "BDInfo 0.8.0.1",
+          "repo": "UniqProject/BDInfo",
+          "branch": "dev",
+          "commit": "c27439014d11262c4202062954b3702666671f74"
+        },
+        "mediainfo": {
+          "version": "26.12",
+          "version_raw": "MediaInfo Command line, \nMediaInfoLib - v26.12",
+          "repo": "MediaArea/MediaInfo",
+          "branch": "master",
+          "commit": "de95c96222355e19ea9f6e1e7cc51440a48ce729"
+        },
+        "mediainfolib": {
+          "version": "26.12",
+          "repo": "MediaArea/MediaInfoLib",
+          "branch": "master",
+          "commit": "a0ceda7c2c7d738f225e7143405f95e4e8bb671b"
+        },
+        "zenlib": {
+          "version": "0.4.42",
+          "repo": "MediaArea/ZenLib",
+          "branch": "master",
+          "commit": "00ffb442542fdd889a22aa48aee7705aa5e0fc56"
+        },
+        "ffmpeg": {
+          "version": "git-2026-12-27-4bb3912",
+          "version_raw": "ffmpeg version git-2026-12-27-4bb3912 Copyright (c) 2000-2026 the FFmpeg developers",
+          "repo": "FFmpeg/FFmpeg",
+          "branch": "master",
+          "commit": "4bb39122545d627f11db62ff3fb503c1d27218aa"
+        },
+        "ffprobe": {
+          "version": "git-2026-12-27-4bb3912",
+          "version_raw": "ffprobe version git-2026-12-27-4bb3912 Copyright (c) 2007-2026 the FFmpeg developers",
+          "repo": "FFmpeg/FFmpeg",
+          "branch": "master",
+          "commit": "4bb39122545d627f11db62ff3fb503c1d27218aa"
+        },
+        "dovi_tool": {
+          "version": "dovi_tool 9c1340c",
+          "version_raw": "dovi_tool 9c1340c",
+          "repo": "quietvoid/dovi_tool",
+          "branch": "main",
+          "commit": "9c1340cf026e2aabe6df20520d86622f9d791c64"
+        }
+      },
+      "commit_counts": {
+        "Appz4Fun/DV-Analyzer": 0,
+        "UniqProject/BDInfo": 0,
+        "MediaArea/MediaInfo": 0,
+        "MediaArea/MediaInfoLib": 0,
+        "MediaArea/ZenLib": 0,
+        "FFmpeg/FFmpeg": 43,
+        "quietvoid/dovi_tool": 0
+      },
+      "commits_by_repo": {
+        "Appz4Fun/DV-Analyzer": [],
+        "UniqProject/BDInfo": [],
+        "MediaArea/MediaInfo": [],
+        "MediaArea/MediaInfoLib": [],
+        "MediaArea/ZenLib": [],
+        "FFmpeg/FFmpeg": [
+          {
+            "sha": "4bb39122545d627f11db62ff3fb503c1d27218aa",
+            "date": "2026-12-27T03:22:55Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mpegtsenc: group E-AC-3 frames with eac3_frame_merge"
+          },
+          {
+            "sha": "a541a97ee214e4d3b7bfd1535299084bd2fbd08c",
+            "date": "2026-12-27T03:22:55Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/movenc: pack E-AC-3 samples with eac3_frame_merge"
+          },
+          {
+            "sha": "a94a9fdba013f723231d652a5096e002175a7b00",
+            "date": "2026-12-27T03:22:55Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/bsf: add eac3_frame_merge"
+          },
+          {
+            "sha": "17390c2aafca07f5706fd072cc947e185706e8ee",
+            "date": "2026-12-26T21:07:31Z",
+            "author": "Vincent Herbst",
+            "subject": "avformat/movenc: don't end a fragment's track before its written samples"
+          },
+          {
+            "sha": "4b609a0c6056f4f1d8a622051d50ec8061cd4418",
+            "date": "2026-12-26T21:01:15Z",
+            "author": "Sumit Kumar",
+            "subject": "avcodec/cbs_av1: widen the tile position and height fields"
+          },
+          {
+            "sha": "ff2139650f55e603dca137d5741a00ddd0e85127",
+            "date": "2026-12-26T21:00:59Z",
+            "author": "Sumit Kumar",
+            "subject": "avcodec/vp9: honor skip_frame"
+          },
+          {
+            "sha": "196fc5cb9ef80bf17edc08edd02589c59a79e2f8",
+            "date": "2026-12-26T21:00:49Z",
+            "author": "Sumit Kumar",
+            "subject": "avfilter: check the channels option parse result"
+          },
+          {
+            "sha": "22475550f8583ce59bc0d3ca5b07cac5f05030d6",
+            "date": "2026-12-26T21:00:25Z",
+            "author": "Sumit Kumar",
+            "subject": "avfilter/formats: fix channel layout compaction in merge"
+          },
+          {
+            "sha": "ae5356eceda462f96804213232d9ea960b6bc320",
+            "date": "2026-12-26T20:40:27Z",
+            "author": "Baptiste Coudurier",
+            "subject": "swresample/aarch64: simplify and speed up float to s16"
+          },
+          {
+            "sha": "9e20ee5d6f7c6fe4da15f1013f82b10f06d4c63d",
+            "date": "2026-12-26T20:40:27Z",
+            "author": "Baptiste Coudurier",
+            "subject": "swresample/aarch64: round float to s16 like C"
+          },
+          {
+            "sha": "dfb79573cb111ae5c2bdfb64b8172f15989ae993",
+            "date": "2026-12-26T20:40:27Z",
+            "author": "Baptiste Coudurier",
+            "subject": "checkasm/swri_audio_convert: test float to s16 conversion"
+          },
+          {
+            "sha": "df9fa37cc4babeefac8072278c2918d98f06f7cd",
+            "date": "2026-12-26T20:40:27Z",
+            "author": "Baptiste Coudurier",
+            "subject": "swresample/x86: extend audio conversion lengths to 64 bits"
+          },
+          {
+            "sha": "6adea9b0f02b051e5c46f84189ccc23699a558aa",
+            "date": "2026-12-26T20:36:52Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/vdpau_mpeg4: set the coding type for P pictures"
+          },
+          {
+            "sha": "791a8facdb3bfb1b6963b61dc5dbbcf13072a190",
+            "date": "2026-12-26T20:36:52Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/{nvdec,vaapi,vdpau}_mpeg4: don't read MPEG-4 fields with H.263"
+          },
+          {
+            "sha": "b07114a6ae3e172e4c9bede73aea67f668982751",
+            "date": "2026-12-26T20:36:52Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/mpeg4videodec: keep the VOP clock in decoder state"
+          },
+          {
+            "sha": "d1f5820bf58c78a32ac60b31ec55ad2e1b3c2820",
+            "date": "2026-12-26T20:26:27Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/movenc: write the iTunes sort tags and purchase date"
+          },
+          {
+            "sha": "13f6e2e157ff6d9e0a64dc49b6cd9eda1ea3793d",
+            "date": "2026-12-26T20:26:27Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mov: preserve QuickTime metadata on remux"
+          },
+          {
+            "sha": "95f587c3644ac10cb21f23dfebb477bc9667ade2",
+            "date": "2026-12-26T20:26:27Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mov: preserve author credit on remux"
+          },
+          {
+            "sha": "a8a6a53ee8e1017f8f0809e7a751f99cf8486d38",
+            "date": "2026-12-26T19:05:44Z",
+            "author": "sgmihai",
+            "subject": "avcodec/vvc: export SPS profile and level to the codec context"
+          },
+          {
+            "sha": "d1fe9127943b4556c4b08a9da66933394a913e57",
+            "date": "2026-12-26T15:08:18Z",
+            "author": "Dale Curtis",
+            "subject": "avformat/demux: do not require frame_size without a decoder"
+          },
+          {
+            "sha": "65a7c554fe200af5911f90c19c1ee06717434cf1",
+            "date": "2026-12-26T12:06:48Z",
+            "author": "Wu Jianhua",
+            "subject": "Changelog: the VVC decoder supports multilayer bitstreams"
+          },
+          {
+            "sha": "2c5463ff54521e71ee296b7ce5d71bb9c9294c3a",
+            "date": "2026-12-26T12:06:48Z",
+            "author": "Wu Jianhua",
+            "subject": "lavc: bump minor after VVC multilayer support"
+          },
+          {
+            "sha": "f2cd2d00507fe8b9b6ed8f97efbc40f2d621a4f9",
+            "date": "2026-12-26T12:06:48Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc_parser: assemble multilayer access units"
+          },
+          {
+            "sha": "b08bff9e1087757d1a79402be60d1afc13757a17",
+            "date": "2026-12-26T12:06:48Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/dec: derive the type of pictures with mixed NAL unit types"
+          },
+          {
+            "sha": "5fda96aae7b1f8af2a0e56c4b16b3466636cceaf",
+            "date": "2026-12-26T12:06:48Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/dec: support multilayer decoding"
+          },
+          {
+            "sha": "99b5474e770fe20e5e861a3f591d5230f8a782fe",
+            "date": "2026-12-26T12:06:48Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/dec: restrict hardware formats to single-layer decoding"
+          },
+          {
+            "sha": "b5466e7f1da19f62499b49ae93395e0c0f18210e",
+            "date": "2026-12-26T12:06:48Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/ctu: fix the MMVD offset sign for zero POC distances"
+          },
+          {
+            "sha": "9f855f43ea0db1f9af4d779caa691028cd41bca8",
+            "date": "2026-12-26T12:06:48Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/mvs: compare layers for history-based MVP candidates"
+          },
+          {
+            "sha": "05b7893fbc169f700cb78ca1ef0f47c100ac616e",
+            "date": "2026-12-26T12:06:48Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc/filter: distinguish layers in deblocking reference comparisons"
+          },
+          {
+            "sha": "552419b7e4e00a0559939ca0953e09535af1b505",
+            "date": "2026-12-26T12:06:48Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc_parser: handle pictures with mixed NAL unit types"
+          },
+          {
+            "sha": "904067b5e2b97315aa42dc3ff66e4f59c25f4ab2",
+            "date": "2026-12-26T12:06:48Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/cbs_h266: derive POC and AU boundaries per layer"
+          },
+          {
+            "sha": "bb08d11d71b4fea77ad2b9fce355a1651825eeea",
+            "date": "2026-12-26T12:06:48Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/vvc_parser: keep prefix NAL units with their picture"
+          },
+          {
+            "sha": "69688da886acb718d328b27761fc84f48d8546b3",
+            "date": "2026-12-26T12:06:48Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/cbs_h266: retain the VPS referenced by each slice"
+          },
+          {
+            "sha": "186900f4e46c65423c733858bf8cfbade460f58b",
+            "date": "2026-12-26T12:06:48Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/cbs_h266: store derived VPS output layer sets"
+          },
+          {
+            "sha": "e26ddb561fd96e2fb6ad2021f2ad9baf70ae03f8",
+            "date": "2026-12-26T12:06:48Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/cbs_h266: keep NAL and VCL sublayer HRD parameters separate"
+          },
+          {
+            "sha": "6969adad64e76ebf92d408b2bc40c30612cf670d",
+            "date": "2026-12-26T12:06:48Z",
+            "author": "Wu Jianhua",
+            "subject": "avcodec/cbs_h266: fix parsing and storage of VPS OLS timing HRD parameters"
+          },
+          {
+            "sha": "cde63c85328c5639291f46d42b570a91818746e7",
+            "date": "2026-12-26T12:06:48Z",
+            "author": "Wu Jianhua",
+            "subject": "doc/decoders: document the VVC decoder"
+          },
+          {
+            "sha": "e14354e603f0f34530b8d0445eba75e63dce7dfc",
+            "date": "2026-12-26T07:02:46Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/rmdec: skip empty packets"
+          },
+          {
+            "sha": "7280b7c9a5b05428fc9f20a2d9893407dfd45b63",
+            "date": "2026-12-26T07:02:46Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/gsmdec: fix the 1 and 2-bit levels of the MSN modes"
+          },
+          {
+            "sha": "e169b64c60256b8492391c7d963d4a794e8abdee",
+            "date": "2026-12-26T07:02:46Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/vivo: flag the H.263 keyframes"
+          },
+          {
+            "sha": "7d242bf849867ec6997ab9fdb6c4e7519bba03ab",
+            "date": "2026-12-26T07:02:46Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/vivo: fix the codecs of versions 0 and 2"
+          },
+          {
+            "sha": "8d18d885679d7537f20bf55cd2c0ed5cb4f66d5f",
+            "date": "2026-12-26T07:01:38Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/riff: map WAVE format 0x7361 to AMR-NB"
+          },
+          {
+            "sha": "2ce2c39c370be6ff7adba7b437aa5dfcce7dd483",
+            "date": "2026-12-26T07:01:38Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/avidec: stop at the end of a complete RIFF"
+          }
+        ],
+        "quietvoid/dovi_tool": []
+      },
+      "ai_model": "claude-opus-5-6",
+      "ai_effort": "medium",
+      "summary_md": "# DV-Analyzer Nightly: 2026-12-27\n\n**Image:** `xbmc4lyfe/dv-analyzer:2026-12-27-nightly`\n**Previous nightly:** 2026-12-26\n\nAll 43 new commits in this build come from FFmpeg. The main changes are multilayer VVC decoding and a new E-AC-3 frame-merging bitstream filter.\n\n## FFmpeg / ffprobe (`git-2026-12-27-4bb3912`)\n\n### VVC / H.266\n- **Multilayer support:** The decoder now supports multilayer bitstreams, and the parser assembles multilayer access units. Hardware formats are restricted to single-layer decoding. The libavcodec minor version was bumped.\n- **Layer-aware decoding:** Layers are now distinguished in deblocking reference comparisons and history-based MVP candidates. POC and AU boundaries are derived per layer.\n- **Mixed NAL unit types:** The parser handles pictures with mixed NAL unit types, and the decoder derives their picture type.\n- **Parser and decoder fixes:** Prefix NAL units stay with their picture, and the MMVD offset sign is fixed for zero POC distances.\n- **Bitstream parsing (`cbs_h266`):**\n  - Fixed parsing and storage of VPS OLS timing HRD parameters.\n  - NAL and VCL sublayer HRD parameters are kept separate.\n  - Derived VPS output layer sets are stored, and the VPS referenced by each slice is retained.\n- **Metadata and docs:** SPS profile and level are exported to the codec context, and the VVC decoder is now documented.\n\n### E-AC-3\n- Added the `eac3_frame_merge` bitstream filter.\n- The MOV muxer uses it to pack E-AC-3 samples, and the MPEG-TS muxer uses it to group frames.\n\n### MOV / MP4\n- QuickTime metadata and author credit are preserved on remux.\n- iTunes sort tags and purchase date are now written.\n- A fragment's track no longer ends before its written samples.\n\n### Other video codecs\n- **AV1:** Widened the tile position and height fields in `cbs_av1`.\n- **VP9:** The decoder now honors `skip_frame`.\n- **MPEG-4:**\n  - The VOP clock is kept in decoder state.\n  - NVDEC, VAAPI, and VDPAU no longer read MPEG-4 fields with H.263.\n  - VDPAU sets the coding type for P pictures.\n\n### Other demuxing and format handling\n- **Demux core:** `frame_size` is no longer required when there is no decoder.\n- **AVI:** Demuxing stops at the end of a complete RIFF.\n- **RIFF:** WAVE format `0x7361` is mapped to AMR-NB.\n- **RealMedia:** Empty packets are skipped.\n- **Vivo:** Fixed the codecs for versions 0 and 2, and H.263 keyframes are now flagged.\n\n### Audio and filters\n- **swresample (AArch64):** Float to s16 conversion is simpler and faster, and now rounds like the C implementation. A `checkasm` test was added for this conversion.\n- **swresample (x86):** Audio conversion lengths are extended to 64 bits.\n- **GSM:** Fixed the 1-bit and 2-bit levels of the MSN modes.\n- **avfilter:** Fixed channel layout compaction in merge, and the `channels` option parse result is now checked.\n\n## No New Commits\nDV-Analyzer, BDInfo, MediaInfo, MediaInfoLib, ZenLib, and dovi_tool have no new commits since the previous nightly.\n\n## Tool Versions\n\n| Tool | Version | Source commit |\n|---|---|---|\n| BDInfo | 0.8.0.1 | `c27439014d11` (dev) |\n| MediaInfo | 26.12 | `de95c9622235` (master) |\n| MediaInfoLib | 26.12 | `a0ceda7c2c7d` (master) |\n| ZenLib | 0.4.42 | `00ffb442542f` (master) |\n| FFmpeg / ffprobe | git-2026-12-27-4bb3912 | `4bb39122545d` (master) |\n| dovi_tool | 9c1340c | `9c1340cf026e` (main) |"
+    },
+    {
       "build_date": "2026-12-26",
       "built_at": "2026-12-26T06:00:00Z",
       "cutoff_iso": "2026-12-26T06:00:00Z",
