@@ -2,6 +2,202 @@
   "schema_version": 1,
   "entries": [
     {
+      "build_date": "2027-01-01",
+      "built_at": "2027-01-01T14:14:19Z",
+      "cutoff_iso": "",
+      "image_tag": "2027-01-01-nightly",
+      "updated_nightly_tag": true,
+      "image_digest": "sha256:d384d0a492ffad8ba753a317df4a6a1206bb1ec0674451e8476ef0f6a7a0f994",
+      "repo_commit": "96c86f5bc4d7d526f43327307ae8cc8410edc40d",
+      "tools": {
+        "bdinfo": {
+          "version": "0.8.0.1",
+          "version_raw": "BDInfo 0.8.0.1",
+          "repo": "UniqProject/BDInfo",
+          "branch": "dev",
+          "commit": "c27439014d11262c4202062954b3702666671f74"
+        },
+        "mediainfo": {
+          "version": "26.12",
+          "version_raw": "MediaInfo Command line, \nMediaInfoLib - v26.12",
+          "repo": "MediaArea/MediaInfo",
+          "branch": "master",
+          "commit": "e0ccfec27981e982d8e34313f087eaec71bf39e7"
+        },
+        "mediainfolib": {
+          "version": "26.12",
+          "repo": "MediaArea/MediaInfoLib",
+          "branch": "master",
+          "commit": "3648167d0285e3f18968e257b0190667e068b878"
+        },
+        "zenlib": {
+          "version": "0.4.42",
+          "repo": "MediaArea/ZenLib",
+          "branch": "master",
+          "commit": "ee449fb1f906ff64304ad5ad7676dceb0a9c6862"
+        },
+        "ffmpeg": {
+          "version": "git-2027-01-01-0b184ef",
+          "version_raw": "ffmpeg version git-2027-01-01-0b184ef Copyright (c) 2000-2027 the FFmpeg developers",
+          "repo": "FFmpeg/FFmpeg",
+          "branch": "master",
+          "commit": "0b184efe5abe673ad2cb6b94414303e340e1b7d9"
+        },
+        "ffprobe": {
+          "version": "git-2027-01-01-0b184ef",
+          "version_raw": "ffprobe version git-2027-01-01-0b184ef Copyright (c) 2007-2027 the FFmpeg developers",
+          "repo": "FFmpeg/FFmpeg",
+          "branch": "master",
+          "commit": "0b184efe5abe673ad2cb6b94414303e340e1b7d9"
+        },
+        "dovi_tool": {
+          "version": "dovi_tool 9752fa9",
+          "version_raw": "dovi_tool 9752fa9",
+          "repo": "quietvoid/dovi_tool",
+          "branch": "main",
+          "commit": "9752fa9dc11c5536c24ae683f869c2e058a823d3"
+        }
+      },
+      "commit_counts": {
+        "Appz4Fun/DV-Analyzer": 3,
+        "UniqProject/BDInfo": 0,
+        "MediaArea/MediaInfo": 0,
+        "MediaArea/MediaInfoLib": 5,
+        "MediaArea/ZenLib": 0,
+        "FFmpeg/FFmpeg": 11,
+        "quietvoid/dovi_tool": 0
+      },
+      "commits_by_repo": {
+        "Appz4Fun/DV-Analyzer": [
+          {
+            "sha": "96c86f5bc4d7d526f43327307ae8cc8410edc40d",
+            "date": "2027-01-01T01:27:25-06:00",
+            "author": "XBMC 4 Lyfe",
+            "subject": "Report six Dolby Vision activity classifications (#1)"
+          },
+          {
+            "sha": "286b0b5ff64e2fd57270b36ed3bdece29d8d0c37",
+            "date": "2026-12-31T23:50:22-06:00",
+            "author": "xbmc4lyfe",
+            "subject": "feat(ci): auto-sync Docker Hub overview and AI changelog"
+          },
+          {
+            "sha": "28b00bf90c4e878473a571637c2630819990a7da",
+            "date": "2026-12-31T22:49:31-06:00",
+            "author": "xbmc4lyfe",
+            "subject": "feat(cli): add dv_analyze Docker host wrapper and one-line installer"
+          }
+        ],
+        "UniqProject/BDInfo": [],
+        "MediaArea/MediaInfo": [],
+        "MediaArea/MediaInfoLib": [
+          {
+            "sha": "3648167d0285e3f18968e257b0190667e068b878",
+            "date": "2027-01-01T12:01:03Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3327 from JeromeMartinez/fix-durations-mxf-matrix-st337"
+          },
+          {
+            "sha": "33d911ed30127389db4f967384c6cae4ca905981",
+            "date": "2027-01-01T06:46:35Z",
+            "author": "Jerome Martinez",
+            "subject": "SMPTE ST 337: data burst cut by the frame wrapping of MXF"
+          },
+          {
+            "sha": "fc526113bf7dfdc99d2670b28bb0050722d954cf",
+            "date": "2027-01-01T06:46:35Z",
+            "author": "Jerome Martinez",
+            "subject": "MXF: color labels having their 2 halves swapped"
+          },
+          {
+            "sha": "029c1d6198782866fab310e9e7d6d07de00bad03",
+            "date": "2027-01-01T06:46:35Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-PS: duration with several clock discontinuities"
+          },
+          {
+            "sha": "f700eefcdfea10621a4a63c49d1f66ca75f951bb",
+            "date": "2027-01-01T00:51:04Z",
+            "author": "Jerome Martinez",
+            "subject": "AVC: duration with leading pictures, 1 picture order count per frame, or 2 views"
+          }
+        ],
+        "MediaArea/ZenLib": [],
+        "FFmpeg/FFmpeg": [
+          {
+            "sha": "0b184efe5abe673ad2cb6b94414303e340e1b7d9",
+            "date": "2027-01-01T13:53:13Z",
+            "author": "Andreas Rheinhardt",
+            "subject": "configure: Bump CONFIG_THIS_YEAR to 2027"
+          },
+          {
+            "sha": "70efb289e6396942ca33a6315a58689a4f5a38c6",
+            "date": "2027-01-01T12:48:13Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate: add dynaudnorm tests"
+          },
+          {
+            "sha": "b0a525e6f03a3c8396c8fde341067792a45ccd7f",
+            "date": "2027-01-01T12:48:13Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/af_dynaudnorm: do not fade out next to frames below the threshold"
+          },
+          {
+            "sha": "f452f55ad87f06d3c6a39d208431e61ae722c459",
+            "date": "2027-01-01T12:48:13Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/af_dynaudnorm: apply the threshold to the right frames"
+          },
+          {
+            "sha": "98908e3a4ec2c10e885a0c3332bf6b1d86533ef8",
+            "date": "2027-01-01T10:29:45Z",
+            "author": "hyena",
+            "subject": "fate/h264: add error concealment motion-state tests"
+          },
+          {
+            "sha": "6e6087cf052c83ef17fad9147d383571cf5127ac",
+            "date": "2027-01-01T10:29:45Z",
+            "author": "hyena",
+            "subject": "avcodec/error_resilience: validate motion used by concealment filtering"
+          },
+          {
+            "sha": "9287da694d50b9d70b1255febf0c183bd6c063d8",
+            "date": "2027-01-01T10:29:45Z",
+            "author": "hyena",
+            "subject": "avcodec/h264dec: reject incomplete ER references and store concealed motion"
+          },
+          {
+            "sha": "551acb396c2f3af634061e7c8aa0ef1084efdc03",
+            "date": "2027-01-01T10:29:45Z",
+            "author": "hyena",
+            "subject": "avcodec/error_resilience: guard DC and deblocking by pixel format"
+          },
+          {
+            "sha": "a44b8c1a463c88fdab658a3a734431c5435f4b8f",
+            "date": "2027-01-01T10:29:45Z",
+            "author": "hyena",
+            "subject": "avcodec/error_resilience: reject unavailable H.264 motion predictors"
+          },
+          {
+            "sha": "35852c6eb7c223c5fb454acb71a151bfba767199",
+            "date": "2027-01-01T10:29:45Z",
+            "author": "hyena",
+            "subject": "avcodec/error_resilience: await H.264 reference rows and completion"
+          },
+          {
+            "sha": "570ac8c2d500c7a7c0a880dc1c985c9a766f934a",
+            "date": "2027-01-01T08:23:43Z",
+            "author": "Jiasheng Jiang",
+            "subject": "avformat/tls_schannel: check av_malloc() return value in der_to_pem()"
+          }
+        ],
+        "quietvoid/dovi_tool": []
+      },
+      "ai_model": "claude-opus-5-6",
+      "ai_effort": "medium",
+      "summary_md": "# DV-Analyzer Nightly: 2027-01-01\n\n**Image:** `xbmc4lyfe/dv-analyzer:2027-01-01-nightly`\n**Changes since:** 2026-12-31\n\n## Highlights\n- DV-Analyzer now reports six Dolby Vision activity classifications.\n- A new `dv_analyze` Docker host wrapper is available with a one-line installer.\n- MediaInfoLib receives duration fixes for AVC and MPEG-PS, plus MXF handling fixes.\n- FFmpeg receives a series of H.264 error concealment changes.\n\n## DV-Analyzer\n- **Analysis:** Report six Dolby Vision activity classifications (#1) (`96c86f5bc4`)\n- **CLI:** Add `dv_analyze` Docker host wrapper and one-line installer (`28b00bf90c`)\n- **CI:** Auto-sync the Docker Hub overview and AI changelog (`286b0b5ff6`)\n\n## MediaInfoLib\nChanges merged via PR #3327 (`3648167d02`):\n- **AVC:** Duration handling with leading pictures, one picture order count per frame, or two views (`f700eefcdf`)\n- **MPEG-PS:** Duration handling with several clock discontinuities (`029c1d6198`)\n- **MXF:** Handling of color labels with their two halves swapped (`fc526113bf`)\n- **SMPTE ST 337:** Handling of data bursts cut by MXF frame wrapping (`33d911ed30`)\n\n## FFmpeg / ffprobe\n\n**H.264 and error resilience**\n- Await H.264 reference rows and completion (`35852c6eb7`)\n- Reject unavailable H.264 motion predictors (`a44b8c1a46`)\n- Guard DC and deblocking by pixel format (`551acb396c`)\n- Reject incomplete error resilience references and store concealed motion (`9287da694d`)\n- Validate motion used by concealment filtering (`6e6087cf05`)\n- Add FATE tests for error concealment motion state (`98908e3a4e`)\n\n**Audio filter (`dynaudnorm`)**\n- Apply the threshold to the right frames (`f452f55ad8`)\n- Do not fade out next to frames below the threshold (`b0a525e6f0`)\n- Add FATE tests (`70efb289e6`)\n\n**Other**\n- Check the `av_malloc()` return value in `der_to_pem()` in the Schannel TLS code (`570ac8c2d5`)\n- Bump `CONFIG_THIS_YEAR` to 2027 (`0b184efe5a`)\n\n## No New Commits\nBDInfo, MediaInfo, ZenLib, and dovi_tool\n\n## Tool Versions\n\n| Tool | Version | Source commit |\n|---|---|---|\n| BDInfo | 0.8.0.1 | `c27439014d11` (dev) |\n| MediaInfo | 26.12 | `e0ccfec27981` (master) |\n| MediaInfoLib | 26.12 | `3648167d0285` (master) |\n| ZenLib | 0.4.42 | `ee449fb1f906` (master) |\n| FFmpeg / ffprobe | git-2027-01-01-0b184ef | `0b184efe5abe` (master) |\n| dovi_tool | 9752fa9 | `9752fa9dc11c` (main) |"
+    },
+    {
       "build_date": "2026-12-31",
       "built_at": "2026-12-31T23:59:59Z",
       "cutoff_iso": "2026-12-31T23:59:59Z",
