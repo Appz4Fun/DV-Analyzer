@@ -2,6 +2,1186 @@
   "schema_version": 1,
   "entries": [
     {
+      "build_date": "2026-12-26",
+      "built_at": "2026-12-26T06:00:00Z",
+      "cutoff_iso": "2026-12-26T06:00:00Z",
+      "image_tag": "2026-12-26-nightly",
+      "updated_nightly_tag": false,
+      "image_digest": "sha256:a552f4f9892b7e7126e0fa6f7838171835057b10c046cb0f256789a4de3e9698",
+      "repo_commit": "e861c3c2b1fbd9791c3961e5b1ce3d8f68f42ed1",
+      "tools": {
+        "bdinfo": {
+          "version": "0.8.0.1",
+          "version_raw": "BDInfo 0.8.0.1",
+          "repo": "UniqProject/BDInfo",
+          "branch": "dev",
+          "commit": "c27439014d11262c4202062954b3702666671f74"
+        },
+        "mediainfo": {
+          "version": "26.12",
+          "version_raw": "MediaInfo Command line, \nMediaInfoLib - v26.12",
+          "repo": "MediaArea/MediaInfo",
+          "branch": "master",
+          "commit": "de95c96222355e19ea9f6e1e7cc51440a48ce729"
+        },
+        "mediainfolib": {
+          "version": "26.12",
+          "repo": "MediaArea/MediaInfoLib",
+          "branch": "master",
+          "commit": "a0ceda7c2c7d738f225e7143405f95e4e8bb671b"
+        },
+        "zenlib": {
+          "version": "0.4.42",
+          "repo": "MediaArea/ZenLib",
+          "branch": "master",
+          "commit": "00ffb442542fdd889a22aa48aee7705aa5e0fc56"
+        },
+        "ffmpeg": {
+          "version": "git-2026-12-26-150ca74",
+          "version_raw": "ffmpeg version git-2026-12-26-150ca74 Copyright (c) 2000-2026 the FFmpeg developers",
+          "repo": "FFmpeg/FFmpeg",
+          "branch": "master",
+          "commit": "150ca74f51326baef07f35a9f24bbdc868ba35dd"
+        },
+        "ffprobe": {
+          "version": "git-2026-12-26-150ca74",
+          "version_raw": "ffprobe version git-2026-12-26-150ca74 Copyright (c) 2007-2026 the FFmpeg developers",
+          "repo": "FFmpeg/FFmpeg",
+          "branch": "master",
+          "commit": "150ca74f51326baef07f35a9f24bbdc868ba35dd"
+        },
+        "dovi_tool": {
+          "version": "dovi_tool 9c1340c",
+          "version_raw": "dovi_tool 9c1340c",
+          "repo": "quietvoid/dovi_tool",
+          "branch": "main",
+          "commit": "9c1340cf026e2aabe6df20520d86622f9d791c64"
+        }
+      },
+      "commit_counts": {
+        "Appz4Fun/DV-Analyzer": 0,
+        "UniqProject/BDInfo": 0,
+        "MediaArea/MediaInfo": 3,
+        "MediaArea/MediaInfoLib": 2,
+        "MediaArea/ZenLib": 0,
+        "FFmpeg/FFmpeg": 178,
+        "quietvoid/dovi_tool": 0
+      },
+      "commits_by_repo": {
+        "Appz4Fun/DV-Analyzer": [],
+        "UniqProject/BDInfo": [],
+        "MediaArea/MediaInfo": [
+          {
+            "sha": "de95c96222355e19ea9f6e1e7cc51440a48ce729",
+            "date": "2026-12-26T02:42:26Z",
+            "author": "Maxime Gervais",
+            "subject": "Use pre-generated skeleton for macOS dmg layout"
+          },
+          {
+            "sha": "4879e9622a3d5a15e5f6695120c39c800a8b1425",
+            "date": "2026-12-25T21:05:33Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #1390 from g-maxime/aftermerge"
+          },
+          {
+            "sha": "976ea24c8d1741b99a5921d7a10662cec826de32",
+            "date": "2026-12-17T22:37:34Z",
+            "author": "Maxime Gervais",
+            "subject": "Fix version update for UWP packages"
+          }
+        ],
+        "MediaArea/MediaInfoLib": [
+          {
+            "sha": "a0ceda7c2c7d738f225e7143405f95e4e8bb671b",
+            "date": "2026-12-25T12:13:26Z",
+            "author": "cjee21",
+            "subject": "AV2: Update to latest ISO Media File Format Binding draft"
+          },
+          {
+            "sha": "ccbaeb938f10abdbf0693910cedf1586a95a2722",
+            "date": "2026-12-25T12:13:26Z",
+            "author": "cjee21",
+            "subject": "Fix inconsistency, DefaultLanguage.csv & MediaInfo_Config_Automatic.cpp"
+          }
+        ],
+        "MediaArea/ZenLib": [],
+        "FFmpeg/FFmpeg": [
+          {
+            "sha": "150ca74f51326baef07f35a9f24bbdc868ba35dd",
+            "date": "2026-12-26T04:59:02Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/wtvdec: reject a cpfilters media type within a cpfilters media type"
+          },
+          {
+            "sha": "7beec606773180ace81c0276a71586dee3521f2d",
+            "date": "2026-12-26T04:59:02Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/wtvdec: seek to the next chunk by its position"
+          },
+          {
+            "sha": "84b8ab1d87ba96221259e17264ba3de9ede35cfb",
+            "date": "2026-12-26T04:59:02Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/sbgdec: limit the nesting of blocks to 100"
+          },
+          {
+            "sha": "32417dd5c1f48ea463145eb49ceb8fcbccbd38ce",
+            "date": "2026-12-26T04:59:02Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/nutdec: resync when the size of a skipped packet is negative"
+          },
+          {
+            "sha": "1ee1d12b6e4342724f5717b400664699b4535543",
+            "date": "2026-12-26T04:59:02Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/mpc8: parse the seek table only for the first SO chunk"
+          },
+          {
+            "sha": "69b640096350df77e852df913fae7c030d7c9ef7",
+            "date": "2026-12-26T04:59:02Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/subtitles: do not compare events that share their data"
+          },
+          {
+            "sha": "45f10ea3af79470557d580d88093cd8bf2477337",
+            "date": "2026-12-26T04:59:02Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/lrcdec: share the text of a line between its timestamps"
+          },
+          {
+            "sha": "ea09fb8dab6ecd9119826f1b5c7c0269e7db9919",
+            "date": "2026-12-26T04:51:21Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/dashenc,hlsenc: fail when a codec has no codec string"
+          },
+          {
+            "sha": "782fe4b75f5e0accf90ace5eb758cf92e167f06e",
+            "date": "2026-12-26T04:51:21Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/codecstring: write hvc1 for HEVC without an hvc1 or hev1 tag"
+          },
+          {
+            "sha": "2416f2537dd126f9a3f6f2002fd53be92fb51f0a",
+            "date": "2026-12-26T04:51:21Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat: signal the MPEG-2 video profile in codec strings and MP4"
+          },
+          {
+            "sha": "964f8daaca4653f607103311067cf3f79b738ac0",
+            "date": "2026-12-26T04:51:21Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat: signal output audio codec strings in DASH and HLS"
+          },
+          {
+            "sha": "ed20d8e9316acfd5b808fdc7636cb5320a95a99c",
+            "date": "2026-12-26T04:51:21Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/aacdec: report HE-AACv2 when PS is explicitly signaled"
+          },
+          {
+            "sha": "cda5e2557c2951c93ea6c022dadc683004c22913",
+            "date": "2026-12-26T04:20:35Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/http: do not seek in a context opened for writing"
+          },
+          {
+            "sha": "532622207a2fa7448700cb4a72b9b21e9dd3294f",
+            "date": "2026-12-26T04:20:35Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/http: do not call inflate() again without new input or output"
+          },
+          {
+            "sha": "5ece90295e65aee37c8e27642dcb85bdf1d57d1b",
+            "date": "2026-12-26T04:20:35Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/concatdec: open the current file again on seek when it has no context"
+          },
+          {
+            "sha": "da7f582947d3bc9737880727321b02db92fc071e",
+            "date": "2026-12-26T04:20:35Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/concatdec: drop the seek bounds of try_seek() that are outside the int64 range"
+          },
+          {
+            "sha": "27063220bfe8be10ce62e724fc2427c7faf76cc6",
+            "date": "2026-12-26T04:20:35Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/dashdec: drop packets of streams the representation did not have when it was opened"
+          },
+          {
+            "sha": "5bd100db87cae42a01fbf2b8e6b47c0166a89144",
+            "date": "2026-12-26T04:20:35Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/dashdec: return AVERROR_EXIT when reading a packet is interrupted"
+          },
+          {
+            "sha": "e97a942a2324915186c8e0ba27dc4c1b405ad852",
+            "date": "2026-12-26T04:20:35Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/dashdec: count the terminator in the URL buffer size"
+          },
+          {
+            "sha": "a926ef46d9d6a568fdbfb879621395dd4076a8ed",
+            "date": "2026-12-26T04:20:35Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/ftp: take everything after the facts as the MLSD file name"
+          },
+          {
+            "sha": "4dc976ab998b758ee5967c0c27c13cd3522d5574",
+            "date": "2026-12-26T04:20:35Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/ftp: skip MLSD facts without a value"
+          },
+          {
+            "sha": "9dec80d05bca069ce0e45bfe30d3e92fcad9783c",
+            "date": "2026-12-26T04:20:35Z",
+            "author": "Steven Liu",
+            "subject": "avformat/dashdec: remove xmlCleanupParser"
+          },
+          {
+            "sha": "33bd1a2419912c38ebc6580c3549527f2ed8705b",
+            "date": "2026-12-26T04:14:16Z",
+            "author": "Michael Niedermayer",
+            "subject": "tests/fate/filter-video: add yadif tests with chroma planes of 1 and 2 lines"
+          },
+          {
+            "sha": "46baed3ca7e1d24d33a6cd6ad9e1094f578b3aa7",
+            "date": "2026-12-26T04:14:16Z",
+            "author": "Michael Niedermayer",
+            "subject": "tests/fate/filter-video: add phase tests with a negative linesize"
+          },
+          {
+            "sha": "2f3e57b59eef8ce3110e8b8ddd5c6aaaafe42052",
+            "date": "2026-12-26T04:14:16Z",
+            "author": "Michael Niedermayer",
+            "subject": "tests/fate/filter-video: add fieldhint tests with odd plane heights"
+          },
+          {
+            "sha": "3051625465e0d1383cc645dd18efee124837df56",
+            "date": "2026-12-26T04:14:16Z",
+            "author": "Michael Niedermayer",
+            "subject": "tests/fate/filter-video: add a colormatrix test with an odd height"
+          },
+          {
+            "sha": "d706c8cd5e3e3d3e38a61fcec5f96f53c236fda8",
+            "date": "2026-12-26T04:14:16Z",
+            "author": "Michael Niedermayer",
+            "subject": "tests/fate/filter-video: add tinterlace tests with an odd height in the modes that double it"
+          },
+          {
+            "sha": "02824a8a2ed1a7f08582aaf646ef46d273d080a4",
+            "date": "2026-12-26T04:14:16Z",
+            "author": "Michael Niedermayer",
+            "subject": "tests/fate/filter-video: add interlace tests with fields of 1 and 2 lines"
+          },
+          {
+            "sha": "e64f4428114820e414c6958c316d2dec12aa6b33",
+            "date": "2026-12-26T04:14:16Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter/vf_bwdif: do not shift a negative linesize"
+          },
+          {
+            "sha": "a9054435eb40455e32466a19dcb76e8d43e820ca",
+            "date": "2026-12-26T04:14:16Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter/vf_yadif: copy the only line of a plane"
+          },
+          {
+            "sha": "5e06ebfcad453ebca849c98614444482118e1e83",
+            "date": "2026-12-26T04:14:16Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter/phase_template: divide the linesize by a signed size"
+          },
+          {
+            "sha": "e0dcf2dc9e838783de8083ea3428b2006f92e530",
+            "date": "2026-12-26T04:14:16Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter/phase_template: count the rows to analyze"
+          },
+          {
+            "sha": "b6671d0c1de84ba6a5a35e240a06c32c4992047a",
+            "date": "2026-12-26T04:14:16Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter/vf_fieldhint: copy only the lines a field has"
+          },
+          {
+            "sha": "83990258fedae00797d5f8579804cd333860c039",
+            "date": "2026-12-26T04:14:16Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter/vf_colormatrix: use the linesize of the V plane for the V plane"
+          },
+          {
+            "sha": "cffee116956c13bb0b281d9a5aac4c1542236654",
+            "date": "2026-12-26T04:14:16Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter/vf_colormatrix: convert yuv420p frames of 1 row"
+          },
+          {
+            "sha": "21dfb6c2d20881f76679c1e3cc4e3875217d1347",
+            "date": "2026-12-26T04:14:16Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter/vf_colormatrix: do not shift a negative linesize"
+          },
+          {
+            "sha": "9ae1aef33624d8ce4cd91984e484c3dd970f0a1f",
+            "date": "2026-12-26T04:14:16Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter/vf_colormatrix: do not process a row past an odd height with yuv420p"
+          },
+          {
+            "sha": "2a2e860a8e26ec541efdbbeabfe846a662ecf6de",
+            "date": "2026-12-26T04:14:16Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter/vf_tinterlace: copy as many lines as the destination field has"
+          },
+          {
+            "sha": "0125084921c5c4a1ee81b061f05fd3c54acf4dcf",
+            "date": "2026-12-26T04:14:16Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter/vf_tinterlace: check for a missing line below when the line above is missing"
+          },
+          {
+            "sha": "d8d019365ff9aa62985d6a5926717b6a4c952219",
+            "date": "2026-12-26T04:00:19Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter/qsvvpp: do not give frames whose chroma line size does not match the pitch to the library"
+          },
+          {
+            "sha": "76653b5d78482457f3d27ef02e689c359a7584be",
+            "date": "2026-12-26T04:00:19Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/qsvenc: copy frames whose chroma line size does not match the pitch"
+          },
+          {
+            "sha": "ed5dbc740ed399d149b95c1a8deafa965db28344",
+            "date": "2026-12-26T04:00:19Z",
+            "author": "Michael Niedermayer",
+            "subject": "avutil/hwcontext_qsv: transfer frames whose chroma line size does not match the pitch through the aligned copy"
+          },
+          {
+            "sha": "dd45ef7c11d2fa05c04ce5513de0e9f2e7a86941",
+            "date": "2026-12-26T04:00:19Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter/qsvvpp: do not give frames with a negative line size to the library"
+          },
+          {
+            "sha": "31cbdde0ab3c513105405c2f6a2b371924d97477",
+            "date": "2026-12-26T04:00:19Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter/qsvvpp: copy the frame properties to the padded copy of an input frame"
+          },
+          {
+            "sha": "7f9e58da92b2f6e0c1718ed54f848f7846fe22bb",
+            "date": "2026-12-26T04:00:19Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/qsvenc: copy frames with a negative line size"
+          },
+          {
+            "sha": "f97021f443e78e96ff00fe5f947b2991808f8f4e",
+            "date": "2026-12-26T04:00:19Z",
+            "author": "Michael Niedermayer",
+            "subject": "avutil/hwcontext_qsv: transfer frames with a negative line size through the aligned copy"
+          },
+          {
+            "sha": "ee19a0449e2b926615e5aa913732d44163f40690",
+            "date": "2026-12-26T04:00:19Z",
+            "author": "Michael Niedermayer",
+            "subject": "avutil/hwcontext_qsv: size the temporary download frame by the width, not by the line size"
+          },
+          {
+            "sha": "aee6ffe7fe33bede1186a4e8c0193a2d6a15a893",
+            "date": "2026-12-26T04:00:19Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/vaapi_vvc: do not write more reference list entries than RefPicList holds"
+          },
+          {
+            "sha": "a76af7c547696df01b67fdb2a469b9cc65832d60",
+            "date": "2026-12-26T04:00:19Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/vaapi_encode_mpeg2: return the error when writing a header fails"
+          },
+          {
+            "sha": "659b954e61d734dab22f7da2cc1e6d2760b2ca5c",
+            "date": "2026-12-26T04:00:19Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/v4l2_m2m_dec: do not output frames larger than the capture buffers"
+          },
+          {
+            "sha": "e0f5220400dae85d01c7e03082737efc3fde31ac",
+            "date": "2026-12-26T04:00:19Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/qsvenc: fill the right padding in bytes, not in pixels"
+          },
+          {
+            "sha": "aa30d61f08cedf53307b9aec88515ef9788d5d39",
+            "date": "2026-12-26T04:00:19Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/qsvdec: set the pixel format and coded size only after QueryIOSurf accepted the sequence"
+          },
+          {
+            "sha": "eda2e3b2e725b43c171ca2656354286ee8b7da76",
+            "date": "2026-12-26T04:00:19Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/ohdec: use the layout an output buffer was queued with"
+          },
+          {
+            "sha": "ef7892d060d5e473605ede87daf97dd8ade1827c",
+            "date": "2026-12-26T04:00:19Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/mediacodecenc: reject odd widths for software frames"
+          },
+          {
+            "sha": "52e4d4254851fd7200cc3103598abef993806f21",
+            "date": "2026-12-26T04:00:19Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/mediacodecenc: check that the frame fits in the input buffer"
+          },
+          {
+            "sha": "57a2204e10eac53762062f02180ca95694aae5f5",
+            "date": "2026-12-26T04:00:19Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/mediacodec: do not log to the codec context from buffers that can outlive it"
+          },
+          {
+            "sha": "7ad52bc9c3f65de9d5140a2cff4bd387fc0a1c9f",
+            "date": "2026-12-26T04:00:19Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/vdpau_av1: reject tile counts the VDPAU picture info cannot hold"
+          },
+          {
+            "sha": "20cc2b7149768eb69387d217426d98b5ecd1b815",
+            "date": "2026-12-26T03:56:41Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/ogg/demuxer: fail seeking on a stream without Ogg stream"
+          },
+          {
+            "sha": "9988b2f4bd4a9ccd45bc7b3a6dc9706d39234cf4",
+            "date": "2026-12-26T03:56:41Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/gxf: ignore a media packet with truncated media header in gxf_resync_media()"
+          },
+          {
+            "sha": "a84e7932843ef539827c1497f5928ec1976e3a1b",
+            "date": "2026-12-26T03:56:41Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/gxf: use the binary search when the start time is unknown in gxf_seek()"
+          },
+          {
+            "sha": "37767a246ed1da5ed639768072ea695f63908ecb",
+            "date": "2026-12-26T03:56:41Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/gxf: fail the seek when no media packet is found"
+          },
+          {
+            "sha": "1dcf0d9e50f64532b01a6d42eba7b9487d55bfd9",
+            "date": "2026-12-26T03:56:41Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/asfdec_f: use the position of the media object for key frames without position in asf_read_pts()"
+          },
+          {
+            "sha": "6e03db0cafcfb25b8e9486736d95339b755cbcf9",
+            "date": "2026-12-26T03:56:41Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/mpeg: do not read the time base of a missing stream in vobsub_read_seek()"
+          },
+          {
+            "sha": "dacac7372c9b630ddf6c1c6d8a7f137aa0d7897a",
+            "date": "2026-12-26T03:56:41Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/mpeg: do not take a vobsub read error as a byte count"
+          },
+          {
+            "sha": "a37789be87fca381cc4f845c0559edaf5b280626",
+            "date": "2026-12-26T03:56:41Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/mpegts: stop adding streams to a removed stream group"
+          },
+          {
+            "sha": "ed064360f81125b4934cdf1d1fbb7a43fbbeaf05",
+            "date": "2026-12-26T03:56:41Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/imfdec: close a rejected track file with avformat_close_input()"
+          },
+          {
+            "sha": "d978060277bb78370f7c4d101edcbdcdd708d21e",
+            "date": "2026-12-26T03:41:39Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/ffv1dec: reject Golomb Rice slices of 32bit floats above 2^18 pixels"
+          },
+          {
+            "sha": "f944f46731d7644822e98d9b7a9680d7a58ef34a",
+            "date": "2026-12-26T03:41:39Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/ffv1dec: reject remap for Bayer"
+          },
+          {
+            "sha": "57ca0aec09954c2e854479ea0aabc82e62972e04",
+            "date": "2026-12-26T03:41:39Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/ffv1enc: reject remap for packed RGB and Bayer"
+          },
+          {
+            "sha": "6f9dc1eaa81e21a30cd4de07923eb0efeae44ceb",
+            "date": "2026-12-26T03:41:39Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/ffv1dec: keep frame threads waiting for the previous picture after a failed packet"
+          },
+          {
+            "sha": "0cda2553fba4088dad18ddbac6955235ce81b6b5",
+            "date": "2026-12-26T03:41:39Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/ffv1dec: clear the remap tables when they are allocated"
+          },
+          {
+            "sha": "d27358809039defdd1014f1edd022adc155da7a8",
+            "date": "2026-12-26T03:41:39Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/ffv1dec: use the slice_coding_mode of the current slice to select the coder"
+          },
+          {
+            "sha": "7c75a31478fe93d86d0427d8551914233681b9ae",
+            "date": "2026-12-26T03:41:39Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/ffv1dec: reject reserved slice_coding_mode values"
+          },
+          {
+            "sha": "58b9c85a122efbe1ad28761f9001f697796ab201",
+            "date": "2026-12-26T03:41:39Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/ffv1dec: reject remap for RGB with 8 or fewer bits"
+          },
+          {
+            "sha": "26ac7d32d1c9773e64a7b0639382d6ef8e330655",
+            "date": "2026-12-26T03:41:39Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/ffv1_parse: require chroma planes for RGB and Bayer in version 4"
+          },
+          {
+            "sha": "dc739360a26905305545b4efd3fbe6b9c92c3647",
+            "date": "2026-12-26T03:41:39Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/ffv1_parse: select the Bayer pixel format only for Bayer streams"
+          },
+          {
+            "sha": "7ae20fc88331c58584ee3de63f7f059e31c2cd2a",
+            "date": "2026-12-26T03:41:39Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/ffv1_parse: reject Bayer with transparency"
+          },
+          {
+            "sha": "5545e6cd2054927c0e8d2c91860907c42902fac8",
+            "date": "2026-12-26T02:23:30Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/mov: keep the stsc of a track without chunks when it holds fragment runs"
+          },
+          {
+            "sha": "34a4c2873c9659f5848dbaaf2ab53eae7c1abca2",
+            "date": "2026-12-26T02:23:30Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/mov: reject a second infe for an item that already has a stream"
+          },
+          {
+            "sha": "73ed3b21afb27acdb6746703dedef3b6d4a6ac16",
+            "date": "2026-12-26T02:23:30Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/mov: drop an ICC profile that could not be read completely"
+          },
+          {
+            "sha": "6c86fd46b5661e1f6ff5e4f146dc4c0d01b9c8f7",
+            "date": "2026-12-26T02:23:30Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/mov: only take a position of 0 as a reset without a seek callback"
+          },
+          {
+            "sha": "c3fb0a1192c6e14e7d7562f4534cfccd7128714b",
+            "date": "2026-12-26T02:23:30Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/mov: read the iacb descriptors with ff_get_extradata()"
+          },
+          {
+            "sha": "69b719c999341ab0129ed4b5423b7ed6b5474999",
+            "date": "2026-12-26T02:23:30Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/mov: remove the hvcE side data when it could not be read completely"
+          },
+          {
+            "sha": "3d2d0fa82cd51b7b78e0ecb62124f0f8cf5f6246",
+            "date": "2026-12-26T02:23:30Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/mov: free a metadata key that could not be read completely"
+          },
+          {
+            "sha": "f08052536641be18b697b22f19514d197809f759",
+            "date": "2026-12-26T02:23:30Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/mov: check that the gain map MakerNote tags have a value"
+          },
+          {
+            "sha": "51a3e3c8800f205a9dec9f3b33b82bca334d2c84",
+            "date": "2026-12-26T02:23:30Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/mov: do not fit the sample table when a trun filled the index"
+          },
+          {
+            "sha": "d4f1093406ced37150ebdf31f1f97e7deb689f70",
+            "date": "2026-12-26T02:23:30Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/mov: skip the open GOP key points when a trun filled the index"
+          },
+          {
+            "sha": "88dfd2d33379dd398275af3311908d12c3a3cadf",
+            "date": "2026-12-26T02:11:53Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/cafdec: open empty files without a packet table"
+          },
+          {
+            "sha": "2dc028a09d17cd842ff4dec4885e620983bd8a77",
+            "date": "2026-12-26T02:11:53Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/cafdec: account for priming and end trim in the CAF clock"
+          },
+          {
+            "sha": "1b7bbdb1564cdd80cb3419c0d9d1e7623d66e4df",
+            "date": "2026-12-26T02:11:53Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/cafdec: parse AAC and ADPCM cookies with shared readers"
+          },
+          {
+            "sha": "00a66e32837f871c96768a502dd1a81f7ef42cf6",
+            "date": "2026-12-25T23:54:59Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mxfenc: fix the color siting of left sited 4:2:2"
+          },
+          {
+            "sha": "12bfc24d8d6db9450e727ddbf8ec6f8f76ef0c8f",
+            "date": "2026-12-25T23:54:59Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mxfenc: add XAVC Class 200 labels"
+          },
+          {
+            "sha": "334c2f76b389a6fb98c8e271f765b58a76645e89",
+            "date": "2026-12-25T23:54:59Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mxfenc: repeat the SPS and PPS in AVC-Intra frames"
+          },
+          {
+            "sha": "3994a4a5d067eb0192b7083ea5456cf902d757a5",
+            "date": "2026-12-25T23:54:59Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mxfenc: signal I-frame only MPEG-2"
+          },
+          {
+            "sha": "27fab3274dfbe682fde417308b63e0e2e730a809",
+            "date": "2026-12-25T23:54:59Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mxfenc: write an unknown FFV1 aspect ratio as 0/0"
+          },
+          {
+            "sha": "2add2ddd691741e3d4dded6e188d6fba56500a08",
+            "date": "2026-12-25T23:54:59Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mxfenc: index FFV1 inter frames as predicted"
+          },
+          {
+            "sha": "2018e7ff06b54a172deb0355245ec82b6ce0dfcc",
+            "date": "2026-12-25T23:54:59Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mxfenc: clip index offsets that do not fit in 8 bits"
+          },
+          {
+            "sha": "033fad2b842d38f8496bdbd97a9a5e1b2595454a",
+            "date": "2026-12-25T23:54:59Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mxfenc: support frames larger than 16 MB"
+          },
+          {
+            "sha": "39934f92cc56ab16f2616463a3c67adb4d43377e",
+            "date": "2026-12-25T23:54:59Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mxfenc: fix FFV1 field dominance"
+          },
+          {
+            "sha": "0764b4eb52c568779a97846113066ec3bba481a3",
+            "date": "2026-12-25T23:54:59Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mxfdec: support index table segments with BER local lengths"
+          },
+          {
+            "sha": "112dca8c0f092a8c454c03ec4e8a86f60d604669",
+            "date": "2026-12-25T23:54:59Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mxfdec: accept MCA labels without a valid channel ID"
+          },
+          {
+            "sha": "ad0db770861d9385260002ebd291b47763f00574",
+            "date": "2026-12-25T23:54:59Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mxfdec: fix swapped hearing and visually impaired MCA labels"
+          },
+          {
+            "sha": "73d666229bcc537047ce1d79971dd117c1591c68",
+            "date": "2026-12-25T23:54:59Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mxfdec: parse ST 436 ANC with the smpte_436m helpers"
+          },
+          {
+            "sha": "5716d09cc57214edf7022da0c6d5064db7907017",
+            "date": "2026-12-25T23:54:59Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/smpte_436m: accept ANC payload arrays with other padding"
+          },
+          {
+            "sha": "e5a274dbf78cd6cb907d4a5868e1a35ab45c2a0e",
+            "date": "2026-12-25T23:46:13Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/iamf: skip presentations and frames of ignored elements"
+          },
+          {
+            "sha": "5f22b7dc4d260254f9745374dbda8a9af58987cc",
+            "date": "2026-12-25T23:46:13Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/mov: apply an IAMF stream ID offset of one"
+          },
+          {
+            "sha": "e3398b8d2045e1c6f0f7548e4d84f8583819c700",
+            "date": "2026-12-25T23:46:13Z",
+            "author": "luoye-cpu",
+            "subject": "avformat/iamf: read complete final OBUs shorter than the header lookahead"
+          },
+          {
+            "sha": "ea4f3ad96b2416d5bbc1f276a84b3433adf7cf8d",
+            "date": "2026-12-25T22:29:29Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/swfdec: use the alpha of each palette entry"
+          },
+          {
+            "sha": "fd7f6d41d2a02a641a1c783c8a938401e4fd0e08",
+            "date": "2026-12-25T22:29:29Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/swfdec: pack indexed bitmap rows"
+          },
+          {
+            "sha": "d822384fbe199333846c6035296b6bfd851f8f52",
+            "date": "2026-12-25T22:29:29Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/rawdec: read inline NUT palettes as little-endian"
+          },
+          {
+            "sha": "78b06e17ef3ccf27bb316217de43761f4706d8b2",
+            "date": "2026-12-25T22:29:29Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/rawdec: initialize the palette from stream side data"
+          },
+          {
+            "sha": "cb8406910e94ec8ba6acb3d4dd56f999b070aae6",
+            "date": "2026-12-25T21:17:11Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "fate/filter-audio: add missing lavfi indev dependency"
+          },
+          {
+            "sha": "460895d8ef1182b8edf9d5c4a182d98e704de847",
+            "date": "2026-12-25T21:17:11Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "fate/ffmpeg: add missing scale filter dependency"
+          },
+          {
+            "sha": "81852426d269d1dcdb8bf144132a462a435f2013",
+            "date": "2026-12-25T21:17:11Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "fate/matroska: add missing opus decoder dependency"
+          },
+          {
+            "sha": "cc6e4b4d1c6f648ccc9138ef6bece838ca4756e6",
+            "date": "2026-12-25T21:12:09Z",
+            "author": "Ramiro Polla",
+            "subject": "swscale/jit: disable JIT on systems without a mechanism to protect memory"
+          },
+          {
+            "sha": "3f847f7dc1a126f92a41609c3468e62bba782c0a",
+            "date": "2026-12-25T21:12:09Z",
+            "author": "Ramiro Polla",
+            "subject": "swscale/jit: use VirtualAllocFromApp/VirtualProtectFromApp in UWP"
+          },
+          {
+            "sha": "200b415b9e14d5d39cc3625390615fe68a1e5145",
+            "date": "2026-12-25T21:12:09Z",
+            "author": "Ramiro Polla",
+            "subject": "swscale/utils: disable the mmxext fast bilinear scaler when JIT is not supported"
+          },
+          {
+            "sha": "37b4cee29ba1e7231fd5f7f8afa5e9438f888d10",
+            "date": "2026-12-25T21:12:09Z",
+            "author": "Ramiro Polla",
+            "subject": "swscale/jit: add ff_sws_jit_supported()"
+          },
+          {
+            "sha": "1b017f435721e1c81e4b50eba6e5297c2a4ab5c3",
+            "date": "2026-12-25T21:10:17Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/sapdec: check that the MIME type is terminated within the packet"
+          },
+          {
+            "sha": "9586a2e2fa1cde04efaf53441807415091b0ed9a",
+            "date": "2026-12-25T21:10:17Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/rtspdec: ignore interleaved packets for streams that were not set up"
+          },
+          {
+            "sha": "0ac9cf0de357d30c03652e5efcdbd7eabe20f68b",
+            "date": "2026-12-25T21:10:17Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/rtpdec_qdm2: reset the number of pending superblocks when the queue is dropped"
+          },
+          {
+            "sha": "7db036ca6356cd764fe57a01900e066fd83baa09",
+            "date": "2026-12-25T21:10:17Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/rtsp: check getnameinfo() for the multicast destination"
+          },
+          {
+            "sha": "167e0953911b01085662d748e8b8b2365a2b8d09",
+            "date": "2026-12-25T21:10:17Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/rtpdec_av1: check the OBU size for the extension byte before growing the packet"
+          },
+          {
+            "sha": "d5b73e4bc9c2787d9f37319b1ac1c497eb226533",
+            "date": "2026-12-25T21:10:17Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/rtspdec: allocate the RealMedia setup arrays for the current number of streams"
+          },
+          {
+            "sha": "5307dace79f48a333fed1060baefaacfd1828bc2",
+            "date": "2026-12-25T21:10:17Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/rtpdec_qt: hide the other streams from the MOV parser and do not let it add streams"
+          },
+          {
+            "sha": "62fa373d0adca38021ef3c626a40dd89228b22e9",
+            "date": "2026-12-25T21:10:17Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/rtpdec_asf: do not treat an empty RTP payload as a request for the next packet"
+          },
+          {
+            "sha": "55f9086fa48409eec5b7e844337b3cfe717242e4",
+            "date": "2026-12-25T21:09:00Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/rtmpproto: free the packet when handling a message received while writing fails"
+          },
+          {
+            "sha": "086023f9383e976aab8cc045c6b2060af92f0741",
+            "date": "2026-12-25T21:09:00Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/mmsh: free the previous ASF header also when the new one has the same size"
+          },
+          {
+            "sha": "77902d781e3be3c636f6ea39342f34e197c572cf",
+            "date": "2026-12-25T21:09:00Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/rtmpproto: use the number of bytes read as size of the SWF player file"
+          },
+          {
+            "sha": "8a2e308bcb731f583f86572fa6ddb590d0acc260",
+            "date": "2026-12-25T21:09:00Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/rtmpproto: fail the handshake when S0, S1 or S2 is incomplete"
+          },
+          {
+            "sha": "15bd169e0075799d800d43ebdc58cb6e95b88a1e",
+            "date": "2026-12-25T21:09:00Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/rtmpproto: reject a connect command without transaction ID"
+          },
+          {
+            "sha": "99828d3d4d67647bfbc9c92647914fd461e9651c",
+            "date": "2026-12-25T21:09:00Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/rtmppkt: allocate the data of packets without payload"
+          },
+          {
+            "sha": "ec89d9b3a3a5af40473458339fe77690417049aa",
+            "date": "2026-12-25T21:09:00Z",
+            "author": "Michael Niedermayer",
+            "subject": "avformat/mms: keep the ASF packet size when a new one is rejected"
+          },
+          {
+            "sha": "354f19bc0cfdecbea44237187dd98e96abd62c17",
+            "date": "2026-12-25T21:06:32Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/bsf/h264_mp4toannexb: insert the out-of-band SPS and PPS at most once per packet"
+          },
+          {
+            "sha": "4a2e1b21e166e531fa842c60f891b0944374dcdb",
+            "date": "2026-12-25T21:06:32Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/hevc/ps: avoid signed integer overflow in ff_hevc_compute_poc2()"
+          },
+          {
+            "sha": "26c2396137087fbe11cb51c89c3b1c0ebc158128",
+            "date": "2026-12-25T21:06:32Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/bsf/dovi_rpu: reject a configuration record with profile 0"
+          },
+          {
+            "sha": "5cdcc3c5111b93f713ef2a313667f681997f7a60",
+            "date": "2026-12-25T21:06:32Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/bsf/dts2pts: avoid integer overflow of the initial HEVC nb_frame"
+          },
+          {
+            "sha": "4c692734a05c10fafe18e3c5c5d4d72b97b355c5",
+            "date": "2026-12-25T21:06:32Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/bsf/dts2pts: compute the re-keying offset in 64 bits"
+          },
+          {
+            "sha": "cf98f649ac28e4648c48c318edc978cd94c567a3",
+            "date": "2026-12-25T21:06:32Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/bsf/dts2pts: drop nodes that would be re-keyed below INT_MIN"
+          },
+          {
+            "sha": "cbdbdd432c0dbc49076c55689b76b8b33b7e5e27",
+            "date": "2026-12-25T21:06:32Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/bsf/dts2pts: avoid integer overflow in cmp_insert()"
+          },
+          {
+            "sha": "1026a2e7bfd0cb3bed53a6cd1cb55236fca2f7fc",
+            "date": "2026-12-25T21:06:32Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/bsf/aac_adtstoasc: reject a PCE that extends beyond the packet"
+          },
+          {
+            "sha": "deee1ff868342ffa10cb90c81c95764d2bdee8db",
+            "date": "2026-12-25T20:55:05Z",
+            "author": "Michael Niedermayer",
+            "subject": "tests/fate/hevc: test a late prefix SEI with frame threads"
+          },
+          {
+            "sha": "c4bc823b7b3f9bd4a42e853f161794257a5af061",
+            "date": "2026-12-25T20:55:05Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/hevc/refs: keep the luma buffer of an alpha layer frame when it holds other planes"
+          },
+          {
+            "sha": "668fbd92aed8412c00c33fe804f30f8d34f50799",
+            "date": "2026-12-25T20:55:05Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/hevc/hevcdec: keep the active layers when the requested views are not in the VPS"
+          },
+          {
+            "sha": "15fe51ed1f53bf4bf6106291fd40815791d5169f",
+            "date": "2026-12-25T20:55:05Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/hevc/hevcdec: reset finish_setup_nal_idx for each packet"
+          },
+          {
+            "sha": "757f1a2d870adb1a5bb59a1d91ee5e04132887c0",
+            "date": "2026-12-25T20:55:05Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/hevc/hevcdec: decode late prefix SEI before finishing the frame thread setup"
+          },
+          {
+            "sha": "4c15c95b08a8f5c0a8f86bd113442f8bdc339a67",
+            "date": "2026-12-25T20:55:05Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/hevc/hevcdec: factor skipping of invalid NAL units out"
+          },
+          {
+            "sha": "9c8c780eb5fb38669403c611513a1b8c36c60dc4",
+            "date": "2026-12-25T20:55:05Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/hevc/hevcdec: wait for the parameter sets of all layers before finishing the frame thread setup"
+          },
+          {
+            "sha": "19653953bcd66b582377f0efd3a326758beeb444",
+            "date": "2026-12-25T14:52:55Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/amfenc: allocate surface property indices under a mutex"
+          },
+          {
+            "sha": "cf1d6f4b6c68f29e117335066fdf0ada6760eb7f",
+            "date": "2026-12-25T12:15:17Z",
+            "author": "marcos ashton",
+            "subject": "tests/api: test the EOF of ebur128 after the last pushed block"
+          },
+          {
+            "sha": "4b8dee5ed8475d597e212bf77daf08520aedb854",
+            "date": "2026-12-25T12:11:14Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/f_ebur128: set the metadata and log with video too"
+          },
+          {
+            "sha": "d613e4162d6635ec066317a88773915731c664e2",
+            "date": "2026-12-25T12:11:14Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/f_segment: do not request input while samples are queued"
+          },
+          {
+            "sha": "2606e792ba46eb97e6358d83239eb89de20841aa",
+            "date": "2026-12-25T12:11:14Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/f_ebur128: fix the end time of the video"
+          },
+          {
+            "sha": "a0c1bdfafa0664a3633082ec4b4b8680faccb4be",
+            "date": "2026-12-25T12:11:14Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/f_ebur128: keep running when only one output has ended"
+          },
+          {
+            "sha": "69cdcd6a59a2b2fd488186a7af28a7f9af97079a",
+            "date": "2026-12-25T12:11:04Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/f_ebur128: free queued samples on uninit"
+          },
+          {
+            "sha": "9537d7a1ead24134c538fbfcadf277e45e460015",
+            "date": "2026-12-25T12:11:04Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/f_ebur128: do not request input while a whole block is queued"
+          },
+          {
+            "sha": "a3eeff733ed74b9c158c7db9777e3ccc8e8c31d2",
+            "date": "2026-12-25T12:10:53Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/avf_aphasemeter: fix the end time of the video"
+          },
+          {
+            "sha": "704b408033469c777a97ba3465a191f0c8a02681",
+            "date": "2026-12-25T12:10:53Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/avf_aphasemeter: keep running when only one output has ended"
+          },
+          {
+            "sha": "3e0208e3f63d00522df8a4be8458de2e2df59a8a",
+            "date": "2026-12-25T12:10:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "tests/fate: remove duplicate PCM dependencies from early EOF tests"
+          },
+          {
+            "sha": "ba245188a629c25bfe21e4e6d8fd6744e4269507",
+            "date": "2026-12-25T12:10:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "tests/fate: cover early EOF across an asegment sample boundary"
+          },
+          {
+            "sha": "1cfb205de58c204575f3171b8ab008e7e067539c",
+            "date": "2026-12-25T12:10:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter: share backward status handling for multi-output filters"
+          },
+          {
+            "sha": "8f210b5753b1dc43261f8e0734381f7ee0bf868e",
+            "date": "2026-12-25T12:09:07Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vsrc_gradients: use the full range for rgba64"
+          },
+          {
+            "sha": "77def6b4439e2b2489206cf479c05a9bd7ab8698",
+            "date": "2026-12-25T12:09:07Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vsrc_gradients: fix the component order on big endian"
+          },
+          {
+            "sha": "8c7d1c8ebd2b22546fd675468b6749b89a814647",
+            "date": "2026-12-25T12:09:07Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_w3fdif: fix overflow with 16-bit samples"
+          },
+          {
+            "sha": "21575ebb33d2604086b7bd5c0d004ce16dde581d",
+            "date": "2026-12-25T12:09:07Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_vibrance: fix writes past rgb24 and rgb48 pixels"
+          },
+          {
+            "sha": "99ad29c66972d25821e9590e685281d0fbe6ea8c",
+            "date": "2026-12-25T12:09:07Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_vibrance: round the result"
+          },
+          {
+            "sha": "e9eab9b659b086e401cb77904327ca15f0029658",
+            "date": "2026-12-25T12:08:30Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_v360: fix the output fov options with out_trans"
+          },
+          {
+            "sha": "5f9bda595a5564c205bf65783eed8adf252ee8e0",
+            "date": "2026-12-25T12:08:30Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_v360: fix the default output size and id_fov with in_trans"
+          },
+          {
+            "sha": "a52a86c32f3776b2a6c8db0e563a05726c166b4e",
+            "date": "2026-12-25T12:08:30Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_v360: invert the sample aspect ratio with in_trans or out_trans"
+          },
+          {
+            "sha": "9c4feb5b28f2468a3a7929562bfddf7074c313f8",
+            "date": "2026-12-25T12:08:30Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_v360: clip interpolated samples to the bit depth"
+          },
+          {
+            "sha": "93b567ce5c10f9973f51131b2427358544a7f8cd",
+            "date": "2026-12-25T12:08:30Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-v360: add interpolation tests"
+          },
+          {
+            "sha": "e28f882de44f66aa6d6516c2204ed36ed14f1d27",
+            "date": "2026-12-25T12:08:30Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-v360: add stereo and alpha mask tests"
+          },
+          {
+            "sha": "59d3b512c62b8d4ebdb967a678df228cff231e07",
+            "date": "2026-12-25T12:08:30Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-v360: add rotation and flip tests"
+          },
+          {
+            "sha": "dc7c7a40f2f7140210ad44ddf0ec09e8808c184b",
+            "date": "2026-12-25T12:08:30Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-v360: add cubemap layout and padding tests"
+          },
+          {
+            "sha": "b8910d57e03d4803bf6f076becf8820622b28bab",
+            "date": "2026-12-25T12:08:30Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-v360: add projection tests"
+          },
+          {
+            "sha": "efe92f047577106c636ad4eb62b2814ac41f32f2",
+            "date": "2026-12-25T06:16:03Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/caf: write FLAC extradata and account for short lossless blocks"
+          },
+          {
+            "sha": "d9f1b9d29745b59322fb9f4dc059a43813b6624d",
+            "date": "2026-12-25T06:16:03Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/movenc: mux FLAC in QuickTime and select FLAC and Opus tags"
+          },
+          {
+            "sha": "d4d187e1c7d81a4c2fb2356c98a936717b049769",
+            "date": "2026-12-25T06:16:03Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/isom: share FLAC configuration handling for MOV and CAF"
+          }
+        ],
+        "quietvoid/dovi_tool": []
+      },
+      "ai_model": "claude-opus-5-6",
+      "ai_effort": "medium",
+      "summary_md": "# DV-Analyzer Nightly: 2026-12-26\n\n**Image:** `xbmc4lyfe/dv-analyzer:2026-12-26-nightly`\n**Changes since:** 2026-12-25\n\n## Highlights\n- **MediaInfoLib:** AV2 support updated to the latest ISO Media File Format Binding draft.\n- **FFmpeg:** many demuxer, filter, and hardware codec fixes, plus improved codec strings for HEVC, MPEG-2, and DASH/HLS audio.\n\n## MediaInfo (3 commits)\n- Fixed the version update for UWP packages (`976ea24c8d`, merged via PR #1390)\n- macOS dmg layout now uses a pre-generated skeleton (`de95c96222`)\n\n## MediaInfoLib (2 commits)\n- AV2: updated to the latest ISO Media File Format Binding draft (`a0ceda7c2c`)\n- Fixed an inconsistency between `DefaultLanguage.csv` and `MediaInfo_Config_Automatic.cpp` (`ccbaeb938f`)\n\n## FFmpeg / ffprobe (178 commits)\n*The supplied log lists 60 of the 178 commits; this summary covers only those.*\n\n**Codec signaling**\n- HEVC without an `hvc1` or `hev1` tag is now written as `hvc1` in codec strings (`782fe4b75f`)\n- MPEG-2 video profile is signaled in codec strings and MP4 (`2416f2537d`)\n- Output audio codec strings are signaled in DASH and HLS (`964f8daaca`)\n- DASH/HLS muxing now fails when a codec has no codec string (`ea09fb8dab`)\n- AAC decoder reports HE-AACv2 when PS is explicitly signaled (`ed20d8e931`)\n\n**Demuxers and protocols**\n- **DASH:** fixed URL buffer sizing and interrupted-read handling, dropped packets for streams absent when the representation was opened, and removed `xmlCleanupParser`\n- **WTV:** nested `cpfilters` media types are rejected, and the next chunk is sought by position\n- **GXF, Ogg, concat:** seeking fixes, plus handling of truncated GXF media headers\n- **NUT, MPC8, SBG:** resync on negative skipped packet sizes, seek table parsed only for the first SO chunk, and block nesting limited to 100\n- **Subtitles/LRC:** text is shared between a line's timestamps, and events sharing data are no longer compared\n- **HTTP:** no seeking in write contexts, and no repeated `inflate()` calls without new input or output\n- **FTP:** MLSD parsing fixes for file names and facts without values\n\n**Video filters**\n- Fixed odd-height, very small plane, or negative linesize handling across `bwdif`, `yadif`, `phase`, `fieldhint`, `colormatrix`, and `tinterlace`\n- `colormatrix` now uses the correct linesize for the V plane (`83990258fe`)\n- Added FATE tests for `yadif`, `phase`, `fieldhint`, `colormatrix`, `tinterlace`, and `interlace`\n\n**Hardware acceleration**\n- **QSV:** fixed handling of negative line sizes and mismatched chroma line sizes, along with padding, frame property, and decoder setup fixes\n- **VAAPI:** bounded VVC reference list writes, and MPEG-2 header write errors are now returned\n- **VDPAU:** AV1 tile counts that exceed picture info capacity are rejected\n- **MediaCodec:** added input buffer size checks, rejected odd widths for software frames, and fixed logging from buffers that can outlive the codec context\n- **V4L2 M2M:** frames larger than the capture buffers are no longer output\n- **OpenHarmony (`ohdec`):** output buffers use the layout they were queued with\n\n## No Changes\nDV-Analyzer, BDInfo, ZenLib, and dovi_tool had no new commits.\n\n## Tool Versions\n\n| Tool | Version | Source commit |\n|---|---|---|\n| BDInfo | 0.8.0.1 | `c27439014d11` (dev) |\n| MediaInfo | 26.12 | `de95c9622235` (master) |\n| MediaInfoLib | 26.12 | `a0ceda7c2c7d` (master) |\n| ZenLib | 0.4.42 | `00ffb442542f` (master) |\n| FFmpeg / ffprobe | git-2026-12-26-150ca74 | `150ca74f5132` (master) |\n| dovi_tool | 9c1340c | `9c1340cf026e` (main) |"
+    },
+    {
       "build_date": "2026-12-25",
       "built_at": "2026-12-25T06:00:00Z",
       "cutoff_iso": "2026-12-25T06:00:00Z",
