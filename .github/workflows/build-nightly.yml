@@ -212,6 +212,7 @@ jobs:
 
       - name: Deploy docs site to Cloudflare
         if: github.ref == 'refs/heads/main'
+        continue-on-error: true
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -222,4 +223,7 @@ jobs:
             echo "::notice::CLOUDFLARE_API_TOKEN is not set; built the site and updated changelog.json without deploying."
             exit 0
           fi
-          npx --yes wrangler@4.173.1 deploy --config site/wrangler.jsonc
+          if ! npx --yes wrangler@4.173.1 deploy --config site/wrangler.jsonc; then
+            echo "::warning::Cloudflare deploy failed; verify CLOUDFLARE_API_TOKEN (Account: Workers Scripts Edit) and CLOUDFLARE_ACCOUNT_ID secrets."
+            exit 1
+          fi
