@@ -2,6 +2,273 @@
   "schema_version": 1,
   "entries": [
     {
+      "build_date": "2026-12-28",
+      "built_at": "2026-12-28T06:00:00Z",
+      "cutoff_iso": "2026-12-28T06:00:00Z",
+      "image_tag": "2026-12-28-nightly",
+      "updated_nightly_tag": false,
+      "image_digest": "sha256:9375b6f30d67440fd181acec8be1fa780baecdafc625a09028d7838c095b47bf",
+      "repo_commit": "79e8632040ef5b2f9a7860a21a2127447f30a869",
+      "tools": {
+        "bdinfo": {
+          "version": "0.8.0.1",
+          "version_raw": "BDInfo 0.8.0.1",
+          "repo": "UniqProject/BDInfo",
+          "branch": "dev",
+          "commit": "c27439014d11262c4202062954b3702666671f74"
+        },
+        "mediainfo": {
+          "version": "26.12",
+          "version_raw": "MediaInfo Command line, \nMediaInfoLib - v26.12",
+          "repo": "MediaArea/MediaInfo",
+          "branch": "master",
+          "commit": "de95c96222355e19ea9f6e1e7cc51440a48ce729"
+        },
+        "mediainfolib": {
+          "version": "26.12",
+          "repo": "MediaArea/MediaInfoLib",
+          "branch": "master",
+          "commit": "a0ceda7c2c7d738f225e7143405f95e4e8bb671b"
+        },
+        "zenlib": {
+          "version": "0.4.42",
+          "repo": "MediaArea/ZenLib",
+          "branch": "master",
+          "commit": "00ffb442542fdd889a22aa48aee7705aa5e0fc56"
+        },
+        "ffmpeg": {
+          "version": "git-2026-12-28-98dc3c3",
+          "version_raw": "ffmpeg version git-2026-12-28-98dc3c3 Copyright (c) 2000-2026 the FFmpeg developers",
+          "repo": "FFmpeg/FFmpeg",
+          "branch": "master",
+          "commit": "98dc3c328d7f3b7b5e216354abc9fbee6f5ae5ec"
+        },
+        "ffprobe": {
+          "version": "git-2026-12-28-98dc3c3",
+          "version_raw": "ffprobe version git-2026-12-28-98dc3c3 Copyright (c) 2007-2026 the FFmpeg developers",
+          "repo": "FFmpeg/FFmpeg",
+          "branch": "master",
+          "commit": "98dc3c328d7f3b7b5e216354abc9fbee6f5ae5ec"
+        },
+        "dovi_tool": {
+          "version": "dovi_tool 9752fa9",
+          "version_raw": "dovi_tool 9752fa9",
+          "repo": "quietvoid/dovi_tool",
+          "branch": "main",
+          "commit": "9752fa9dc11c5536c24ae683f869c2e058a823d3"
+        }
+      },
+      "commit_counts": {
+        "Appz4Fun/DV-Analyzer": 0,
+        "UniqProject/BDInfo": 0,
+        "MediaArea/MediaInfo": 0,
+        "MediaArea/MediaInfoLib": 0,
+        "MediaArea/ZenLib": 0,
+        "FFmpeg/FFmpeg": 30,
+        "quietvoid/dovi_tool": 1
+      },
+      "commits_by_repo": {
+        "Appz4Fun/DV-Analyzer": [],
+        "UniqProject/BDInfo": [],
+        "MediaArea/MediaInfo": [],
+        "MediaArea/MediaInfoLib": [],
+        "MediaArea/ZenLib": [],
+        "FFmpeg/FFmpeg": [
+          {
+            "sha": "98dc3c328d7f3b7b5e216354abc9fbee6f5ae5ec",
+            "date": "2026-12-28T04:56:11Z",
+            "author": "Dong Nguyen",
+            "subject": "avcodec/d3d12va_encode: add preset option for QualityVsSpeed rate control"
+          },
+          {
+            "sha": "77904f367974fe80eea8c7f1ee89bfdc3d854273",
+            "date": "2026-12-28T02:44:11Z",
+            "author": "morningstar-sudo",
+            "subject": "avcodec/cbs: avoid empty type table"
+          },
+          {
+            "sha": "6a3d561c0a207b3a638410fdd0d5007ce5496b33",
+            "date": "2026-12-28T02:43:38Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter/vf_v360: do not add an offset to the missing kernel of nearest interpolation"
+          },
+          {
+            "sha": "004d9bfc66136d8871fbc3833181fb51837d8527",
+            "date": "2026-12-28T00:37:32Z",
+            "author": "Jerome Martinez",
+            "subject": "tests/fate-run: generate no reference for a test without one"
+          },
+          {
+            "sha": "a2d9195ddd3048514aaf1e36bd4596c19144bf15",
+            "date": "2026-12-27T20:58:43Z",
+            "author": "Andreas Rheinhardt",
+            "subject": "tests/checkasm/vp9dsp: Remove emms_c()"
+          },
+          {
+            "sha": "2a8e9696197fb26ffe37b5d9107623898172b33c",
+            "date": "2026-12-27T20:49:48Z",
+            "author": "Julius Bairaktaris",
+            "subject": "avfilter/avfiltergraph: stop waiting for a frame when the sink link ends"
+          },
+          {
+            "sha": "df5262c84b07327c27242c6aa08069835ba5dc09",
+            "date": "2026-12-27T20:49:48Z",
+            "author": "Julius Bairaktaris",
+            "subject": "avfilter/avfilter: do not request frames on a finished sink input"
+          },
+          {
+            "sha": "1dc65b90c0cf2abf4fc1f854d0bb4f3c35a71098",
+            "date": "2026-12-27T19:52:58Z",
+            "author": "Andreas Rheinhardt",
+            "subject": "avcodec/x86/snowdsp_init: Remove MMXEXT vertical_compose97i"
+          },
+          {
+            "sha": "01e4164c0735c3991918c3fa428706932c5c0b7a",
+            "date": "2026-12-27T19:50:49Z",
+            "author": "Andreas Rheinhardt",
+            "subject": "avcodec/x86/snowdsp: Add vertical_compose97i"
+          },
+          {
+            "sha": "b8605df5f102ccebf1ea566d00e392f14bddaf4d",
+            "date": "2026-12-27T19:35:01Z",
+            "author": "Andreas Rheinhardt",
+            "subject": "tests/checkasm/snowdsp: Add test for vertical_compose97i"
+          },
+          {
+            "sha": "d8e7da8a44c223826e6fc2b8f3fdbecd986dc95f",
+            "date": "2026-12-27T19:10:43Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/cafenc: preserve packet geometry and trim"
+          },
+          {
+            "sha": "32cac593efafdfd42a98eff69f234e45a8c8465d",
+            "date": "2026-12-27T19:10:43Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/isom: take the ALAC and FLAC packet size from the extradata"
+          },
+          {
+            "sha": "bce9601cf5b843625989e6d13585ea5d7603d5d9",
+            "date": "2026-12-27T16:36:51Z",
+            "author": "Julius Bairaktaris",
+            "subject": "avcodec: print the components of an invalid SAR as signed integers"
+          },
+          {
+            "sha": "807b828f764b7e9370050fd4867b1c2ae4fdc54f",
+            "date": "2026-12-27T16:13:48Z",
+            "author": "Atharv Deshpande",
+            "subject": "avfilter/vf_siti: reject inputs smaller than 3x3"
+          },
+          {
+            "sha": "0583241b59d051e7aedd1b922de89fef54d6aeb1",
+            "date": "2026-12-27T16:01:42Z",
+            "author": "Alexandru Ardelean",
+            "subject": "avdevice/v4l2: free the mmap buffers when mmap_start() fails"
+          },
+          {
+            "sha": "9acd48901c4b21382f8e237ac426b747c2b4ff5b",
+            "date": "2026-12-27T15:57:21Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "avcodec/h264: use ptrdiff_t instead of int for linesizes/strides"
+          },
+          {
+            "sha": "eb8147ea78c4af232e6e8bd8cb618b0148954595",
+            "date": "2026-12-27T15:07:36Z",
+            "author": "Jack Boykin",
+            "subject": "avfilter/vf_crop: respect the incoming crop of hardware frames"
+          },
+          {
+            "sha": "25e6d97b158c24951a74da7fd69b5a436c5401ed",
+            "date": "2026-12-27T15:07:23Z",
+            "author": "Atharv Deshpande",
+            "subject": "avfilter/vf_datascope: avoid signed overflow with large offsets"
+          },
+          {
+            "sha": "9a0510c6c5e4ca3817ac1e864b006c9b448abb5b",
+            "date": "2026-12-27T15:07:03Z",
+            "author": "Mirko Vogt",
+            "subject": "configure: hevcparse requires hevc_sei"
+          },
+          {
+            "sha": "38d393951ca2058a92d0dedb1d7714210b2a908a",
+            "date": "2026-12-27T14:57:58Z",
+            "author": "Wu Jianhua",
+            "subject": "avfilter/vf_mestimate_d3d12: fix video device reference leak"
+          },
+          {
+            "sha": "607c363230945f958cde0cc9bcaf19177cf367ec",
+            "date": "2026-12-27T14:56:51Z",
+            "author": "Sumit Kumar",
+            "subject": "fftools/ffmpeg_dec: reject a -dec argument without a colon"
+          },
+          {
+            "sha": "2e647da42978aa1a6f21b458bf687e3e0508bb70",
+            "date": "2026-12-27T14:48:54Z",
+            "author": "Don",
+            "subject": "avcodec/libsvtav1: do not mark multi-frame packets as disposable"
+          },
+          {
+            "sha": "a37b4b5101bc0900e54d1d017bc31b345572cec7",
+            "date": "2026-12-27T13:25:01Z",
+            "author": "Jack Boykin",
+            "subject": "avfilter/vf_crop: keep the configuration when a command fails"
+          },
+          {
+            "sha": "667d678bd2c452d359a03c1345af204088f740ff",
+            "date": "2026-12-27T13:11:49Z",
+            "author": "James Almer",
+            "subject": "tests/fate/filter-video: move v360 filters"
+          },
+          {
+            "sha": "5e09b7161bfcff171a82c5ec10e0b618581114e3",
+            "date": "2026-12-27T12:53:33Z",
+            "author": "James Almer",
+            "subject": "Revert \"tests/fate/filter-video: add fieldhint tests with odd plane heights\""
+          },
+          {
+            "sha": "6b60c70531877d30a8426d3af4cb9a072259e4a6",
+            "date": "2026-12-27T12:33:32Z",
+            "author": "Jerome Martinez",
+            "subject": "tests/fate/ffv1: version 4 round trips of the pixel formats and of the encoder options"
+          },
+          {
+            "sha": "09c1e66267c634bc2df38cdc31cd8ce77f9f8ec5",
+            "date": "2026-12-27T12:33:32Z",
+            "author": "Jerome Martinez",
+            "subject": "tests/fate-run: add enc_dec_lossless"
+          },
+          {
+            "sha": "62d786a8452a54d2d1e937ab6676dcb3202c4c6e",
+            "date": "2026-12-27T12:32:23Z",
+            "author": "milensebastian",
+            "subject": "avfilter/f_ebur128: fix loudness range for short inputs"
+          },
+          {
+            "sha": "564a21cf631d1455c25ca0d1dbc708f95df617e8",
+            "date": "2026-12-27T12:31:15Z",
+            "author": "Seungmin Kim",
+            "subject": "avcodec/h264_slice: carry FrameNumOffset across a frame_num gap that wraps"
+          },
+          {
+            "sha": "0b1ad4734f3450605d2cc7f02c185ba04aef10cd",
+            "date": "2026-12-27T12:30:09Z",
+            "author": "Atharv Deshpande",
+            "subject": "avformat/nspdec: reject files without sample data or a valid rate"
+          }
+        ],
+        "quietvoid/dovi_tool": [
+          {
+            "sha": "9752fa9dc11c5536c24ae683f869c2e058a823d3",
+            "date": "2026-12-27T15:03:39Z",
+            "author": "quietvoid",
+            "subject": "cli/hevc: fix first RPU not being deduplicated"
+          }
+        ]
+      },
+      "ai_model": "claude-opus-5-6",
+      "ai_effort": "medium",
+      "summary_md": "# DV-Analyzer Nightly: 2026-12-28\n\n**Image:** `xbmc4lyfe/dv-analyzer:2026-12-28-nightly`\n**Previous nightly:** 2026-12-27\n\nThis build picks up 30 FFmpeg commits and 1 dovi_tool commit. All other components are unchanged.\n\n## dovi_tool (`9752fa9`)\n- Fixed the first RPU not being deduplicated in the HEVC CLI code (`9752fa9dc1`)\n\n## FFmpeg / ffprobe (`git-2026-12-28-98dc3c3`)\n\n**Codecs**\n- **d3d12va_encode:** added a preset option for QualityVsSpeed rate control (`98dc3c328d`)\n- **h264:** FrameNumOffset is now carried across a `frame_num` gap that wraps (`564a21cf63`); linesizes/strides use `ptrdiff_t` instead of `int` (`9acd48901c`)\n- **libsvtav1:** multi-frame packets are no longer marked as disposable (`2e647da429`)\n- **cbs:** avoided an empty type table (`77904f3679`)\n- **SAR reporting:** components of an invalid SAR are printed as signed integers (`bce9601cf5`)\n- **snowdsp (x86):** added a new `vertical_compose97i` (`01e4164c07`) and removed the MMXEXT version (`1dc65b90c0`)\n\n**Formats and devices**\n- **isom:** ALAC and FLAC packet size is taken from the extradata (`32cac593ef`)\n- **cafenc:** packet geometry and trim are preserved (`d8e7da8a44`)\n- **nspdec:** files without sample data or a valid rate are rejected (`0b1ad4734f`)\n- **v4l2:** mmap buffers are freed when `mmap_start()` fails (`0583241b59`)\n\n**Filters**\n- **Filter graph:** stopped waiting for a frame when the sink link ends (`2a8e969619`) and stopped requesting frames on a finished sink input (`df5262c84b`)\n- **vf_crop:** respects the incoming crop of hardware frames (`eb8147ea78`) and keeps its configuration when a command fails (`a37b4b5101`)\n- **f_ebur128:** fixed loudness range for short inputs (`62d786a845`)\n- **vf_v360:** no offset is added to the missing kernel of nearest interpolation (`6a3d561c0a`)\n- **vf_siti:** inputs smaller than 3x3 are rejected (`807b828f76`)\n- **vf_datascope:** avoided signed overflow with large offsets (`25e6d97b15`)\n- **vf_mestimate_d3d12:** fixed a video device reference leak (`38d393951c`)\n\n**CLI and build**\n- **ffmpeg:** a `-dec` argument without a colon is rejected (`607c363230`)\n- **configure:** `hevcparse` now requires `hevc_sei` (`9a0510c6c5`)\n\n**Tests**\n- **FATE:** added FFV1 version 4 round trips (`6b60c70531`) and `enc_dec_lossless` (`09c1e66267`), moved the v360 filter tests (`667d678bd2`), stopped generating a reference for tests without one (`004d9bfc66`), and reverted the fieldhint odd plane height tests (`5e09b7161b`)\n- **checkasm:** added a `vertical_compose97i` test (`b8605df5f1`) and removed `emms_c()` from vp9dsp (`a2d9195ddd`)\n\n## No new commits\n\n| Component | Version | Commit |\n|---|---|---|\n| BDInfo | 0.8.0.1 | `c27439014d11` |\n| MediaInfo | 26.12 | `de95c9622235` |\n| MediaInfoLib | 26.12 | `a0ceda7c2c7d` |\n| ZenLib | 0.4.42 | `00ffb442542f` |\n\nThe DV-Analyzer repository itself also had no new commits."
+    },
+    {
       "build_date": "2026-12-27",
       "built_at": "2026-12-27T06:00:00Z",
       "cutoff_iso": "2026-12-27T06:00:00Z",
