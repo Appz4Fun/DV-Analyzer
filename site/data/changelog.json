@@ -1,4 +1,749 @@
 {
   "schema_version": 1,
-  "entries": []
+  "entries": [
+    {
+      "build_date": "2026-12-25",
+      "built_at": "2026-12-25T06:00:00Z",
+      "cutoff_iso": "2026-12-25T06:00:00Z",
+      "image_tag": "2026-12-25-nightly",
+      "updated_nightly_tag": false,
+      "image_digest": "sha256:675dfb5d97af9730364a03de69359154e223fb9c7ab3d7f929ccf9e17e0cb613",
+      "repo_commit": "d343d791dcbe6549e82dd69598474d1d69a84e1c",
+      "tools": {
+        "bdinfo": {
+          "version": "0.8.0.1",
+          "version_raw": "BDInfo 0.8.0.1",
+          "repo": "UniqProject/BDInfo",
+          "branch": "dev",
+          "commit": "c27439014d11262c4202062954b3702666671f74"
+        },
+        "mediainfo": {
+          "version": "26.12",
+          "version_raw": "MediaInfo Command line, \nMediaInfoLib - v26.12",
+          "repo": "MediaArea/MediaInfo",
+          "branch": "master",
+          "commit": "a0e04b91df4f3fc7b9294c7063974696a5ffbfb4"
+        },
+        "mediainfolib": {
+          "version": "26.12",
+          "repo": "MediaArea/MediaInfoLib",
+          "branch": "master",
+          "commit": "d6ab13ebecd3079e3071a0b50ad73c8312dd1d9e"
+        },
+        "zenlib": {
+          "version": "0.4.42",
+          "repo": "MediaArea/ZenLib",
+          "branch": "master",
+          "commit": "00ffb442542fdd889a22aa48aee7705aa5e0fc56"
+        },
+        "ffmpeg": {
+          "version": "git-2026-12-25-657dcc3",
+          "version_raw": "ffmpeg version git-2026-12-25-657dcc3 Copyright (c) 2000-2026 the FFmpeg developers",
+          "repo": "FFmpeg/FFmpeg",
+          "branch": "master",
+          "commit": "657dcc394fd957bb06907d33e0123ca2e28b8517"
+        },
+        "ffprobe": {
+          "version": "git-2026-12-25-657dcc3",
+          "version_raw": "ffprobe version git-2026-12-25-657dcc3 Copyright (c) 2007-2026 the FFmpeg developers",
+          "repo": "FFmpeg/FFmpeg",
+          "branch": "master",
+          "commit": "657dcc394fd957bb06907d33e0123ca2e28b8517"
+        },
+        "dovi_tool": {
+          "version": "dovi_tool 9c1340c",
+          "version_raw": "dovi_tool 9c1340c",
+          "repo": "quietvoid/dovi_tool",
+          "branch": "main",
+          "commit": "9c1340cf026e2aabe6df20520d86622f9d791c64"
+        }
+      },
+      "commit_counts": {
+        "Appz4Fun/DV-Analyzer": 0,
+        "UniqProject/BDInfo": 0,
+        "MediaArea/MediaInfo": 2,
+        "MediaArea/MediaInfoLib": 3,
+        "MediaArea/ZenLib": 2,
+        "FFmpeg/FFmpeg": 96,
+        "quietvoid/dovi_tool": 7
+      },
+      "commits_by_repo": {
+        "Appz4Fun/DV-Analyzer": [],
+        "UniqProject/BDInfo": [],
+        "MediaArea/MediaInfo": [
+          {
+            "sha": "a0e04b91df4f3fc7b9294c7063974696a5ffbfb4",
+            "date": "2026-12-24T12:31:33Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #1389 from JeromeMartinez/ci-disable-macos"
+          },
+          {
+            "sha": "1bde7a024a079c8d2c561dfb168d9015cdc6aa77",
+            "date": "2026-12-24T11:37:25Z",
+            "author": "Jerome Martinez",
+            "subject": "CI: macOS jobs disabled"
+          }
+        ],
+        "MediaArea/MediaInfoLib": [
+          {
+            "sha": "d6ab13ebecd3079e3071a0b50ad73c8312dd1d9e",
+            "date": "2026-12-25T02:28:32Z",
+            "author": "Jerome Martinez",
+            "subject": "FLV: time stamp of the AVC or HEVC sequence header not used as the video start"
+          },
+          {
+            "sha": "f5e4dc5d884190c3793f4fb6567eb7b4bb64eb10",
+            "date": "2026-12-24T11:42:10Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3245 from JeromeMartinez/ci-disable-macos"
+          },
+          {
+            "sha": "dcb297f60452a1dd93b969e42b371d235de81aa3",
+            "date": "2026-12-24T11:29:56Z",
+            "author": "Jerome Martinez",
+            "subject": "CI: macOS jobs disabled"
+          }
+        ],
+        "MediaArea/ZenLib": [
+          {
+            "sha": "00ffb442542fdd889a22aa48aee7705aa5e0fc56",
+            "date": "2026-12-24T12:31:27Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #254 from JeromeMartinez/ci-disable-macos"
+          },
+          {
+            "sha": "dd6d5ed8620a85675dc4af72602d75db78c251f9",
+            "date": "2026-12-24T11:37:25Z",
+            "author": "Jerome Martinez",
+            "subject": "CI: macOS jobs disabled"
+          }
+        ],
+        "FFmpeg/FFmpeg": [
+          {
+            "sha": "657dcc394fd957bb06907d33e0123ca2e28b8517",
+            "date": "2026-12-25T04:28:17Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "avcodec/h264dsp: use restrict in the biweight pixels function"
+          },
+          {
+            "sha": "3501663e5cb456504b28f9fed8d69b4fb60850f6",
+            "date": "2026-12-25T03:12:36Z",
+            "author": "Steven Liu",
+            "subject": "tests/fate: add HLS fmp4 cbcs round-trip test"
+          },
+          {
+            "sha": "3a7a0e822c1a57e4d943a119b4fddab2586cdf4c",
+            "date": "2026-12-25T03:12:36Z",
+            "author": "Steven Liu",
+            "subject": "avformat/hlsenc: add SAMPLE-AES encryption for fmp4 segments"
+          },
+          {
+            "sha": "3972edb940384284cbd64ef914c04465cb0e07b5",
+            "date": "2026-12-25T03:12:36Z",
+            "author": "Steven Liu",
+            "subject": "avformat/mux, fftools/ffmpeg_mux_init: propagate option dictionary copy errors"
+          },
+          {
+            "sha": "dced5f47f251a00c8b0bc148226e7553bfc89981",
+            "date": "2026-12-25T01:54:45Z",
+            "author": "Haihao Xiang",
+            "subject": "avfilter/qsvvpp: avoid freeing output frames twice"
+          },
+          {
+            "sha": "d48b0466c0b141efc7b9a1963ed5218483ea7328",
+            "date": "2026-12-25T00:03:55Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-video: add scale tests with commands and a resize in the same frame"
+          },
+          {
+            "sha": "3a3510de632abc65b722bd21f6a978cb3b22c709",
+            "date": "2026-12-25T00:03:55Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_scale: print both expressions when the size is invalid"
+          },
+          {
+            "sha": "c7b9dbceeae2966ff96206932d2fe42204e20b4e",
+            "date": "2026-12-25T00:03:55Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-video: check the exit status of the rejected scale sizes"
+          },
+          {
+            "sha": "9c5148312ff3ef5459155a544aac7955d73ac2ff",
+            "date": "2026-12-25T00:03:55Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_scale: count n and ref_n from 0"
+          },
+          {
+            "sha": "b4163062bd0860f9d6b305c62e819456f2392426",
+            "date": "2026-12-25T00:03:55Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/framesync: add ff_framesync_get_frame_number()"
+          },
+          {
+            "sha": "f3fa998555515c21b1d31cea79f7e7da295a85a5",
+            "date": "2026-12-25T00:03:55Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_scale: fix scale2ref crash when scale_frame() fails"
+          },
+          {
+            "sha": "271954a4f86ea08285c6f3187258d5f5de1b4b8a",
+            "date": "2026-12-24T20:49:49Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "avcodec/hevc: explain the constant comparison sizes in mvf_run_equal()"
+          },
+          {
+            "sha": "675cc8142796dd1fb713a66b4484407f3c4a70b1",
+            "date": "2026-12-24T20:49:49Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "avcodec/hevc: pass the run length to mvf_run_equal()"
+          },
+          {
+            "sha": "5940c5ad08745c1321eec4097e645269e30a767d",
+            "date": "2026-12-24T20:49:49Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "avcodec/hevc: remove padding in MvField"
+          },
+          {
+            "sha": "ccc6c622700b06890f33ed948a6bcb12274ef203",
+            "date": "2026-12-24T20:49:49Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "avformat/ogg: replace memcpy with explicit fields copy"
+          },
+          {
+            "sha": "c083ed970dc21fb34d79101751c32feaa1659294",
+            "date": "2026-12-24T20:49:49Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "avcodec/mpeg: replace memcpy with explicit fields copy"
+          },
+          {
+            "sha": "6d922170d2c24445ac3bb1fcdb476a522b412bab",
+            "date": "2026-12-24T20:46:36Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/movenc: support WMA Standard in ISMV"
+          },
+          {
+            "sha": "f6961e60f603f4ffe1111174ccf8bb709e5a779a",
+            "date": "2026-12-24T20:46:36Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/movenc: use version 1 for mono and stereo E-AC-3"
+          },
+          {
+            "sha": "7f8a1d9bee25556f781d844862bc0a05dee2999a",
+            "date": "2026-12-24T20:46:36Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/movenc: mux fixed-block audio"
+          },
+          {
+            "sha": "5365e8e81a2dac75785106a6aac8b7e88bf82a17",
+            "date": "2026-12-24T20:46:36Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mov: count constant sample sizes in the bit rate"
+          },
+          {
+            "sha": "b45b6fa8c467e8ae3aaa2aaae88cc3b88d699134",
+            "date": "2026-12-24T20:46:36Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/riffdec: keep valid G.726 code sizes"
+          },
+          {
+            "sha": "62cea0f829cf504f5fbd7840b4470db6a4c97d64",
+            "date": "2026-12-24T20:46:36Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec: share QDesign configuration and count coded audio blocks"
+          },
+          {
+            "sha": "25d99ab9e3e2b3004fac53f81b36685934ffc043",
+            "date": "2026-12-24T20:46:36Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec: derive AAC frame duration from AudioSpecificConfig"
+          },
+          {
+            "sha": "be264a6faeff209d9492a767c0969e88e78baa40",
+            "date": "2026-12-24T18:51:32Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/aac: align data stream elements to the raw data block"
+          },
+          {
+            "sha": "b9c902e5d4d9404dd0f340fbbf5d48dd3c2ee781",
+            "date": "2026-12-24T18:51:32Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/aacsbr: correct inverse filtering and parametric stereo synthesis"
+          },
+          {
+            "sha": "fb83b7e732b4247a6faf3280e41168d5adf9d479",
+            "date": "2026-12-24T18:51:32Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/aacdec: preserve spectral precision through prediction and synthesis"
+          },
+          {
+            "sha": "be910123df48f09095553eaa1d7f7ee457fd056c",
+            "date": "2026-12-24T18:51:32Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/aacsbr: preserve noise, harmonic and PS side information"
+          },
+          {
+            "sha": "7f50d48a7c990c7400cf06c79b6292b3e8c4f6e0",
+            "date": "2026-12-24T18:51:32Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/aac: respect unequal window slopes at block boundaries"
+          },
+          {
+            "sha": "e20af2773df715a4c7204f4542788130de6333c9",
+            "date": "2026-12-24T18:51:32Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/aac: track configured elements in ADTS"
+          },
+          {
+            "sha": "fb905e326359371bc5a0ac346cc72aa880c6e373",
+            "date": "2026-12-24T18:51:32Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/aac: apply MPEG-4 dynamic range control"
+          },
+          {
+            "sha": "5a46e19bc1ebd4ecf99f740bad4e634f5394d87f",
+            "date": "2026-12-24T18:51:32Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/aac: keep dual-mono output planes independent"
+          },
+          {
+            "sha": "f1bf76d458c362a391b38352b84da72b63b6f6f8",
+            "date": "2026-12-24T18:51:32Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/aac: preserve fixed-point precision through synthesis"
+          },
+          {
+            "sha": "68c0973aaebe51fdcb9912b91fa9e020e05fc7ab",
+            "date": "2026-12-24T18:51:32Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/aac: fix 480-sample LD windowing"
+          },
+          {
+            "sha": "3195dd8a60736f21d8c6ff38a0cf29ce84f411c9",
+            "date": "2026-12-24T18:51:32Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avutil/tx: fix fixed-point radix-3 FFT signs"
+          },
+          {
+            "sha": "fac5d38b6a1dabff36d4d5a0211c0c152f187308",
+            "date": "2026-12-24T17:37:22Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_noise: honour the per-component seeds"
+          },
+          {
+            "sha": "87ebcd66a71cc44e1565ac64e6e655c4dc24a210",
+            "date": "2026-12-24T17:37:22Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_corr: use integer sums for the deviations"
+          },
+          {
+            "sha": "32fe2c1d1759a59fcea60e0e32d38088f8c7e142",
+            "date": "2026-12-24T17:37:22Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_colorconstancy: keep the greyedge sums out of the norm buffer"
+          },
+          {
+            "sha": "217a84b54967f41a95289ba26b8fad1035df6738",
+            "date": "2026-12-24T17:37:22Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_ssim360: fix integer overflows in the tape path"
+          },
+          {
+            "sha": "901369f45b4e86de5659f7538b0b9553792cc36d",
+            "date": "2026-12-24T17:37:22Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_midequalizer: compare the histograms relative to the pixel count"
+          },
+          {
+            "sha": "58c1e07a4a0757cdde43093fe78d32b5605aaf59",
+            "date": "2026-12-24T17:37:22Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_premultiply: apply the alpha input in two-input mode"
+          },
+          {
+            "sha": "1ebd029e7c42fb2ce17a7dcfb6bf08b7cae1fb8a",
+            "date": "2026-12-24T17:37:22Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_premultiply: fix signed overflow in premultiply16()"
+          },
+          {
+            "sha": "89ae779dc393bde6ebd62d33a773d7b058052d4e",
+            "date": "2026-12-24T17:37:22Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/blend_modes: fix integer overflows in the 16-bit modes"
+          },
+          {
+            "sha": "e982e632b6f653f84f0180b9a7c7f15071d11f32",
+            "date": "2026-12-24T17:37:22Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/blend_modes: clip the bleach and stain results"
+          },
+          {
+            "sha": "2244d14132773c721c261701ab0f5fea38a0c16c",
+            "date": "2026-12-24T17:25:37Z",
+            "author": "Steven Liu",
+            "subject": "tests/fate: add guided filter tests"
+          },
+          {
+            "sha": "e194728af6914e1fb0085ab2c71ea536547aff6c",
+            "date": "2026-12-24T17:25:37Z",
+            "author": "Steven Liu",
+            "subject": "avfilter/vf_guided: optimize box blur"
+          },
+          {
+            "sha": "ae122d9034e7698d6d8c5b3cb142527f45ae7652",
+            "date": "2026-12-24T17:04:03Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-video: add vif tests"
+          },
+          {
+            "sha": "cdd0e0a02ddf900c9d5172d3fa8bc31aaa8fcc4e",
+            "date": "2026-12-24T17:04:03Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-video: add vmafmotion tests"
+          },
+          {
+            "sha": "8b9deaff1f7e076a99dd57825b6e3cdbe1efc275",
+            "date": "2026-12-24T17:04:03Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-video: add yaepblur tests"
+          },
+          {
+            "sha": "7676236ceca53ceed3d3de9d32a292ec3ceecddd",
+            "date": "2026-12-24T17:04:03Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-video: add zoompan tests"
+          },
+          {
+            "sha": "09c9134db9807ffb9dbccf8f7310935e552dae0e",
+            "date": "2026-12-24T17:04:03Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-video: add xmedian and tmedian tests"
+          },
+          {
+            "sha": "1a987681b8b12aaac5a390d6275e771ec6f23569",
+            "date": "2026-12-24T17:04:03Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-video: add more xfade tests"
+          },
+          {
+            "sha": "b07d52c63019ea86117b1392369303f5e8f394c2",
+            "date": "2026-12-24T17:04:03Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_xfade: use one custom expression per thread"
+          },
+          {
+            "sha": "98424325d5865048a9799b2d244a2bccbd85794b",
+            "date": "2026-12-24T17:04:03Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-video: add vectorscope tests"
+          },
+          {
+            "sha": "65b333e3c41b53a8e941c54d42e4b2c290b24dc1",
+            "date": "2026-12-24T17:04:03Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-video: add waveform tests"
+          },
+          {
+            "sha": "9b7eb6e194ae71378d0bfb2280ba6000b47c763b",
+            "date": "2026-12-24T17:04:03Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/vf_waveform: include the last level in the envelope"
+          },
+          {
+            "sha": "06f5974e5b9209d59427406338df22f0c029fd96",
+            "date": "2026-12-24T16:47:53Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/buffersrc: let av_buffersrc_parameters_set() override the channel count"
+          },
+          {
+            "sha": "3ea642f4ae0009893d939cf8345c318a6b14dba0",
+            "date": "2026-12-24T16:47:53Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/buffersrc: do not modify the frame in av_buffersrc_write_frame()"
+          },
+          {
+            "sha": "09dd7d5b9e2515cd8e36d74bc9f1691f9205227d",
+            "date": "2026-12-24T16:47:53Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/buffersrc: keep the caller's frame when it is rejected"
+          },
+          {
+            "sha": "c072e0093901702f61c821e545bbe7567e37b7b6",
+            "date": "2026-12-24T16:47:53Z",
+            "author": "marcos ashton",
+            "subject": "avfilter/buffersrc: fix the documentation of av_buffersrc_get_status()"
+          },
+          {
+            "sha": "24c4ba423a2c6efebcf26018a61ed9534272de4a",
+            "date": "2026-12-24T16:47:53Z",
+            "author": "marcos ashton",
+            "subject": "avfilter: set the duration of merged and split audio frames"
+          },
+          {
+            "sha": "ca89a0d65b1e8f1e5062dd48bfcd428082bade57",
+            "date": "2026-12-24T16:47:53Z",
+            "author": "marcos ashton",
+            "subject": "fate/api: test the buffer source and sink API"
+          },
+          {
+            "sha": "a058ce4d274272943b4106e4da5a6d9383894f82",
+            "date": "2026-12-24T16:30:32Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-video: add a segment test with an output that ends early"
+          },
+          {
+            "sha": "ce2e867eb7186f3f4c3d16bb2e87ed0b8aaea576",
+            "date": "2026-12-24T16:30:32Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-audio: add channelsplit and acrossover tests with an output that ends early"
+          },
+          {
+            "sha": "5e75cded0305c4bac12764f0cdd507de6ff5f555",
+            "date": "2026-12-24T16:30:32Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter/f_segment: keep later segments running after an early EOF"
+          },
+          {
+            "sha": "d19e79285dc7152843ea82c016d1e0e04ea1c3ce",
+            "date": "2026-12-24T16:30:32Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter: keep channelsplit and acrossover running after one output EOFs"
+          },
+          {
+            "sha": "eb6725ab5e0838d660033d362f17d84d992cfbf2",
+            "date": "2026-12-24T16:30:32Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-video: add an extractplanes test with an output that ends early"
+          },
+          {
+            "sha": "9d296f79b13e06801e7381dd6ebd09cd494d7975",
+            "date": "2026-12-24T16:30:32Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter/vf_extractplanes: keep filtering until all planes reach EOF"
+          },
+          {
+            "sha": "0ad0b3a1da6d7f83b9c39b65c8c375c6d9beac02",
+            "date": "2026-12-24T15:42:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "tests/fate/vcodec: add 80x64 vc2 tests with 4 wavelet levels"
+          },
+          {
+            "sha": "a5af01d65a1222ae7ac56409bb71dab6e9c16aee",
+            "date": "2026-12-24T15:42:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "tests/fate/vcodec: add vc2 tests with 10 bit and 5 wavelet levels"
+          },
+          {
+            "sha": "56248dba37557941824fd4c46fc670690cea2cf9",
+            "date": "2026-12-24T15:42:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/x86/dirac_dwt: do not call the SIMD vertical compose functions without coefficients"
+          },
+          {
+            "sha": "9b342ebe7d66c7aabac75fa6782af7c8c4122d1b",
+            "date": "2026-12-24T15:42:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/diracdec: use the SIMD dequantization only for slices it fits"
+          },
+          {
+            "sha": "0caba948853726159a5714bf61bce7c18725b9be",
+            "date": "2026-12-24T15:42:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/vp9recon: use the emulated edge for all _h filters reading past the bottom right"
+          },
+          {
+            "sha": "783de61f8b7f6313ed70a03848d510eda7991612",
+            "date": "2026-12-24T15:42:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/pngdec: do not let the SIMD paeth prediction write past a 2 pixel wide rgb48 row"
+          },
+          {
+            "sha": "341fc15b5a2562b67887b2ff1bb0af60747c37f9",
+            "date": "2026-12-24T15:42:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/cfhdenc: pad the alpha buffer for the samples the horizontal filter reads"
+          },
+          {
+            "sha": "8d5bf061b9dde22c0f23663a01d01322a5484417",
+            "date": "2026-12-24T15:42:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/x86/cfhddsp: do not write past the end of the output line"
+          },
+          {
+            "sha": "42b9d212622d10bf5c97195a1e167610916634e3",
+            "date": "2026-12-24T15:42:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/mvha: skip planes without samples"
+          },
+          {
+            "sha": "915bd2520fb5b59b8f5e8729053a7e0986f0bdab",
+            "date": "2026-12-24T15:42:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/huffyuvdec: pad the temp buffers for the vectors add_left_pred() reads"
+          },
+          {
+            "sha": "1febf7115e70043794e78eecee58ee49e6b73989",
+            "date": "2026-12-24T15:42:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/vble: do not predict lines without samples"
+          },
+          {
+            "sha": "ccd57aed529531e1842dbd1f1b81d1d40a19ac35",
+            "date": "2026-12-24T15:42:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/vble: pad the buffer read by add_median_pred()"
+          },
+          {
+            "sha": "5af574f7da1e22ede327d1e66fba004a46d94b1f",
+            "date": "2026-12-24T15:42:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/huffyuvenc: skip planes without coded samples"
+          },
+          {
+            "sha": "3a1533a12724be97a27809aa3039712803c46a82",
+            "date": "2026-12-24T15:42:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/huffyuvdec: skip planes without coded samples"
+          },
+          {
+            "sha": "7a241bcd6a9d88266e31eb4003b33563e205931f",
+            "date": "2026-12-24T15:42:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/huffyuvdec: do not write past the partially predicted lines of median YUV slices"
+          },
+          {
+            "sha": "ff2296cf3ed15077527c421dbc8c482507cb6e33",
+            "date": "2026-12-24T15:42:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/lossless_videodsp: make the C add_left_pred() and add_median_pred() available"
+          },
+          {
+            "sha": "84736822dc0d7dc472e357a898ddd1b706e4264c",
+            "date": "2026-12-24T15:42:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/huffyuvdec: do not write past the first line of a YUV slice"
+          },
+          {
+            "sha": "cc5f846aece7c8c3cf8ed6465dce4465321b8842",
+            "date": "2026-12-24T15:42:53Z",
+            "author": "Michael Niedermayer",
+            "subject": "avcodec/huffyuvdec: do not write past the first decoded RGB line"
+          },
+          {
+            "sha": "38cef8716c56fb17480507cde77bde83060f1d7a",
+            "date": "2026-12-24T15:04:21Z",
+            "author": "marcos ashton",
+            "subject": "x86/vf_v360: fix white turning black in remap2_16bit_line_avx2"
+          },
+          {
+            "sha": "089a43bc9dfdc39e9badda62c2466ebbda85dac2",
+            "date": "2026-12-24T13:52:38Z",
+            "author": "Marcos Ashton Iglesias",
+            "subject": "avcodec/vulkan_hevc: set used_for_long_term_reference"
+          },
+          {
+            "sha": "42c91113b3b88002d7683aa3b222c18999776e0a",
+            "date": "2026-12-24T13:52:38Z",
+            "author": "Marcos Ashton Iglesias",
+            "subject": "avcodec/vulkan_hevc: give each picture a DPB slot below maxDpbSlots"
+          },
+          {
+            "sha": "21f25ce1cc87d0141876d66daeaa07a14eb44539",
+            "date": "2026-12-24T13:52:38Z",
+            "author": "Marcos Ashton Iglesias",
+            "subject": "avutil/vulkan: keep the frames context of a dependency frame alive"
+          },
+          {
+            "sha": "bc3004a25628b8d675b869a7555111b33b1638bf",
+            "date": "2026-12-24T13:52:20Z",
+            "author": "Thomas Guillem",
+            "subject": "avcodec/pthread_frame: do not submit the empty packet to codecs without delay"
+          },
+          {
+            "sha": "4166a85c53dd1f9d6f3a6bb7c3c856e7ebf3260b",
+            "date": "2026-12-24T13:20:35Z",
+            "author": "Michael Niedermayer",
+            "subject": "avutil/amf: share the device-retaining surface buffer wrapper"
+          },
+          {
+            "sha": "1334d297770c0e06da2e5a949560d896a9264fea",
+            "date": "2026-12-24T13:20:35Z",
+            "author": "Julius Bairaktaris",
+            "subject": "avutil/hwcontext_amf: keep the AMF device alive while uploads hold surfaces"
+          },
+          {
+            "sha": "06d637f8971da01dc895a613634cd3cfd739b4b0",
+            "date": "2026-12-24T13:20:35Z",
+            "author": "Julius Bairaktaris",
+            "subject": "avfilter/amf: keep the AMF device alive while frames hold surfaces"
+          },
+          {
+            "sha": "8c0579f633cbb54a67a47f9407631de94754a697",
+            "date": "2026-12-24T13:20:35Z",
+            "author": "Julius Bairaktaris",
+            "subject": "avfilter/vsrc_amf: check the device reference allocation"
+          },
+          {
+            "sha": "a2989df5ac74d7fd0d2016fb92c4cd232e2893a9",
+            "date": "2026-12-24T13:20:35Z",
+            "author": "Julius Bairaktaris",
+            "subject": "avfilter/vsrc_amf: free the frame and the surface on output errors"
+          },
+          {
+            "sha": "1488bdec16dc6468449184549bc4168a138aaa3b",
+            "date": "2026-12-24T13:20:35Z",
+            "author": "Julius Bairaktaris",
+            "subject": "avfilter/vsrc_amf: keep the AMF device alive while frames hold surfaces"
+          }
+        ],
+        "quietvoid/dovi_tool": [
+          {
+            "sha": "9c1340cf026e2aabe6df20520d86622f9d791c64",
+            "date": "2026-12-24T14:00:07Z",
+            "author": "quietvoid",
+            "subject": "Update changelog version"
+          },
+          {
+            "sha": "62be4f4d8e8cd5dfd48f208e34862fc0cf0c1519",
+            "date": "2026-12-24T13:39:37Z",
+            "author": "quietvoid",
+            "subject": "Prepare v2.3.5"
+          },
+          {
+            "sha": "c0de503453dc05ad6de34052c227e9dd5d6391a0",
+            "date": "2026-12-24T13:39:34Z",
+            "author": "quietvoid",
+            "subject": "Prepare libdovi v3.5.0"
+          },
+          {
+            "sha": "584fa2abd49bb0cf3583f5d8d0c73b2f8d3bcd98",
+            "date": "2026-12-24T13:27:42Z",
+            "author": "quietvoid",
+            "subject": "Merge pull request #431 from sundermann/libdovi-conversion-modes"
+          },
+          {
+            "sha": "8af37c60b76c5246db1a0bda3d0c9619bf90d9fc",
+            "date": "2026-12-24T13:22:45Z",
+            "author": "quietvoid",
+            "subject": "Update MSRV"
+          },
+          {
+            "sha": "b5c51ffb65801577121d6aef46c9248e57461c28",
+            "date": "2026-12-24T13:21:15Z",
+            "author": "quietvoid",
+            "subject": "Update dependencies & fix clippy"
+          },
+          {
+            "sha": "4781ab57819a4080d23393991c9520dde7819167",
+            "date": "2026-12-24T13:19:59Z",
+            "author": "Stephan Sundermann",
+            "subject": "dovi/rpu: preserve mapping with numeric mode 5"
+          }
+        ]
+      },
+      "ai_model": "claude-opus-5-6",
+      "ai_effort": "medium",
+      "summary_md": "# DV-Analyzer Nightly: 2026-12-25\n\n**Image:** `xbmc4lyfe/dv-analyzer:2026-12-25-nightly`\n**Previous nightly:** none (initial baseline build)\n\n## Tool Versions\n\n| Tool | Version | Source |\n|---|---|---|\n| BDInfo | 0.8.0.1 | `UniqProject/BDInfo@dev` (`c27439014d11`) |\n| MediaInfo | 26.12 | `MediaArea/MediaInfo@master` (`a0e04b91df4f`) |\n| MediaInfoLib | 26.12 | `MediaArea/MediaInfoLib@master` (`d6ab13ebecd3`) |\n| ZenLib | 0.4.42 | `MediaArea/ZenLib@master` (`00ffb442542f`) |\n| FFmpeg / ffprobe | git-2026-12-25-657dcc3 | `FFmpeg/FFmpeg@master` (`657dcc394fd9`) |\n| dovi_tool | 9c1340c | `quietvoid/dovi_tool@main` (`9c1340cf026e`) |\n\n## dovi_tool\n- **RPU:** mapping is now preserved with numeric mode 5 (`4781ab5781`, merged in PR #431)\n- **Release prep:** dovi_tool v2.3.5 and libdovi v3.5.0 (`62be4f4d8e`, `c0de503453`)\n- **Maintenance:** dependency updates, clippy fixes, MSRV update and changelog version update\n\n## MediaInfo / MediaInfoLib / ZenLib\n- **MediaInfoLib (FLV):** the AVC/HEVC sequence header time stamp is no longer used as the video start (`d6ab13ebec`)\n- **All three:** upstream macOS CI jobs disabled\n\n## FFmpeg / ffprobe\n*The supplied log reports 96 commits but lists 60; this section covers only those listed.*\n\n**HEVC / H.264**\n- HEVC: removed padding in `MvField` and updated `mvf_run_equal()` to take the run length\n- H.264: `restrict` used in the biweight pixels function\n\n**AAC and other audio**\n- Added MPEG-4 dynamic range control and tracking of configured elements in ADTS\n- Fixed 480-sample LD windowing, unequal window slopes at block boundaries, data stream element alignment and dual-mono output plane handling\n- Improved precision through prediction and synthesis, including fixed-point\n- SBR/PS: corrected inverse filtering and parametric stereo synthesis, and preserved noise, harmonic and PS side information\n- AAC frame duration is now derived from AudioSpecificConfig\n- Fixed fixed-point radix-3 FFT signs in `avutil/tx`\n\n**Containers and muxing**\n- HLS: added SAMPLE-AES encryption for fmp4 segments, with a cbcs round-trip test\n- MOV/MP4 muxer: added WMA Standard in ISMV and fixed-block audio muxing; mono and stereo E-AC-3 now use version 1\n- MOV demuxer: constant sample sizes are counted in the bit rate\n- RIFF: valid G.726 code sizes are kept\n- Option dictionary copy errors are now propagated\n\n**Filters**\n- `scale`: fixed a `scale2ref` crash when `scale_frame()` fails; `n` and `ref_n` now count from 0\n- `qsvvpp`: output frames are no longer freed twice\n- `premultiply`, `ssim360`, 16-bit blend modes: fixed integer overflows\n- `premultiply`: alpha input is now applied in two-input mode\n- `guided`: optimized box blur\n- `xfade`: one custom expression per thread\n- `buffersrc`: fixes to frame ownership and channel count handling\n- Additional fixes to `noise`, `corr`, `colorconstancy`, `midequalizer`, `waveform`, the bleach and stain blend modes, and merged/split audio frame durations\n\n**Tests**\n- Added or expanded FATE coverage for `scale`, `guided`, `vif`, `vmafmotion`, `yaepblur`, `zoompan`, `xmedian`/`tmedian`, `xfade`, `vectorscope` and `waveform`\n\n## No New Commits\n- DV-Analyzer\n- BDInfo"
+    }
+  ]
 }
