@@ -241,3 +241,21 @@ docker build -t dv-analyzer:pinned \
   --build-arg ZENLIB_COMMIT=<sha> \
   .
 ```
+
+### Reading the Profile 7 classification
+
+Use `--verify-residuals` on a complete stream. See `dovi_tool.classification` in
+`evidence.json` or the Markdown summary. Think of a clear sheet over a picture.
+
+* **FEL – Active** adds marks on at least 1% of frames.
+* **FEL – Sparse** adds marks on some frames, fewer than 1%.
+* **FEL – Flat** signals FEL but the sheet is blank throughout.
+* **MEL** carries instructions without FEL picture corrections.
+* **Mixed** has both FEL and MEL signals within the stream.
+* **Unverified** means the scan cannot establish a class.
+
+The 1% boundary is a catalog convention. A mark means any decoded 10-bit
+enhancement sample differs from 512. This does not measure visible improvement.
+Base packet and RPU counts must agree. FEL activity also requires a matching
+full enhancement decode. Capped ISO and multi-clip probes remain Unverified.
+A result covers only the analyzed stream, never other editions or episodes.
