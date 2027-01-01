@@ -2,6 +2,1607 @@
   "schema_version": 1,
   "entries": [
     {
+      "build_date": "2026-12-29",
+      "built_at": "2026-12-29T06:00:00Z",
+      "cutoff_iso": "2026-12-29T06:00:00Z",
+      "image_tag": "2026-12-29-nightly",
+      "updated_nightly_tag": false,
+      "image_digest": "sha256:a67377e5181a9aef93079ba3ec4a2c6664f939d600623af55e5993cd7989e110",
+      "repo_commit": "7a3b657fa43580e9a41d599e4f4a505a0f6203f0",
+      "tools": {
+        "bdinfo": {
+          "version": "0.8.0.1",
+          "version_raw": "BDInfo 0.8.0.1",
+          "repo": "UniqProject/BDInfo",
+          "branch": "dev",
+          "commit": "c27439014d11262c4202062954b3702666671f74"
+        },
+        "mediainfo": {
+          "version": "26.12",
+          "version_raw": "MediaInfo Command line, \nMediaInfoLib - v26.12",
+          "repo": "MediaArea/MediaInfo",
+          "branch": "master",
+          "commit": "dec43ce0db7e246f5ec409228d61d8e3da64fe52"
+        },
+        "mediainfolib": {
+          "version": "26.12",
+          "repo": "MediaArea/MediaInfoLib",
+          "branch": "master",
+          "commit": "be1dbcf5e6762cd2d3b7228d31176e14325dc91e"
+        },
+        "zenlib": {
+          "version": "0.4.42",
+          "repo": "MediaArea/ZenLib",
+          "branch": "master",
+          "commit": "53240460123cd7ad04b9376aae7ab3e9ff9e1a04"
+        },
+        "ffmpeg": {
+          "version": "git-2026-12-29-3d34583",
+          "version_raw": "ffmpeg version git-2026-12-29-3d34583 Copyright (c) 2000-2026 the FFmpeg developers",
+          "repo": "FFmpeg/FFmpeg",
+          "branch": "master",
+          "commit": "3d3458340eb5c5516ff6c47f822301c4c8834f9b"
+        },
+        "ffprobe": {
+          "version": "git-2026-12-29-3d34583",
+          "version_raw": "ffprobe version git-2026-12-29-3d34583 Copyright (c) 2007-2026 the FFmpeg developers",
+          "repo": "FFmpeg/FFmpeg",
+          "branch": "master",
+          "commit": "3d3458340eb5c5516ff6c47f822301c4c8834f9b"
+        },
+        "dovi_tool": {
+          "version": "dovi_tool 9752fa9",
+          "version_raw": "dovi_tool 9752fa9",
+          "repo": "quietvoid/dovi_tool",
+          "branch": "main",
+          "commit": "9752fa9dc11c5536c24ae683f869c2e058a823d3"
+        }
+      },
+      "commit_counts": {
+        "Appz4Fun/DV-Analyzer": 0,
+        "UniqProject/BDInfo": 0,
+        "MediaArea/MediaInfo": 4,
+        "MediaArea/MediaInfoLib": 161,
+        "MediaArea/ZenLib": 4,
+        "FFmpeg/FFmpeg": 84,
+        "quietvoid/dovi_tool": 0
+      },
+      "commits_by_repo": {
+        "Appz4Fun/DV-Analyzer": [],
+        "UniqProject/BDInfo": [],
+        "MediaArea/MediaInfo": [
+          {
+            "sha": "dec43ce0db7e246f5ec409228d61d8e3da64fe52",
+            "date": "2026-12-28T20:51:26Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #1393 from JeromeMartinez/copyright-year-2027"
+          },
+          {
+            "sha": "ce2d6795e90f527b833b5d17366fcb6729c25f6e",
+            "date": "2026-12-28T20:10:51Z",
+            "author": "Jerome Martinez",
+            "subject": "Copyright year updated to 2027"
+          },
+          {
+            "sha": "122994184d21f343985c7d154fcd033a6733050f",
+            "date": "2026-12-28T20:00:51Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #1392 from JeromeMartinez/remove-bcb-wxwidgets-withoutlib"
+          },
+          {
+            "sha": "2fb55944296e2bcdb580736d1aad8f3605da6382",
+            "date": "2026-12-28T19:46:04Z",
+            "author": "Jerome Martinez",
+            "subject": "BCB: remove the unused wxWidgets project without library"
+          }
+        ],
+        "MediaArea/MediaInfoLib": [
+          {
+            "sha": "be1dbcf5e6762cd2d3b7228d31176e14325dc91e",
+            "date": "2026-12-29T01:05:17Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3258 from JeromeMartinez/Usac_CsgpMessages"
+          },
+          {
+            "sha": "c5a9066b09e5250c12f913f7c9b202e567b8f17e",
+            "date": "2026-12-29T00:45:45Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3257 from JeromeMartinez/fix-pac-delay"
+          },
+          {
+            "sha": "f215af5fe4de89dc15cb7f75a9df15cda265ef85",
+            "date": "2026-12-29T00:43:59Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3256 from JeromeMartinez/Ico_DataAfterLastImage"
+          },
+          {
+            "sha": "b04ce9fd1adbdcafa66e5aee63146161ef612187",
+            "date": "2026-12-29T00:35:14Z",
+            "author": "Jerome Martinez",
+            "subject": "USAC: name csgp instead of sbgp in the messages about a frame signaled by csgp"
+          },
+          {
+            "sha": "c828c356cdac1bd6f264e4fa991877dc31f3fad9",
+            "date": "2026-12-29T00:26:44Z",
+            "author": "Jerome Martinez",
+            "subject": "ICO: fix out-of-bounds read after the last image"
+          },
+          {
+            "sha": "ab2ae5533bb23951b1fa817cc3182cc63330936c",
+            "date": "2026-12-29T00:23:07Z",
+            "author": "Jerome Martinez",
+            "subject": "PAC: fix times when the default frame rate is provided as a rounded 1.001 value"
+          },
+          {
+            "sha": "c83ad41026280e77d3159cf40a78e05d7db536e3",
+            "date": "2026-12-29T00:23:07Z",
+            "author": "Jerome Martinez",
+            "subject": "PAC: fix duration and delay when the frame number of the first frame is indicated"
+          },
+          {
+            "sha": "e1c60da94a1645ca98fc86f46e175c98e389158a",
+            "date": "2026-12-29T00:22:46Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3255 from JeromeMartinez/update-timecode"
+          },
+          {
+            "sha": "b7e0d614ee451bb1f93b32baaf86167f69b348c5",
+            "date": "2026-12-29T00:13:59Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3254 from JeromeMartinez/Usac_SampleDurationShorter"
+          },
+          {
+            "sha": "1e7d00d26483e2b2c4ca1fa33eea8fe050ff5c43",
+            "date": "2026-12-29T00:01:16Z",
+            "author": "Jerome Martinez",
+            "subject": "TimeCode: update to the current version of MediaArea/TimeCode"
+          },
+          {
+            "sha": "77808c0bdf4fd62d366a72bc2a05e00e5b2d3d9c",
+            "date": "2026-12-28T23:59:34Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3224 from JeromeMartinez/HDR_LuminanceOriginalSplit"
+          },
+          {
+            "sha": "2ca0265c2087079ec7c72d7b422caa07cc368b16",
+            "date": "2026-12-28T23:58:38Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3244 from JeromeMartinez/Avc_PocType2FrameDuration"
+          },
+          {
+            "sha": "d698b05aa44c1380e47d0e0f35830fdf959f4e11",
+            "date": "2026-12-28T23:58:26Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3243 from JeromeMartinez/Mpeg4_Eia608EndTime"
+          },
+          {
+            "sha": "1efe4f63337d8f21c51068176941cffbccc1c72a",
+            "date": "2026-12-28T23:58:14Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3242 from JeromeMartinez/Ico_PngBitDepth"
+          },
+          {
+            "sha": "074415dbbc0d485d18676ebc0c384d47b6ecb78f",
+            "date": "2026-12-28T23:58:01Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3241 from JeromeMartinez/Mk_Ac3LateFirstFrame"
+          },
+          {
+            "sha": "0f4d3d47511bbc7bf1c2297a35874a73c14f6446",
+            "date": "2026-12-28T23:57:49Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3239 from JeromeMartinez/MpegTs_TrueHdAc3CoreBitRate"
+          },
+          {
+            "sha": "6232b17e888ee4fc7f944fb5f88140b7b45bea78",
+            "date": "2026-12-28T23:57:36Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3238 from JeromeMartinez/Mk_AttachmentsEndSeekHead"
+          },
+          {
+            "sha": "e46ac61473d59995e794a31e03124e796cc522c7",
+            "date": "2026-12-28T23:57:24Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3237 from JeromeMartinez/Mpeg4_HandlerNameFirstChar"
+          },
+          {
+            "sha": "ff63728f7798b618c0c4bb117c82efb198fff380",
+            "date": "2026-12-28T23:57:11Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3236 from JeromeMartinez/GNU_LibcurlConfigFallback"
+          },
+          {
+            "sha": "3354948126f0de89ce36e4fdedbb5ec7a5025b9f",
+            "date": "2026-12-28T23:56:58Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3234 from JeromeMartinez/Flac_CoverStreamSize"
+          },
+          {
+            "sha": "7e3fbc1d7eb50e8844b7c03d618c7c05c2a54098",
+            "date": "2026-12-28T23:56:46Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3233 from JeromeMartinez/Duration_LongHourUnit"
+          },
+          {
+            "sha": "1c4e234af4edca40376c88a9907a6ae1a33ae9e3",
+            "date": "2026-12-28T23:56:33Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3232 from JeromeMartinez/Mk_AvcVfrEnd"
+          },
+          {
+            "sha": "d44a49e092c31a7a94191adca11304fadd1d832b",
+            "date": "2026-12-28T23:56:21Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3231 from JeromeMartinez/Inform_MeasuredFieldsRawNames"
+          },
+          {
+            "sha": "78833a58587e0a78ef58c89fd5065e2c044a6174",
+            "date": "2026-12-28T23:56:09Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3230 from JeromeMartinez/Inform_DelayZeroString"
+          },
+          {
+            "sha": "067f38d9e554f6b3f2e90daacadf1e25c589200d",
+            "date": "2026-12-28T23:55:55Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3229 from JeromeMartinez/MpegTs_TeletextStreamOrder"
+          },
+          {
+            "sha": "e5f7d5946c92495805bd85c9a3cc7438bb68ac07",
+            "date": "2026-12-28T23:55:42Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3228 from JeromeMartinez/Inform_StreamIdentifierNames"
+          },
+          {
+            "sha": "2ffc3e9edb4b26dc6da1f070bfa4149d51d13baa",
+            "date": "2026-12-28T23:55:29Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3227 from JeromeMartinez/Mpeg4_DarRounding"
+          },
+          {
+            "sha": "021f7dd669dc57b1253f3f9a550caa2995d19e36",
+            "date": "2026-12-28T23:55:17Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3226 from JeromeMartinez/Mk_FrameRate60000_1001"
+          },
+          {
+            "sha": "8e08e40be44f57d900820a911d27d06681c9b1de",
+            "date": "2026-12-28T22:22:37Z",
+            "author": "Jerome Martinez",
+            "subject": "MP4: display aspect ratios from the exact pasp value"
+          },
+          {
+            "sha": "520000a46f4b1d8e2e430b3e29d20521b44c5178",
+            "date": "2026-12-28T22:20:58Z",
+            "author": "Jerome Martinez",
+            "subject": "EIA-608: start of the visible content at the first character shown"
+          },
+          {
+            "sha": "056420978b4105375a6fca377ac9e57dbb70a84a",
+            "date": "2026-12-28T22:20:58Z",
+            "author": "Jerome Martinez",
+            "subject": "EIA-608/EIA-708: characters counted as commands"
+          },
+          {
+            "sha": "a1a574b06c039b1c5c948a0517faa7309282666e",
+            "date": "2026-12-28T22:20:58Z",
+            "author": "Jerome Martinez",
+            "subject": "RIFF: end values of the streams missing with --ParseSpeed=1"
+          },
+          {
+            "sha": "22e3c156c4fad95315ee8e09ae415a7af3257342",
+            "date": "2026-12-28T22:20:44Z",
+            "author": "Jerome Martinez",
+            "subject": "Matroska: exact frame rate from a nanosecond default duration"
+          },
+          {
+            "sha": "d04e0827e043eda6cf5d874ea976f560b79260c4",
+            "date": "2026-12-28T22:20:42Z",
+            "author": "Jerome Martinez",
+            "subject": "Inform: keep the /String suffix of extra field names with raw language"
+          },
+          {
+            "sha": "d2181dfde4c18d7defa6160e592dcd58f3f2043b",
+            "date": "2026-12-28T22:20:41Z",
+            "author": "Jerome Martinez",
+            "subject": "Matroska: end values of the streams missing with --ParseSpeed=1"
+          },
+          {
+            "sha": "77875d15c601d70da361c2059829e9c743ee00ab",
+            "date": "2026-12-28T22:20:22Z",
+            "author": "Jerome Martinez",
+            "subject": "Text output: StreamKindPos named \"Stream number\""
+          },
+          {
+            "sha": "5ab0a7695a646cff5dd61c243c91a71324da1237",
+            "date": "2026-12-28T22:20:21Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-TS: fill StreamOrder of Teletext streams known only from the PMT"
+          },
+          {
+            "sha": "a7cb0b69a3889bed06f7f4c66ea2d19fbf985039",
+            "date": "2026-12-28T22:20:20Z",
+            "author": "Jerome Martinez",
+            "subject": "Duration: string of a duration or delay of 0"
+          },
+          {
+            "sha": "7dc17d6143802dcb9283ecf9e85ec49a9c40be7e",
+            "date": "2026-12-28T22:20:18Z",
+            "author": "Jerome Martinez",
+            "subject": "Duration: keep the minutes when the localized hour unit is long"
+          },
+          {
+            "sha": "a609df97e35a77bf65279039df46efdb301a829d",
+            "date": "2026-12-28T22:20:18Z",
+            "author": "Jerome Martinez",
+            "subject": "Matroska: variable frame rate detection over all the parsed blocks"
+          },
+          {
+            "sha": "1f15b8a935d7a94bbcc1302e62bae5bc8b5dd238",
+            "date": "2026-12-28T22:20:17Z",
+            "author": "Jerome Martinez",
+            "subject": "FLAC: use the picture size when a PICTURE block length is too small"
+          },
+          {
+            "sha": "de255d011837132492e972ea00b8a62e367ee7fa",
+            "date": "2026-12-28T22:20:16Z",
+            "author": "Jerome Martinez",
+            "subject": "configure: libcurl directory given with --with-libcurl as a -L option"
+          },
+          {
+            "sha": "71833c73eaa60f32f1c250f2800743af9360d7d0",
+            "date": "2026-12-28T22:20:16Z",
+            "author": "Jerome Martinez",
+            "subject": "configure: link libcurl found with curl-config"
+          },
+          {
+            "sha": "9c520d1032e5da1ea1ff732149f3adb3db5e239c",
+            "date": "2026-12-28T22:20:15Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-4: fix first character of handler name lost"
+          },
+          {
+            "sha": "e7c8d13f941f9f96e918e8e0d295ad8505aba995",
+            "date": "2026-12-28T22:20:14Z",
+            "author": "Jerome Martinez",
+            "subject": "Matroska: parse the elements listed by a SeekHead found after the jump to the end"
+          },
+          {
+            "sha": "b05cc231c8e8c51023b7318f6a48076dc409ac0e",
+            "date": "2026-12-28T22:20:13Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-TS: AC-3 audio descriptor bit rate not used for Blu-ray TrueHD"
+          },
+          {
+            "sha": "aa643cecec5d4b8a3e678f123be03152fc6528fc",
+            "date": "2026-12-28T22:20:13Z",
+            "author": "Jerome Martinez",
+            "subject": "TrueHD: bit rate of the AC-3 core not used for the whole stream"
+          },
+          {
+            "sha": "884dc128b08369c59af7029ac3b316907f8ac372",
+            "date": "2026-12-28T22:20:12Z",
+            "author": "Jerome Martinez",
+            "subject": "Matroska: wait for a late track during the quick scan"
+          },
+          {
+            "sha": "35a49f05f31ba8dc9e0838f7104c1f76c1d1fe36",
+            "date": "2026-12-28T22:20:12Z",
+            "author": "Jerome Martinez",
+            "subject": "Matroska: end the quick scan only at the end of a laced block"
+          },
+          {
+            "sha": "82f5e7e82dbc33f4750a893b037de4191202d0af",
+            "date": "2026-12-28T22:20:11Z",
+            "author": "Jerome Martinez",
+            "subject": "ICO: read the image data"
+          },
+          {
+            "sha": "efb3159df388f4c2f985c8dce9547fd306b2092e",
+            "date": "2026-12-28T22:20:11Z",
+            "author": "Jerome Martinez",
+            "subject": "BMP: palette images without a number of colours shown as greyscale"
+          },
+          {
+            "sha": "f386125d2be2c49d7994581c5764f28b7e083388",
+            "date": "2026-12-28T22:20:11Z",
+            "author": "Jerome Martinez",
+            "subject": "ICO: bit depth of 0 bits when the directory entry gives none"
+          },
+          {
+            "sha": "257eb67d4d440a77e730d015788cc37c78452374",
+            "date": "2026-12-28T22:20:10Z",
+            "author": "Jerome Martinez",
+            "subject": "File__Analyze: time stamps lost when a container gives only the PTS"
+          },
+          {
+            "sha": "29681d8e525818956ea99f8efe88ecf64a79cf9f",
+            "date": "2026-12-28T22:20:10Z",
+            "author": "Jerome Martinez",
+            "subject": "GXF: end values of the streams missing with --ParseSpeed=1"
+          },
+          {
+            "sha": "0aa5add57b17fdc5b6721e7c088ff172ca93e4cf",
+            "date": "2026-12-28T22:20:10Z",
+            "author": "Jerome Martinez",
+            "subject": "EIA-708: start and end of the captions"
+          },
+          {
+            "sha": "e489e8c4993a5ce941b1c7cde92cf8804d22c12c",
+            "date": "2026-12-28T22:20:10Z",
+            "author": "Jerome Martinez",
+            "subject": "CDP: frame duration not given to the caption parsers"
+          },
+          {
+            "sha": "e06920a0a3a5b853537f2a11d988da919851ea63",
+            "date": "2026-12-28T22:20:10Z",
+            "author": "Jerome Martinez",
+            "subject": "EIA-608: End time 1 frame too early"
+          },
+          {
+            "sha": "10d7915c9adcaae30e51d93aa5142bc942385af0",
+            "date": "2026-12-28T22:20:10Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-4: EIA-608 end time missing with --ParseSpeed=1"
+          },
+          {
+            "sha": "222fc77cd9abb444a5b41ae416cca9784909aef1",
+            "date": "2026-12-28T22:20:10Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-4: duration of the streams in the video stream shown twice"
+          },
+          {
+            "sha": "c62518d1cb39bf43623cb58f63b99fdd4f4464b8",
+            "date": "2026-12-28T22:20:09Z",
+            "author": "Jerome Martinez",
+            "subject": "AVC: frame duration halved in progressive streams with pic_order_cnt_type 2"
+          },
+          {
+            "sha": "66c505bb3bad50eb8225378f5ffa15454c63f3da",
+            "date": "2026-12-28T22:15:39Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3253 from JeromeMartinez/Fuzzing_Fixes"
+          },
+          {
+            "sha": "9045a22252655eda27fe788923c0bfa66832023f",
+            "date": "2026-12-28T21:58:46Z",
+            "author": "Jerome Martinez",
+            "subject": "AIFF: fix conversion to integer of a sample rate out of the 32-bit range"
+          },
+          {
+            "sha": "533453b765d64f022fbea1abaa098afbfe9f4bbb",
+            "date": "2026-12-28T21:58:46Z",
+            "author": "Jerome Martinez",
+            "subject": "Streams: fix time out of proportion with thousands of streams of the same kind"
+          },
+          {
+            "sha": "5b17bbe4e10d386faafb91ee71a9e97e6f01bf78",
+            "date": "2026-12-28T21:58:46Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-PS: fix type confusion when a private stream with another parser gets ARIB caption private data"
+          },
+          {
+            "sha": "1e5a01459521918030f87e5540cc496942e952c6",
+            "date": "2026-12-28T21:58:46Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-4: fix signed integer overflows with a huge edit list media time of a time code track"
+          },
+          {
+            "sha": "d8fc7effa98a2cf18142a1367ea372207a65cd10",
+            "date": "2026-12-28T21:58:46Z",
+            "author": "Jerome Martinez",
+            "subject": "DV: fix endless loop when the absolute track number is above all the stored values"
+          },
+          {
+            "sha": "508df41d15e9463545b786deab622ee117e7afde",
+            "date": "2026-12-28T21:58:46Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-PS: fix memory leak when a private stream gets ARIB caption private data after packets without it"
+          },
+          {
+            "sha": "ebcc1bc33d314ed08ff5435184c41b72dd94621a",
+            "date": "2026-12-28T21:58:46Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-4: fix signed integer overflows in the frame count and last frame time code of a time code track"
+          },
+          {
+            "sha": "51e56fec56d84b53f8e86d45c47b29dddfcb9c12",
+            "date": "2026-12-28T21:58:46Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-4: fix misaligned read when comparing audio profile and level"
+          },
+          {
+            "sha": "e10f1662d08820ff3f12a51ea4acd542c10aa284",
+            "date": "2026-12-28T21:58:46Z",
+            "author": "Jerome Martinez",
+            "subject": "Matroska: fix huge memory allocation with RAWcooked compressed data"
+          },
+          {
+            "sha": "1dc9db7fb5bc6ddfe83787d3a380c62d724eaa5a",
+            "date": "2026-12-28T21:58:46Z",
+            "author": "Jerome Martinez",
+            "subject": "SKM: fix memory leak of the MPEG-4 Visual parser with several tags"
+          },
+          {
+            "sha": "8dff3d7deb21cefa8ddfb2e134cd1192d2ee8b52",
+            "date": "2026-12-28T21:58:46Z",
+            "author": "Jerome Martinez",
+            "subject": "AC-4: fix out-of-bounds read with a reserved out_ch_config in custom downmix data"
+          },
+          {
+            "sha": "3bb4b426ccbd845cc06d26b324aa022827ae352d",
+            "date": "2026-12-28T21:58:46Z",
+            "author": "Jerome Martinez",
+            "subject": "MXF: fix out-of-bounds read of partitions after the duration detection"
+          },
+          {
+            "sha": "8fe7a8790af372a1126cc8dcc9637794b43be692",
+            "date": "2026-12-28T21:58:46Z",
+            "author": "Jerome Martinez",
+            "subject": "ADM: fix out-of-bounds access, slow parsing and wrong track indexes with S-ADM transports"
+          },
+          {
+            "sha": "7a8d8f07c72bc81aefd0e775131b7494a799393a",
+            "date": "2026-12-28T21:10:31Z",
+            "author": "Jerome Martinez",
+            "subject": "ADM: fix time and output out of proportion with unused track indexes"
+          },
+          {
+            "sha": "d28dc1c472d366de6eed907d2f0f7814a01eef36",
+            "date": "2026-12-28T21:10:31Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-H 3D Audio: fix speakers listed twice when 2 configurations come before the first frame"
+          },
+          {
+            "sha": "05f9b00c73e2e9576294aaa87fea476d8b7d135f",
+            "date": "2026-12-28T21:10:31Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-H 3D Audio: fix slow parsing when a configuration has many TCC, object metadata or ICG extensions"
+          },
+          {
+            "sha": "d3c9f6613d5e4abe1d9b764d5074cc0319ce9def",
+            "date": "2026-12-28T21:10:31Z",
+            "author": "Jerome Martinez",
+            "subject": "Ogg: fix hang and memory exhaustion when the format of a stream is found after its first packet"
+          },
+          {
+            "sha": "f1b523322e1a22d407de36d2116bbdbe41999463",
+            "date": "2026-12-28T21:10:31Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-4: fix hang and memory exhaustion when metadata describes a track or item which is not a video"
+          },
+          {
+            "sha": "8c233fbaed7852f7dd2c2cbc6ff441a1b682f76d",
+            "date": "2026-12-28T21:10:31Z",
+            "author": "Jerome Martinez",
+            "subject": "AAF: fix read of uninitialized memory when the chain of sectors is shorter than the stream"
+          },
+          {
+            "sha": "8aab02ab47f671b9fbee99fa8a97db22c76ba047",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "AAF: fix time and memory out of proportion when the count of properties does not fit in the stream"
+          },
+          {
+            "sha": "22c9d14c2bda1202d3ad19631404cab0806ed7db",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "AAF: fix index and data streams parsed as properties streams"
+          },
+          {
+            "sha": "9a8e96d2c5b782589789538691301be4dbd62e58",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "NISO export: fix out of range conversion of the sampling frequency denominator"
+          },
+          {
+            "sha": "a50f097333703ce184b2c4bc25636d149a51953a",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "ADM: fix out-of-bounds read in the conformance message about a profile not permitted with Dolby E"
+          },
+          {
+            "sha": "9ecddf4523c4f62492a2258eec9e977e97dffef8",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "Exif: fix time and memory out of proportion with a long chain of MPF IFDs"
+          },
+          {
+            "sha": "e5b5a0d8aea9fcf12a248c085ff99f0ec10eb31f",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "FFV1: fix out-of-bounds accesses when the slice count changes with a later header"
+          },
+          {
+            "sha": "7377c9f51a2bd2fe030e4711d0f507525eece438",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "FFV1: fix invalid memory accesses when frames are decoded after a rejected header"
+          },
+          {
+            "sha": "fc789c6e6c2e028a0b260d074de304d845ca95c6",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "MXF: fix endless loop when there is no partition pack at the previous partition offset"
+          },
+          {
+            "sha": "31105f0c806bfd36b1671d386bb57452b4c7cb83",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "AVC: fix memory leak when a subset sequence parameter set is not valid after its sequence parameter set data"
+          },
+          {
+            "sha": "ae6310707ae74db5c3663016039217129a7064e2",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "Exif: fix time and memory out of proportion when chained MPF IFDs repeat the MP Entry tag"
+          },
+          {
+            "sha": "ce829a3b41efafd4824e1465fe6b5d5d14353b83",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "AAF: fix hang and memory exhaustion when a chain of sectors loops"
+          },
+          {
+            "sha": "fd0d3fb970da3f04b5605a99c25570e9248a8dd4",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "AAC: fix signed integer overflow when the container gives an invalid sampling frequency"
+          },
+          {
+            "sha": "c43bca965d072d69978238815f869a0fc76d87a5",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "Mach-O: fix endless loop with a universal binary architecture pointing to the header or being itself a universal binary"
+          },
+          {
+            "sha": "676b8b951a8fd4437665f7fa58b194c482f44116",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "AVC/HEVC: fix endless loop when the encoder SEI text has a second options part"
+          },
+          {
+            "sha": "04ce9c914f5be1e16db49e3e64f9f8cf903de25a",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "FFV1: fix hang when a slice can not be decoded up to its last line"
+          },
+          {
+            "sha": "71bb75de1e83cf5cd19640d158e76709da120e86",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "FFV1: fix memory leak when the coder type or the context count changes between key frames"
+          },
+          {
+            "sha": "5878d4aab1e085a0aea758abb7633277c2c18f2e",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-H 3D Audio: fix out-of-bounds read when a configuration with a reserved frame length index follows an accepted one"
+          },
+          {
+            "sha": "8e825abe7074c7c474f64afd13fa8a8543a2f67a",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-H 3D Audio: fix undefined shift when the MHAS buffer fullness is an escaped value"
+          },
+          {
+            "sha": "b105c392257de7298119e3a46edcf6e9c71158d1",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-H 3D Audio: fix endless loop when a signal group has 65536 objects or more"
+          },
+          {
+            "sha": "07e9f2b2ca740693cfe2d1502465e45d67655a81",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "AAC/USAC: fix division by zero when computing the SBR bands with an invalid sampling frequency"
+          },
+          {
+            "sha": "df199a7a703ec29763b78a721cba7e01705a99bd",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "Mach-O: fix undefined shifts with the alignment of an architecture of a universal binary"
+          },
+          {
+            "sha": "8cbd40b52d5b2a264380e23b84b536b0847d3917",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-H 3D Audio: fix undefined float conversion when a channel pair element is declared with less than 2 signals"
+          },
+          {
+            "sha": "4be58282602e33e5e4f13e71afb74f8140030aa6",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "AAC: fix out-of-bounds access when the LATM StreamMuxConfig is not complete"
+          },
+          {
+            "sha": "f893770a1367cbf3da9a27af5f628fe56007a420",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "Exif: fix hang and memory exhaustion when the MPF number of images exceeds the entries present"
+          },
+          {
+            "sha": "d54f214c5e80c506b1a4a9ca08103bd7bc9fd590",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "LXF: fix type confusion when the channel grouping parser of the first track of a pair is rejected"
+          },
+          {
+            "sha": "7cb965537598a069820c3b24e8f9f09f285845ca",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "Matroska: fix out-of-bounds read when the statistics tags list ends with a space"
+          },
+          {
+            "sha": "d4076db98ffa7419fa3b3a9da952c117b06a7474",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "DVD Video: fix endless loop in the table of titles and chapters"
+          },
+          {
+            "sha": "9e1bbfd1387ad95054f945c2f7fc5e3a1f0ed448",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "AAF: fix undefined shift with an invalid sector shift in the header"
+          },
+          {
+            "sha": "af55feb33b48adf0747d6e5a1f830caf49611e12",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "Conformance: fix signed integer overflow when rounding the time of a message"
+          },
+          {
+            "sha": "d5f2a9b883d2dd4873cb4181d2f67c180976d961",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "MXF: fix file considered as growing when an embedded MXF has an open header partition"
+          },
+          {
+            "sha": "ccc70abe139fd7ecc4978e7906dc83ea2eb77e3a",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "Wave: fix memory leak when the chna chunk is truncated or duplicated"
+          },
+          {
+            "sha": "26e364f9832b551c729146ea1219688621e99f06",
+            "date": "2026-12-28T21:10:30Z",
+            "author": "Jerome Martinez",
+            "subject": "DV: fix uninitialized members read by the analysis"
+          },
+          {
+            "sha": "ab8d7ccc06a0bb25b1fb1580f3c12cc8fd9fc07b",
+            "date": "2026-12-28T21:10:29Z",
+            "author": "Jerome Martinez",
+            "subject": "JPEG 2000: fix undefined shift when computing the code-block dimensions"
+          },
+          {
+            "sha": "9a5e2b70ce77d491bfab6fcc51534874b5a142d2",
+            "date": "2026-12-28T21:10:29Z",
+            "author": "Jerome Martinez",
+            "subject": "ADM: fix out-of-bounds read when an unexpected attribute or element name starts with a NUL byte"
+          },
+          {
+            "sha": "45f06be9ef12322051e7ad5c9a914a98e24d9a08",
+            "date": "2026-12-28T21:10:29Z",
+            "author": "Jerome Martinez",
+            "subject": "NSV: fix out-of-bounds read when a frame goes past the end of the file"
+          },
+          {
+            "sha": "03273ce838fdf15cd63e6c14996357d5445084cf",
+            "date": "2026-12-28T21:10:29Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG Video: fix memory leak when macroblocks are parsed"
+          },
+          {
+            "sha": "a53fcc9ee5ad39c19008a5e5303cb69f38733d7e",
+            "date": "2026-12-28T21:00:48Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3252 from JeromeMartinez/examples-company-name"
+          },
+          {
+            "sha": "3cb747cec6958a7db45b851e95f2b89a034d1b9e",
+            "date": "2026-12-28T20:51:11Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3249 from JeromeMartinez/streams-variant-storage"
+          },
+          {
+            "sha": "08e93c35f96a05a41bb73f3d8b874a78b134028e",
+            "date": "2026-12-28T20:35:30Z",
+            "author": "Jerome Martinez",
+            "subject": "Examples: MediaArea.net as company name"
+          },
+          {
+            "sha": "1f7589c247431582807963a8002d746aafe84ab8",
+            "date": "2026-12-28T20:29:43Z",
+            "author": "Jerome Martinez",
+            "subject": "Streams: Retrieve_Value() converted to the type of the variable"
+          },
+          {
+            "sha": "e42cfc49c7efaf7863e5141b3efa63366e20c906",
+            "date": "2026-12-28T20:29:43Z",
+            "author": "Jerome Martinez",
+            "subject": "Streams: standard fields found from their name without conversion of this name"
+          },
+          {
+            "sha": "4565d6ac425a4c7f52f0e3923db57e827b673fd9",
+            "date": "2026-12-28T20:29:43Z",
+            "author": "Jerome Martinez",
+            "subject": "Streams: additional fields found by name or by group with a hash table"
+          },
+          {
+            "sha": "274d4086c52e883a5810274d7b357f8373f36b2a",
+            "date": "2026-12-28T20:29:43Z",
+            "author": "Jerome Martinez",
+            "subject": "File_ExpandSubs: linked elements found with an index of the names"
+          },
+          {
+            "sha": "84b0083af9af101d92545d7b6b9c706e4987a1f9",
+            "date": "2026-12-28T20:29:43Z",
+            "author": "Jerome Martinez",
+            "subject": "Streams: empty fields not converted to a human readable text"
+          },
+          {
+            "sha": "cda198cd666ee1d4d975ec5e9ed1d888cc8715d3",
+            "date": "2026-12-28T20:29:43Z",
+            "author": "Jerome Martinez",
+            "subject": "Language: unknown texts are not added to the table of translations"
+          },
+          {
+            "sha": "a1da2300e1aa3b141aeea949577beebca607c2a6",
+            "date": "2026-12-28T20:29:42Z",
+            "author": "Jerome Martinez",
+            "subject": "Streams: one index of the additional fields per stream"
+          },
+          {
+            "sha": "0808347456837a15637c9ab04a568bd81ba9f9f2",
+            "date": "2026-12-28T20:29:42Z",
+            "author": "Jerome Martinez",
+            "subject": "Streams: names of fields found with a hash table"
+          },
+          {
+            "sha": "16b1feb7f06e3e653070dd8b48555bc7b92da091",
+            "date": "2026-12-28T20:29:42Z",
+            "author": "Jerome Martinez",
+            "subject": "Streams: Retrieve_Const*() merged with Retrieve*()"
+          },
+          {
+            "sha": "8919cf91e8d58538db070c4d6ec4c9e15339d7dd",
+            "date": "2026-12-28T20:29:41Z",
+            "author": "Jerome Martinez",
+            "subject": "Streams: presence of a value read in the index of the table"
+          },
+          {
+            "sha": "3f15595d62515ea02a49871c02c5f350abb619f1",
+            "date": "2026-12-28T20:29:41Z",
+            "author": "Jerome Martinez",
+            "subject": "Streams: human readable fields computed when they are read"
+          },
+          {
+            "sha": "b039fa3dd176a834e6c38c4faef624726bfcad7d",
+            "date": "2026-12-28T20:29:41Z",
+            "author": "Jerome Martinez",
+            "subject": "Streams: native list for a field with several values"
+          },
+          {
+            "sha": "2f43d11a5a829b9f831bc912d1ab88f398bba3a2",
+            "date": "2026-12-28T20:29:41Z",
+            "author": "Jerome Martinez",
+            "subject": "Streams: read other numbers and presence of values without their text"
+          },
+          {
+            "sha": "ccf1f559b33668408ebb7b4f18df43c111c06974",
+            "date": "2026-12-28T20:29:40Z",
+            "author": "Jerome Martinez",
+            "subject": "Streams: rules after the storage on numbers"
+          },
+          {
+            "sha": "2f4af92a2fdec9f1fd49c0659f33acbd641f027e",
+            "date": "2026-12-28T20:29:40Z",
+            "author": "Jerome Martinez",
+            "subject": "Streams: Fill() by name of a number without its text"
+          },
+          {
+            "sha": "007242e514d4fe7b70eddf0ef1a6676e7262e8bc",
+            "date": "2026-12-28T20:29:40Z",
+            "author": "Jerome Martinez",
+            "subject": "Streams: Fill() of a number without its text"
+          },
+          {
+            "sha": "3a54fbfeede83393d6690866b97a30b21a649201",
+            "date": "2026-12-28T20:29:40Z",
+            "author": "Jerome Martinez",
+            "subject": "Streams: read numbers without their text"
+          },
+          {
+            "sha": "2ddff2c4d97eed207996135d91c7dcc5f8cc3de8",
+            "date": "2026-12-28T20:29:40Z",
+            "author": "Jerome Martinez",
+            "subject": "Streams: storage in Variant"
+          },
+          {
+            "sha": "297e3444e06143bbfe3f5128c10257f6535ae899",
+            "date": "2026-12-28T20:29:11Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3240 from JeromeMartinez/Mpeg4_DtsHdDtsh"
+          },
+          {
+            "sha": "b5ce6e2c93dfa5955ad9c92be02e6c9efae7e65f",
+            "date": "2026-12-28T20:28:53Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3225 from cjee21/av2"
+          },
+          {
+            "sha": "86357c5ea31219ce01a97389d837813a6d7fc9bd",
+            "date": "2026-12-28T20:28:44Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3235 from JeromeMartinez/MpegPs_M2vExtension"
+          },
+          {
+            "sha": "11fb683aad1acb9e7934764d7385edb236aa5cd1",
+            "date": "2026-12-28T20:27:58Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3223 from JeromeMartinez/Mpeg4_TopLevelSizeTooBig"
+          },
+          {
+            "sha": "0ca78e713bd23f5a1f4580b56075bc0883a97475",
+            "date": "2026-12-28T20:08:01Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3251 from JeromeMartinez/licences"
+          },
+          {
+            "sha": "09cfbd2829d8ef7402f73d56b82f417a35aacc96",
+            "date": "2026-12-28T19:58:37Z",
+            "author": "Jerome Martinez",
+            "subject": "Copyright year updated to 2027"
+          },
+          {
+            "sha": "2facd2dec4a2bb90f6c8fbb1bdeaed0b12661ef9",
+            "date": "2026-12-28T19:56:38Z",
+            "author": "Jerome Martinez",
+            "subject": "Qt: fix the path of the Mach-O parser"
+          },
+          {
+            "sha": "faafa477dfb8d0761b5c0cfc70b6feb248586415",
+            "date": "2026-12-28T19:56:38Z",
+            "author": "Jerome Martinez",
+            "subject": "TimeCode moved to the third party folder"
+          },
+          {
+            "sha": "5f21a68d5e0a782a3b0f71b26291c4ecef612823",
+            "date": "2026-12-28T19:56:38Z",
+            "author": "Jerome Martinez",
+            "subject": "Complete the copyright and license information"
+          },
+          {
+            "sha": "d87c457a05e79d1697ba88529ba205c2c84ef4ee",
+            "date": "2026-12-28T19:37:13Z",
+            "author": "Jerome Martinez",
+            "subject": "CMake: rewrite the search of Brotli"
+          },
+          {
+            "sha": "fd65ad6577587b3d143492ddc6f17b9092951e08",
+            "date": "2026-12-28T19:37:13Z",
+            "author": "Jerome Martinez",
+            "subject": "Remove the unused Coverity script"
+          },
+          {
+            "sha": "36498b246b6ba9eb673bbc6995217c3fe8ad1109",
+            "date": "2026-12-28T19:16:41Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3250 from JeromeMartinez/base64-rewrite"
+          },
+          {
+            "sha": "14aab02d492029f75760a26148937ddeae268fb5",
+            "date": "2026-12-28T19:03:05Z",
+            "author": "Jerome Martinez",
+            "subject": "Base64: new implementation under 0BSD license"
+          },
+          {
+            "sha": "6d41a32ed01d342663624af71f406c3c5a1544f1",
+            "date": "2026-12-28T15:29:00Z",
+            "author": "Jerome Martinez",
+            "subject": "MP4: resume at the next top level element when the previous one is a few bytes too big"
+          },
+          {
+            "sha": "a57dcc8ca441e728d78746be22a143d29b798232",
+            "date": "2026-12-28T10:53:30Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3248 from JeromeMartinez/fix-sony-camera-position-captions-flag"
+          },
+          {
+            "sha": "d0fee96c4cdf4413e73bbbb9860c635e58b40eb6",
+            "date": "2026-12-28T10:38:55Z",
+            "author": "Jerome Martinez",
+            "subject": "EBUCore, FIMS: presence flag of the AS-11 closed captions"
+          },
+          {
+            "sha": "b03810012c97024f45fe19af601b30a1eab05106",
+            "date": "2026-12-28T10:38:55Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-4 Visual: full position of Sony cameras"
+          },
+          {
+            "sha": "c22eeb96be55567927e8f0920838b98e203d7fb5",
+            "date": "2026-12-28T07:47:43Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3246 from JeromeMartinez/fix-linux-graph-libmms-warnings"
+          },
+          {
+            "sha": "26bc2d4f944764d91205072b2be36dada3d87843",
+            "date": "2026-12-28T07:15:14Z",
+            "author": "Jerome Martinez",
+            "subject": "libmms: fix GCC and Clang -Wall -Wextra warnings"
+          },
+          {
+            "sha": "905266ab4187186f071d0afaa067d98b5ea0c0c1",
+            "date": "2026-12-23T05:22:36Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG Video: reject a program or PES stream before the first frame"
+          },
+          {
+            "sha": "7f1e22412188b8c0b93bda600bf4c1a631280db7",
+            "date": "2026-12-23T00:40:14Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-4: parse DTS streams of dtsc, dtsh, dtsl and dtse sample entries"
+          },
+          {
+            "sha": "ec507de2d10e823a543d4df2680a149735ba9873",
+            "date": "2026-12-23T00:39:55Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-4: DTS specific box channel positions in the right stream"
+          },
+          {
+            "sha": "24358a3f634f0d4884681f935a70083f9a89961c",
+            "date": "2026-12-20T23:01:42Z",
+            "author": "Jerome Martinez",
+            "subject": "MasteringDisplay_Luminance_Original_Min/_Max: take the values from MasteringDisplay_Luminance_Original"
+          },
+          {
+            "sha": "3e3517038f612a6d6b54523504da282ed616693f",
+            "date": "2026-12-18T11:50:16Z",
+            "author": "Jerome Martinez",
+            "subject": "USAC: permit a stts sample_delta shorter than the frame length in any frame"
+          }
+        ],
+        "MediaArea/ZenLib": [
+          {
+            "sha": "53240460123cd7ad04b9376aae7ab3e9ff9e1a04",
+            "date": "2026-12-28T22:24:33Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #256 from JeromeMartinez/File_NoOpenat"
+          },
+          {
+            "sha": "5891f62f264abff61e4690d797beb534377c7e69",
+            "date": "2026-12-28T22:16:34Z",
+            "author": "Jerome Martinez",
+            "subject": "File: fix build for macOS before 10.10"
+          },
+          {
+            "sha": "f7029c4edbfbca7be98870ea1f8a7307a35b7cdb",
+            "date": "2026-12-28T20:17:39Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #257 from JeromeMartinez/copyright-year-2027"
+          },
+          {
+            "sha": "f9765b2b20837400cf76eebcd02a7f1c4d8c2696",
+            "date": "2026-12-28T20:09:51Z",
+            "author": "Jerome Martinez",
+            "subject": "Copyright year updated to 2027"
+          }
+        ],
+        "FFmpeg/FFmpeg": [
+          {
+            "sha": "3d3458340eb5c5516ff6c47f822301c4c8834f9b",
+            "date": "2026-12-29T05:19:20Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mov: read iTunSMPB counts in audio samples"
+          },
+          {
+            "sha": "c3bf7f2d83e9d3e51a9694a3a84e0cd3de3bb1b9",
+            "date": "2026-12-29T05:19:20Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mov: avoid trimming iTunSMPB padding twice"
+          },
+          {
+            "sha": "097b5a753682103271531b2028fe28209e709122",
+            "date": "2026-12-29T04:30:56Z",
+            "author": "Julius Bairaktaris",
+            "subject": "doc/general_contents: update the required AMF header version"
+          },
+          {
+            "sha": "782c37c36825e47bdee95870d7ef5e4c6d4df036",
+            "date": "2026-12-29T04:25:02Z",
+            "author": "Anton Kesy",
+            "subject": "doc/muxers: document the derived default of movie_timescale"
+          },
+          {
+            "sha": "ad382e70c0f523c2e2dbfd316dfcbb5cff4fd55a",
+            "date": "2026-12-29T00:59:21Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mxfenc: reject non-seekable output for OPAtom"
+          },
+          {
+            "sha": "035aca7fcfcc025036e984b72c84588e2e792ace",
+            "date": "2026-12-29T00:59:21Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mxfenc: do not count leading P-frames in MaxGOP"
+          },
+          {
+            "sha": "97ad253145c0f445ba408ab4b6d6668ad1d06581",
+            "date": "2026-12-29T00:59:21Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mxfenc: repeat the header metadata in the footer when not seekable"
+          },
+          {
+            "sha": "f63f5fc36a7fbb9f7c950af5ec9594d5dc7c9ea1",
+            "date": "2026-12-29T00:59:21Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mxfenc: log metadata keys and UIDs from their source"
+          },
+          {
+            "sha": "bcf510c59218763f8881bff6028edd752ba5ec8e",
+            "date": "2026-12-28T23:42:12Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mov: skip only the track without per-sample IVs when a key is set"
+          },
+          {
+            "sha": "59075ca62b76a00d799f87ea6d825f8c4b0f881f",
+            "date": "2026-12-28T23:42:12Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mov: return samples without a per-sample IV when no key is set"
+          },
+          {
+            "sha": "9baed35553069a4864c8a1bf82159b3c0581aab9",
+            "date": "2026-12-28T23:38:38Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/dvenc: undo the AAN scale of the fast integer DCT"
+          },
+          {
+            "sha": "5865e94367d70c697b04b1baa0b81dc768981824",
+            "date": "2026-12-28T23:23:39Z",
+            "author": "James Almer",
+            "subject": "fftools/ffplay: make the bsf graph use its own AVPacket"
+          },
+          {
+            "sha": "e568f40f5e2782045236420e7f8a91a77ccb4f33",
+            "date": "2026-12-28T22:02:27Z",
+            "author": "Sean McGovern",
+            "subject": "remove me as reviewer for PowerPC"
+          },
+          {
+            "sha": "954e25003b63390c6f83d2ac807b8457c12f9196",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate: add tests for the options and errors of the fifo muxer"
+          },
+          {
+            "sha": "340aec44ecaf9e9a17cea32e65874a6de371a961",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "avformat/fifo: free the packet after the last recovery attempt"
+          },
+          {
+            "sha": "0c89043a99b598f2d1a58c23fa2ee155742fb1f4",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "avformat/fifo: fix the wait with recovery_wait_streamtime"
+          },
+          {
+            "sha": "3dad1b48f61d6ab2c29819521dd757c891aa75e4",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "avformat/fifo: count packets dropped by the recovery as received"
+          },
+          {
+            "sha": "cc1f0c66f64aad80c6a0f41956b67a11a2477fe9",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate: add tests for the webm_chunk muxer"
+          },
+          {
+            "sha": "696dd98b60908b6aedc3dab6180209769de42c37",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate: add a test for remove_at_exit of the hds muxer"
+          },
+          {
+            "sha": "5f3dd3e1afc2acb5e088865a38bec1d1f5f1c52a",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "avformat/hdsenc: fix the type of min_frag_duration"
+          },
+          {
+            "sha": "13b92df31cf85bbd76f161900a3e1322a39d19b9",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate: add tests for the smoothstreaming muxer"
+          },
+          {
+            "sha": "0b4466ad071254dad2fedac017f8ce29e011c163",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "avformat/smoothstreamingenc: fix the type of min_frag_duration"
+          },
+          {
+            "sha": "8ab0134b86c42f401af4eb1c3d0c8787a794515a",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate: add tests for SAMPLE-AES in the hls demuxer"
+          },
+          {
+            "sha": "4f210bcf54e273894cc756ff117b44938bde0f6c",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate: add tests for the hls muxer"
+          },
+          {
+            "sha": "3f4ffacab0c5c76190cd22467fcd93c4ac1edf30",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "avformat/hlsenc: free the name of the temporary file"
+          },
+          {
+            "sha": "eedc33b7e237ec7504925a9659bef52bdf51c6df",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "avformat/hlsenc: fix a crash when an encrypted segment cannot be started"
+          },
+          {
+            "sha": "6629d3147505694c7c7763f1b19dc07c7b3bb5f9",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "avformat/hlsenc: fix the type of max_seg_size"
+          },
+          {
+            "sha": "4198b719c54ee67dd6a510e99298b09a81bc6cdd",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "avformat/hlsenc: fix the size of the last byte range in a file"
+          },
+          {
+            "sha": "3358bdebde52892bb0c4efb59b42b8ea643f5a0e",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "avformat/hlsenc: map the streams of programs with var_stream_map"
+          },
+          {
+            "sha": "801372b38bc2f2b5792d4fd1a24314dec117da7e",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate: add tests for the segment muxer"
+          },
+          {
+            "sha": "2527bc06c9898aa58560ecdda95db32b33a075b6",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "avformat/segment: round the timecode increment"
+          },
+          {
+            "sha": "381b90d3e58dbd03be97dff6d6ade094ecbaf6bb",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "avformat/segment: start the media sequence at segment_start_number"
+          },
+          {
+            "sha": "7a6abad61e3cdbc96fd9a2efc57659d6bdf3431a",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate: add tests for the tee muxer"
+          },
+          {
+            "sha": "87f567b21a49d9e0a25a01bafb33c579558cd97c",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "avformat/tee: map the streams of programs with select"
+          },
+          {
+            "sha": "339f8dabb537e97589cc5ebd8869566399a535b6",
+            "date": "2026-12-28T21:59:56Z",
+            "author": "marcos ashton",
+            "subject": "avformat/tee: flush the bitstream filters in the trailer"
+          },
+          {
+            "sha": "1c4f17aa39e2778e5927f9e6df234af45c8c2dd0",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/uops_macros_gen: avoid redundant alloc/free on noop"
+          },
+          {
+            "sha": "5cce9acd86d54f41013db38fa55600c56e33ac58",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/utils: fall back if ff_sws_thread_exec() exhausts cpu limits"
+          },
+          {
+            "sha": "c4f86139c06523b73f9cab9df117a72ee770fc51",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/uops_macros_gen: add an exhaustive mode"
+          },
+          {
+            "sha": "db50c6db1041448ba46208ebfc74b47238c03e4e",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/uops_macros_gen: refactor format enumeration logic"
+          },
+          {
+            "sha": "028499dd5f26c52b7bc6fac2f6f294bb84debbef",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/op_list_gen: add ENUM_SCALER"
+          },
+          {
+            "sha": "9bb7a07d4eaeec7c0fb49bdb75e855f7fdb3d49c",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/op_list_gen: add ENUM_DITHER"
+          },
+          {
+            "sha": "01a72a63353360ef4677d711d1be2d8bce6886f8",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/op_list_gen: add ENUM_ROUNDING"
+          },
+          {
+            "sha": "d73a4be73d50c752e69744cc0f147b263edb58ba",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/op_list_gen: replace the 3DLUT parameter by ENUM_LUT3D"
+          },
+          {
+            "sha": "ab17878f2b40f16a64819a35fbaeb8bf5d0629bf",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/op_list_gen: allow testing all colorspace / range pairs"
+          },
+          {
+            "sha": "05e3fe9d3d306aac21d9e9b2592e8a5129bf7d40",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/op_list_gen: add flags to allow choosing sizes to enumerate"
+          },
+          {
+            "sha": "2f9e03533a17c4b8760b739a7ab09a74c4478760",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/uops_macros_gen: collect uops per thread"
+          },
+          {
+            "sha": "5d5a19f261f1f362faa6120f2ce493fdfb9f7b12",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/op_list_gen: pass the thread index to the callback"
+          },
+          {
+            "sha": "19f0dfc62348ecf5bea5a70b1989c81723af65fb",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/op_list_gen: thread over format pairs"
+          },
+          {
+            "sha": "39fd7921baf66fe31a9efa24e26e4976e740cc07",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/op_list_gen: accept lists of formats to enumerate"
+          },
+          {
+            "sha": "d5d05cadcbad968d521ccceabb14b789a1965b25",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/op_list_gen: use a list of formats"
+          },
+          {
+            "sha": "57990b6c14ec44a7ab39e5a7bd1efc260a7ef282",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/uops_macros_gen: mirror x86 type normalization logic"
+          },
+          {
+            "sha": "ba7c15feb2f11d64a2ed40c5673a58b5eb3a957e",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/uops: split SWS_UOP_FLAG_PUNNING into PUN_FLOAT and PUN_BYTE"
+          },
+          {
+            "sha": "fb39c1042967a1b8c321277f05d755f6927785d6",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/x86: move uop_is_type_invariant() to common code"
+          },
+          {
+            "sha": "c050516edaac13285a95c27c83bf91bebdb82896",
+            "date": "2026-12-28T21:08:50Z",
+            "author": "Niklas Haas",
+            "subject": "swscale/x86: depend explicitly on the generated uop macros"
+          },
+          {
+            "sha": "d669cfd113d0ccdc3186b25a835917c02750dc48",
+            "date": "2026-12-28T20:11:51Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mov: use the no-index sentinel for unavailable track IDs"
+          },
+          {
+            "sha": "12945db5915eb8d0c3d92a7eaaa9dbd0ff9f15c4",
+            "date": "2026-12-28T20:11:19Z",
+            "author": "Anish Aggarwal",
+            "subject": "tests/fate: add test for mov DVD subtitle palette handling"
+          },
+          {
+            "sha": "80b968044de3511061c0d4b45fb5c8a4d5afdfe5",
+            "date": "2026-12-28T20:11:19Z",
+            "author": "Anish Aggarwal",
+            "subject": "avformat/movenc: only use a DVD subtitle palette parsed in full"
+          },
+          {
+            "sha": "b53521f12b0998f4b376a444a8a9c607aaa50aec",
+            "date": "2026-12-28T20:05:17Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/matroska: test seeking on a pipe"
+          },
+          {
+            "sha": "f86e40ac2298c4153be6f6b271ba3c66cbdc0f82",
+            "date": "2026-12-28T20:03:59Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mov: clean up trun index on timestamp overflow"
+          },
+          {
+            "sha": "ceb29c65c8c5f0b28c905a9d477b5c7302acce2b",
+            "date": "2026-12-28T19:42:08Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/movenc: prefer mp2v for generic MPEG-2 video"
+          },
+          {
+            "sha": "028320552f3c27f8058baca5670cdd6e41a62576",
+            "date": "2026-12-28T19:42:08Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/isom_tags: prefer mp1v for MPEG-1 video in MOV"
+          },
+          {
+            "sha": "3696c04bc90e33486f415c4a50f3d88a50ca2008",
+            "date": "2026-12-28T18:30:35Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/movenc: use one audio trim rule in fragmented files"
+          },
+          {
+            "sha": "4bb354233ec82c9406c17017b60372f14a115559",
+            "date": "2026-12-28T18:30:35Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/decode: spread an end discard over the frames of a packet"
+          },
+          {
+            "sha": "00b6b735081c30342b4ee53044faa9821e0055b2",
+            "date": "2026-12-28T18:30:35Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/movenc: write AAC and Opus roll groups in fragments"
+          },
+          {
+            "sha": "be76dd7498546d718fce714776b31554753466cc",
+            "date": "2026-12-28T18:30:35Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/movenc: write gaps and start times of fragments in tfdt"
+          },
+          {
+            "sha": "1fe9674b8c196851ce6b796310c14ba87d94c24c",
+            "date": "2026-12-28T18:30:35Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/movenc: write the live manifest with a delayed moov"
+          },
+          {
+            "sha": "9addf929b613f45647327bb78274aecdc1c6b5b5",
+            "date": "2026-12-28T18:30:35Z",
+            "author": "Baptiste Coudurier",
+            "subject": "fate/hevc: require extract_extradata for two dts2pts tests"
+          },
+          {
+            "sha": "5583278b1518da49c56b9430960e22a4de465acd",
+            "date": "2026-12-28T18:30:35Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/movenc: write edit lists in fragmented files by default"
+          },
+          {
+            "sha": "9c91b8b77cd61bf4645fd1595d623bebba621362",
+            "date": "2026-12-28T18:30:35Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/movenc: write durations like QuickTime"
+          },
+          {
+            "sha": "ebf012ccb7a4bdda396f82801f61f4b39b38e50b",
+            "date": "2026-12-28T18:30:35Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/mov: preserve trailing audio trim"
+          },
+          {
+            "sha": "73c9d5426f079984ae06b907b940bd5b679e8317",
+            "date": "2026-12-28T17:19:09Z",
+            "author": "Pu Cheng",
+            "subject": "avcodec/decode: reset skip_samples in ff_decode_flush_buffers()"
+          },
+          {
+            "sha": "df4a236d80d79f8056f0f5025c56e255ddba6695",
+            "date": "2026-12-28T17:18:32Z",
+            "author": "Daniel Brodie",
+            "subject": "avcodec/notchlc: treat an empty alpha control-word section as no alpha"
+          },
+          {
+            "sha": "588cc8fec6d964718ed41bdea37413a8d499c707",
+            "date": "2026-12-28T17:18:32Z",
+            "author": "Daniel Brodie",
+            "subject": "avcodec/notchlc: read format 2 payloads after the header"
+          },
+          {
+            "sha": "3aec909fd9671ba37503f151cc9ceece0c69d25d",
+            "date": "2026-12-28T17:18:07Z",
+            "author": "lusoris",
+            "subject": "avcodec/libx264: do not build an mb_info map that x264 will not free"
+          },
+          {
+            "sha": "4620f70230e2f1428010ec223dc21a237d8632c0",
+            "date": "2026-12-28T17:17:47Z",
+            "author": "Sumit Kumar",
+            "subject": "avcodec/fflcms2: fix testramp entry 6"
+          },
+          {
+            "sha": "d177cb8eadc20431c88e122a585cdeb50ac86781",
+            "date": "2026-12-28T17:17:32Z",
+            "author": "marcos ashton",
+            "subject": "tests/checkasm/hevc_pred: pass the stride in pixels"
+          },
+          {
+            "sha": "984de6c055b35798c5018efc984e0e6ad5234dde",
+            "date": "2026-12-28T17:17:32Z",
+            "author": "marcos ashton",
+            "subject": "tests/checkasm/hevc_pred: use different data for top and left"
+          },
+          {
+            "sha": "af0e760de077e781286603f4da79b59923933ac2",
+            "date": "2026-12-28T13:43:06Z",
+            "author": "James Almer",
+            "subject": "tests/fate/hlsenc: don't use hls_key_info_file"
+          },
+          {
+            "sha": "4d05880f51d099334f26414f28c90d5f7923afff",
+            "date": "2026-12-28T13:43:06Z",
+            "author": "James Almer",
+            "subject": "avformat/hlsenc: add hls_enc_key_uri option"
+          },
+          {
+            "sha": "d65878e7c9faa64797dcbed7d0a9ba478ac559fe",
+            "date": "2026-12-28T07:26:24Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/dnxhddata: reject DNxHR frame sizes above INT_MAX"
+          },
+          {
+            "sha": "b51c2f3e35041f64b74eb85a022e8e320fe5e9ed",
+            "date": "2026-12-28T07:26:24Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/dnxhd_parser: resync after a rejected header"
+          },
+          {
+            "sha": "2ce689c669a1e1e2f2413130703e9de34381affd",
+            "date": "2026-12-28T07:26:24Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/dnxhd_parser: fix integer overflow of the frame end"
+          },
+          {
+            "sha": "ae9ec5d2790c23fa4ffd32665ccd736fc2a9acc9",
+            "date": "2026-12-28T06:03:19Z",
+            "author": "Zuxy Meng",
+            "subject": "checkasm/sw_rgb: cover planar packers and planar2x"
+          },
+          {
+            "sha": "2bf640905dd2c5ef2ac7ca353e3d2b248b8b9bc4",
+            "date": "2026-12-28T06:03:19Z",
+            "author": "Zuxy Meng",
+            "subject": "checkasm/sw_rgb: cover the remaining rgb2rgb converters"
+          }
+        ],
+        "quietvoid/dovi_tool": []
+      },
+      "ai_model": "claude-opus-5-6",
+      "ai_effort": "medium",
+      "summary_md": "# DV-Analyzer Nightly: 2026-12-29\n\n**Image:** `xbmc4lyfe/dv-analyzer:2026-12-29-nightly`\n**Previous nightly:** 2026-12-28\n\n> The supplied commit lists for MediaInfoLib (161 commits) and FFmpeg (84 commits) are partial, so this summary covers only the commits shown.\n\n## MediaInfoLib (161 commits)\n\n**Matroska**\n- Exact frame rate derived from a nanosecond default duration\n- Variable frame rate detection now covers all parsed blocks\n- Quick scan waits for late tracks and ends only at the end of a laced block\n- Elements listed by a SeekHead found after the jump to the end are now parsed\n\n**MPEG-4 / AVC**\n- Display aspect ratio computed from the exact `pasp` value\n- Fixed the lost first character of handler names and stream durations shown twice\n- Fixed halved frame duration in progressive AVC streams with `pic_order_cnt_type` 2\n\n**MPEG-TS / TrueHD / USAC**\n- AC-3 core bit rate no longer used for the whole TrueHD stream\n- AC-3 descriptor bit rate no longer used for Blu-ray TrueHD\n- `StreamOrder` filled for Teletext streams known only from the PMT\n- USAC messages now name `csgp` instead of `sbgp` for frames signaled by `csgp`\n\n**Captions and subtitles**\n- EIA-608: fixed end times that were 1 frame too early or missing in MPEG-4 with `--ParseSpeed=1`; visible content starts at the first character shown\n- EIA-708: added caption start and end\n- EIA-608/708: fixed characters being counted as commands\n- CDP: fixed frame duration not being given to the caption parsers\n- PAC: fixed duration, delay, and times with rounded 1.001 frame rates\n\n**Images and other formats**\n- ICO: fixed an out-of-bounds read after the last image and 0-bit depth reporting; image data is now read\n- BMP: fixed palette images without a color count being shown as greyscale\n- FLAC: picture size used when the PICTURE block length is too small\n- RIFF, Matroska, GXF: fixed missing stream end values with `--ParseSpeed=1`\n\n**Output, core, and build**\n- Fixed duration strings for zero values and for long localized hour units\n- `StreamKindPos` is now named \"Stream number\" in text output\n- Fixed time stamps lost when a container gives only the PTS\n- TimeCode updated to the current MediaArea/TimeCode version\n- `configure` links libcurl found with `curl-config` and passes the `--with-libcurl` directory as a `-L` option\n\n## FFmpeg / ffprobe (84 commits)\n\n**MOV/MP4**\n- iTunSMPB counts read in audio samples, and padding is no longer trimmed twice\n- Improved handling of encrypted tracks and samples without per-sample IVs\n- `trun` index cleaned up on timestamp overflow\n- Muxer uses only fully parsed DVD subtitle palettes and prefers `mp2v` for generic MPEG-2 video\n\n**MXF muxer**\n- Non-seekable output rejected for OPAtom\n- Header metadata repeated in the footer when output is not seekable\n- Leading P-frames no longer counted in MaxGOP\n\n**Streaming and segmenting muxers**\n- HLS: fixed a crash when an encrypted segment cannot be started, the last byte range size, and program stream mapping with `var_stream_map`\n- Segment: media sequence starts at `segment_start_number`, and the timecode increment is rounded\n- Tee: program streams mapped with `select`, and bitstream filters flushed in the trailer\n- FIFO: fixed recovery wait, dropped-packet counting, and packet freeing after the last recovery attempt\n- HDS and Smooth Streaming: fixed the `min_frag_duration` type\n\n**swscale**\n- Expanded and threaded op-list enumeration, with selectable formats and sizes\n- Added an exhaustive mode to the uops macro generator\n- Added a fallback when `ff_sws_thread_exec()` exhausts CPU limits\n\n**Other**\n- DV encoder: undoes the AAN scale of the fast integer DCT\n- ffplay: bitstream filter graph uses its own `AVPacket`\n- Added FATE tests for FIFO, HLS, segment, tee, Smooth Streaming, HDS, WebM chunk, and Matroska pipe seeking\n- Updated documentation for the required AMF header version and the `movie_timescale` default\n\n## MediaInfo (4 commits)\n- Removed the unused BCB wxWidgets project without library\n- Copyright year updated to 2027\n\n## ZenLib (4 commits)\n- Fixed the `File` build for macOS before 10.10\n- Copyright year updated to 2027\n\n## No New Commits\n- DV-Analyzer, BDInfo, dovi_tool\n\n## Tool Versions\n\n| Tool | Version | Commit |\n|---|---|---|\n| BDInfo | 0.8.0.1 | `c27439014d11` |\n| MediaInfo | 26.12 | `dec43ce0db7e` |\n| MediaInfoLib | 26.12 | `be1dbcf5e676` |\n| ZenLib | 0.4.42 | `53240460123c` |\n| FFmpeg / ffprobe | git-2026-12-29-3d34583 | `3d3458340eb5` |\n| dovi_tool | 9752fa9 | `9752fa9dc11c` |"
+    },
+    {
       "build_date": "2026-12-28",
       "built_at": "2026-12-28T06:00:00Z",
       "cutoff_iso": "2026-12-28T06:00:00Z",
