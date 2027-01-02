@@ -2,6 +2,1149 @@
   "schema_version": 1,
   "entries": [
     {
+      "build_date": "2027-01-02",
+      "built_at": "2027-01-02T12:49:47Z",
+      "cutoff_iso": "",
+      "image_tag": "2027-01-02-nightly",
+      "updated_nightly_tag": true,
+      "image_digest": "sha256:2a27b7d9a989863681ae435d975c27e4ffaa74f8d7557b3d4659b4a547c3a3b6",
+      "repo_commit": "ad7a0f844af7514ed7830386c3c5bbcd173c1099",
+      "tools": {
+        "bdinfo": {
+          "version": "0.8.0.1",
+          "version_raw": "BDInfo 0.8.0.1",
+          "repo": "UniqProject/BDInfo",
+          "branch": "dev",
+          "commit": "c27439014d11262c4202062954b3702666671f74"
+        },
+        "mediainfo": {
+          "version": "26.12",
+          "version_raw": "MediaInfo Command line, \nMediaInfoLib - v26.12",
+          "repo": "MediaArea/MediaInfo",
+          "branch": "master",
+          "commit": "e0ccfec27981e982d8e34313f087eaec71bf39e7"
+        },
+        "mediainfolib": {
+          "version": "26.12",
+          "repo": "MediaArea/MediaInfoLib",
+          "branch": "master",
+          "commit": "97e4d6dfc7c13cd34da342421fccb0ebd1ccc11c"
+        },
+        "zenlib": {
+          "version": "0.4.42",
+          "repo": "MediaArea/ZenLib",
+          "branch": "master",
+          "commit": "ee449fb1f906ff64304ad5ad7676dceb0a9c6862"
+        },
+        "ffmpeg": {
+          "version": "git-2027-01-02-27540ab",
+          "version_raw": "ffmpeg version git-2027-01-02-27540ab Copyright (c) 2000-2027 the FFmpeg developers",
+          "repo": "FFmpeg/FFmpeg",
+          "branch": "master",
+          "commit": "27540abbd6681f3ba95daeaf0f4d0a883d01601b"
+        },
+        "ffprobe": {
+          "version": "git-2027-01-02-27540ab",
+          "version_raw": "ffprobe version git-2027-01-02-27540ab Copyright (c) 2007-2027 the FFmpeg developers",
+          "repo": "FFmpeg/FFmpeg",
+          "branch": "master",
+          "commit": "27540abbd6681f3ba95daeaf0f4d0a883d01601b"
+        },
+        "dovi_tool": {
+          "version": "dovi_tool 9752fa9",
+          "version_raw": "dovi_tool 9752fa9",
+          "repo": "quietvoid/dovi_tool",
+          "branch": "main",
+          "commit": "9752fa9dc11c5536c24ae683f869c2e058a823d3"
+        }
+      },
+      "commit_counts": {
+        "Appz4Fun/DV-Analyzer": 0,
+        "UniqProject/BDInfo": 0,
+        "MediaArea/MediaInfo": 0,
+        "MediaArea/MediaInfoLib": 100,
+        "MediaArea/ZenLib": 0,
+        "FFmpeg/FFmpeg": 77,
+        "quietvoid/dovi_tool": 0
+      },
+      "commits_by_repo": {
+        "Appz4Fun/DV-Analyzer": [],
+        "UniqProject/BDInfo": [],
+        "MediaArea/MediaInfo": [],
+        "MediaArea/MediaInfoLib": [
+          {
+            "sha": "97e4d6dfc7c13cd34da342421fccb0ebd1ccc11c",
+            "date": "2027-01-02T10:10:30Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3370 from JeromeMartinez/Mk_StatisticsBeforeCompression"
+          },
+          {
+            "sha": "fb669198330a34d0767b94281cc8800fdd1656d3",
+            "date": "2027-01-02T10:10:17Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3369 from JeromeMartinez/Mk_TagLanguages"
+          },
+          {
+            "sha": "4f69bb37582a15462e10c5782c07398e37e2e68f",
+            "date": "2027-01-02T10:10:03Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3368 from JeromeMartinez/Mpeg4_ChaptersPosMerge"
+          },
+          {
+            "sha": "624d93a9ecddd43cc794ee3ff9dda268dd58e703",
+            "date": "2027-01-02T10:09:49Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3367 from JeromeMartinez/MpegTs_NextPacketEndless"
+          },
+          {
+            "sha": "cd1b0c91bd9197414888236b6a6a9280123d065d",
+            "date": "2027-01-02T10:09:36Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3366 from JeromeMartinez/NextPacket_LockAfterBuffer"
+          },
+          {
+            "sha": "9b4b5e2675bf62821f23f263c28172d490af273c",
+            "date": "2027-01-02T10:09:21Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3365 from JeromeMartinez/Aac_DemuxCutFrame"
+          },
+          {
+            "sha": "3cd6a96779f6031ea9c3725ba72cf06eaea06357",
+            "date": "2027-01-02T10:09:07Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3364 from JeromeMartinez/Icc_NextPacketBuffer"
+          },
+          {
+            "sha": "6995b61d58ac007b14d32ca6dbce010c44b97fe8",
+            "date": "2027-01-02T10:08:54Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3363 from JeromeMartinez/Riff_NextPacketOneSample"
+          },
+          {
+            "sha": "5031c520a51d254a35ed886b362725a1832c7ad6",
+            "date": "2027-01-02T10:08:40Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3362 from JeromeMartinez/MpegTs_SsifDependentPid"
+          },
+          {
+            "sha": "1d4a7077c76906708a408c96d40c8b6c912094cb",
+            "date": "2027-01-02T07:30:00Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-TS: fix out-of-bounds access with a wrong PID in the playlist of a 3D Blu-ray"
+          },
+          {
+            "sha": "081348460d1423433493ce7d8e7353231d7348fd",
+            "date": "2027-01-02T04:02:34Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3359 from JeromeMartinez/Mpeg4_StreamSizeFullParsing"
+          },
+          {
+            "sha": "498c81844f5b15c91f6179ea7cced0386abcd00b",
+            "date": "2027-01-02T04:02:23Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3358 from JeromeMartinez/FileHeader_OtherSignatures"
+          },
+          {
+            "sha": "0c2a0ad63206a1685759df21b9fd8ee4a3b3b7ef",
+            "date": "2027-01-02T03:36:37Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3357 from JeromeMartinez/Synchro_FirstLimit"
+          },
+          {
+            "sha": "8dd8e045bf1b8543acb0d44fd45aefa340e996ff",
+            "date": "2027-01-02T03:26:52Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3356 from JeromeMartinez/SmallBlocks_FormatDetection"
+          },
+          {
+            "sha": "73b7d0a456863b9f799f50715a4988438a894a58",
+            "date": "2027-01-02T03:21:29Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3355 from JeromeMartinez/MultipleParsing_FrameCountValid"
+          },
+          {
+            "sha": "b8a4743f1d7f7e06a1cc0fb0c697381e48b8fe9b",
+            "date": "2027-01-02T02:35:24Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3354 from JeromeMartinez/fix-exif-thumbnail-offset-aptx-detection"
+          },
+          {
+            "sha": "8d1aa5543476eb712a081eca467fd12daa880b5f",
+            "date": "2027-01-02T02:35:19Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3353 from JeromeMartinez/fix-mp4-fragment-offset-aspect-ratio"
+          },
+          {
+            "sha": "3a8cd100dc115aa7ca6c45cb24e49a1a2bba5292",
+            "date": "2027-01-02T02:35:14Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3352 from JeromeMartinez/fix-partial-packets-j2k-captions"
+          },
+          {
+            "sha": "267b1470150dafecc0ac357ba4b42b376a72510e",
+            "date": "2027-01-02T02:35:09Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3351 from JeromeMartinez/fix-flv-sync-frame-rate"
+          },
+          {
+            "sha": "cc42897ad6494076132bd7aee6853f79234204e3",
+            "date": "2027-01-01T23:13:53Z",
+            "author": "Jerome Martinez",
+            "subject": "FLV: frame rate of the video stream if there are only a few frames"
+          },
+          {
+            "sha": "2255072441315a9ea8b67124d8e852f1b99e27b8",
+            "date": "2027-01-01T23:13:52Z",
+            "author": "Jerome Martinez",
+            "subject": "aptX 100: no detection with a random content"
+          },
+          {
+            "sha": "fca3ebafd43433818c761b1ce3d6d8853f1b3fb5",
+            "date": "2027-01-01T23:13:52Z",
+            "author": "Jerome Martinez",
+            "subject": "FLV: synchronization if the tag after the detection of the streams is not valid"
+          },
+          {
+            "sha": "9beb6592e7127cfaa597ef1e6110ad930ca0941f",
+            "date": "2027-01-01T23:13:51Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-4: aspect ratio if the matrix is from a rounded display size"
+          },
+          {
+            "sha": "1704bc48384c57155bc62dc45ae90576faea6225",
+            "date": "2027-01-01T23:13:51Z",
+            "author": "Jerome Martinez",
+            "subject": "Exif: thumbnail with an empty GPS IFD at the same offset or a wrong offset"
+          },
+          {
+            "sha": "758dcde2312dfb941100b42bf49009e3c5e357be",
+            "date": "2027-01-01T23:13:50Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-4: fragments with offsets from the start of moof but without indication of it"
+          },
+          {
+            "sha": "5ad3e679fa2eb1be6f325b80813bfafaf7c08bc0",
+            "date": "2027-01-01T23:13:33Z",
+            "author": "Jerome Martinez",
+            "subject": "AVC, HEVC: captions if only the start of a slice is parsed"
+          },
+          {
+            "sha": "68f192304cd5ef6c7a93e301212147490e2d80c8",
+            "date": "2027-01-01T23:13:33Z",
+            "author": "Jerome Martinez",
+            "subject": "JPEG 2000: second field if the packet is parsed in parts"
+          },
+          {
+            "sha": "d12a6823225cabd85a5f39c27c15372dd6c2385c",
+            "date": "2027-01-01T21:24:20Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3350 from g-maxime/brotli"
+          },
+          {
+            "sha": "62a7723881bc155a114668bc7766b1bf10a09bad",
+            "date": "2027-01-01T21:03:16Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3349 from JeromeMartinez/Dirac_Format_Name"
+          },
+          {
+            "sha": "18fa59836fa7da077531138870b18a6703f385a3",
+            "date": "2027-01-01T20:59:30Z",
+            "author": "Maxime Gervais",
+            "subject": "Brotli: build the bundled Brotli in SO_Compile.sh"
+          },
+          {
+            "sha": "cb63402035cf47a8c139ba1d9314a4c2c71df8c6",
+            "date": "2027-01-01T20:51:45Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3348 from JeromeMartinez/Fix_Duplication_Demux_Fragments"
+          },
+          {
+            "sha": "35aaa355a89af25c74bc4f645c7aa28aea8c9aa0",
+            "date": "2027-01-01T20:51:33Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3347 from JeromeMartinez/SubParser_DirectInput"
+          },
+          {
+            "sha": "a4d1eb393a79cfe0b1f806eb9d216a4fa945c0da",
+            "date": "2027-01-01T20:44:43Z",
+            "author": "Jerome Martinez",
+            "subject": "Changes.txt: format name of the VC-2 streams"
+          },
+          {
+            "sha": "66c315b25c5bda725479f59d7648bde049e6667d",
+            "date": "2027-01-01T19:25:11Z",
+            "author": "Jerome Martinez",
+            "subject": "Dirac: format name of the VC-2 streams is Dirac again"
+          },
+          {
+            "sha": "2dd6c9c4181950b3aecd650a93d66678757f4134",
+            "date": "2027-01-01T19:25:10Z",
+            "author": "Jerome Martinez",
+            "subject": "AVS Video: no access to the list of start codes after the end of the parsing"
+          },
+          {
+            "sha": "8707d53c7fb4345db092e587079f412dff5e7841",
+            "date": "2027-01-01T19:25:09Z",
+            "author": "Jerome Martinez",
+            "subject": "AVI: MPEG Audio in a PCM stream (SMPTE ST 337)"
+          },
+          {
+            "sha": "84feb665edc0633049243078757374f39de586eb",
+            "date": "2027-01-01T19:25:08Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-4: offset of the track fragments without a base offset"
+          },
+          {
+            "sha": "63cff7a6aa6fa230e305ea90d279e4d546730681",
+            "date": "2027-01-01T19:25:07Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-4: chunk number of the fragments after samples listed in moov"
+          },
+          {
+            "sha": "24024a9af1d353801bf4be1a3e57de2b09765f93",
+            "date": "2027-01-01T19:25:06Z",
+            "author": "Jerome Martinez",
+            "subject": "AVC, HEVC, MPEG Video, MPEG-4 Visual: demux of the frames of a stream without its start"
+          },
+          {
+            "sha": "129286390257d0140d9d4b312a058341bc1b35b8",
+            "date": "2027-01-01T19:25:05Z",
+            "author": "Jerome Martinez",
+            "subject": "AVC: duplicated NAL units without the end of the start code"
+          },
+          {
+            "sha": "3a6b28e66bf2b85e5878af16cb132683d36a39d9",
+            "date": "2027-01-01T19:25:04Z",
+            "author": "Jerome Martinez",
+            "subject": "AVC: duplication of a raw stream"
+          },
+          {
+            "sha": "005aebdc6615f69d7a4d5c5cd103a06d5d346984",
+            "date": "2027-01-01T19:25:00Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-4: samples parsed with their mdat if the input is not seekable"
+          },
+          {
+            "sha": "4e8d4307a73667dfd4f83f985a0252daafdb914b",
+            "date": "2027-01-01T19:24:59Z",
+            "author": "Jerome Martinez",
+            "subject": "AV1: content of the frames of raw streams not kept in memory"
+          },
+          {
+            "sha": "193d0ff2dfb95393772671a033c019f0accfaf18",
+            "date": "2027-01-01T19:24:58Z",
+            "author": "Jerome Martinez",
+            "subject": "AVC, HEVC, VVC: slices of raw streams and MPEG-TS not kept in memory"
+          },
+          {
+            "sha": "ce118cd5bb0419bc0d4608de0dd79f6f33f89cd4",
+            "date": "2027-01-01T19:24:57Z",
+            "author": "Jerome Martinez",
+            "subject": "WebP: image data not loaded in memory"
+          },
+          {
+            "sha": "2c82935d3eaee8273162f3959b7ef28f812fd901",
+            "date": "2027-01-01T19:24:56Z",
+            "author": "Jerome Martinez",
+            "subject": "JPEG 2000, JPEG XL: content of the boxes sent directly to its parser"
+          },
+          {
+            "sha": "6782fb2fcbb8b8e351c2c06af5b17f7b1bee0122",
+            "date": "2027-01-01T19:24:55Z",
+            "author": "Jerome Martinez",
+            "subject": "FLV: big video frames sent directly to their parser"
+          },
+          {
+            "sha": "e3d1908da16ac44a726e0ff01e641fce5c13b251",
+            "date": "2027-01-01T19:24:54Z",
+            "author": "Jerome Martinez",
+            "subject": "IVF: big frames sent directly to their parser"
+          },
+          {
+            "sha": "3449a5d0111082097e04be43c4872b5cd1b9a3ec",
+            "date": "2027-01-01T19:24:53Z",
+            "author": "Jerome Martinez",
+            "subject": "MXF: big frames sent directly to their parser"
+          },
+          {
+            "sha": "97e53b46f87b0068a7ac205a54d6b4fcf996cd29",
+            "date": "2027-01-01T19:24:52Z",
+            "author": "Jerome Martinez",
+            "subject": "AVI: big frames sent directly to their parser"
+          },
+          {
+            "sha": "91fd822b45e2a26f67dc8e01a31adae6df97ba45",
+            "date": "2027-01-01T19:24:51Z",
+            "author": "Jerome Martinez",
+            "subject": "RIFF: padding byte of a big chunk or list tested at its end"
+          },
+          {
+            "sha": "4651ccf2ed71f9220488f81776736b0e1ae871fa",
+            "date": "2027-01-01T19:24:50Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-4: big samples sent directly to their parser"
+          },
+          {
+            "sha": "c3ea334c7f2cac0677a8296586c0d0d196a9c2f9",
+            "date": "2027-01-01T19:24:49Z",
+            "author": "Jerome Martinez",
+            "subject": "Matroska: big frames sent directly to their parser"
+          },
+          {
+            "sha": "a6ef53353b9cccf6643be54c8082aaba8c5a9ed8",
+            "date": "2027-01-01T19:24:48Z",
+            "author": "Jerome Martinez",
+            "subject": "PCM, SMPTE ST 337, DTS: blocks parsed in parts"
+          },
+          {
+            "sha": "d27e8359a58244d2b52df011c298e0f4185aa1ba",
+            "date": "2027-01-01T19:24:47Z",
+            "author": "Jerome Martinez",
+            "subject": "Auro-3D: detection without a copy of the samples"
+          },
+          {
+            "sha": "376091e5a12c626e9557fa27900ff8bfb8f6c3e5",
+            "date": "2027-01-01T19:24:46Z",
+            "author": "Jerome Martinez",
+            "subject": "DV: packets parsed in parts"
+          },
+          {
+            "sha": "64974ac7ad9917b2a01ce9f320a8fa39a3799047",
+            "date": "2027-01-01T19:24:45Z",
+            "author": "Jerome Martinez",
+            "subject": "PNG: image data not loaded in memory"
+          },
+          {
+            "sha": "4c7f9de68b7166da819284d84f97607b92fe803d",
+            "date": "2027-01-01T19:24:44Z",
+            "author": "Jerome Martinez",
+            "subject": "Dirac: packets and raw streams parsed in parts"
+          },
+          {
+            "sha": "75414d6f1023d2245e11f369380bc8dea6036c42",
+            "date": "2027-01-01T19:24:43Z",
+            "author": "Jerome Martinez",
+            "subject": "APV, AV2: packets and raw streams parsed in parts"
+          },
+          {
+            "sha": "48d37b4b8f7cf46f9d0aa631a098e9cb647b1357",
+            "date": "2027-01-01T19:24:42Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-4 Visual, H.263, VC-1, AVS3: packets parsed in parts"
+          },
+          {
+            "sha": "2c8b4319b385948cdba3cf5f5766916adaf05b2d",
+            "date": "2027-01-01T19:24:41Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG Video: packets and raw streams parsed in parts"
+          },
+          {
+            "sha": "2186bdaf54299fb7f72e11ef61ac47ffa54cd2d8",
+            "date": "2027-01-01T19:24:40Z",
+            "author": "Jerome Martinez",
+            "subject": "JPEG XL: packets parsed in parts"
+          },
+          {
+            "sha": "b19036fb634d8b994a71e0a824287715a7a5a8f4",
+            "date": "2027-01-01T19:24:39Z",
+            "author": "Jerome Martinez",
+            "subject": "EXR: image data not loaded in memory"
+          },
+          {
+            "sha": "7b1352af32602645ec799c58839410057418adf3",
+            "date": "2027-01-01T19:24:38Z",
+            "author": "Jerome Martinez",
+            "subject": "JPEG 2000: first codestream parsed in parts"
+          },
+          {
+            "sha": "ee3428a27794ebf2a2d6e59b75b9f16bbfdb9540",
+            "date": "2027-01-01T19:24:37Z",
+            "author": "Jerome Martinez",
+            "subject": "JPEG, JPEG 2000: stream size if the size of the file is known only at its end"
+          },
+          {
+            "sha": "5070515ae5590ec26e4cfcdaf96ca91cbc15e9ee",
+            "date": "2027-01-01T19:24:36Z",
+            "author": "Jerome Martinez",
+            "subject": "JPEG, JPEG 2000: packets parsed in parts"
+          },
+          {
+            "sha": "04a911104b32ca2bdda050930ef7a9eb831b91a4",
+            "date": "2027-01-01T19:24:35Z",
+            "author": "Jerome Martinez",
+            "subject": "CineForm: packets parsed in parts"
+          },
+          {
+            "sha": "64f96c1d854fd106188c934dd947e90dbdd731d4",
+            "date": "2027-01-01T19:24:34Z",
+            "author": "Jerome Martinez",
+            "subject": "VC-3: packets parsed in parts"
+          },
+          {
+            "sha": "f60a674b165307bc570bb7a64f5871ff04ac1f2c",
+            "date": "2027-01-01T19:24:33Z",
+            "author": "Jerome Martinez",
+            "subject": "ProRes: packets parsed in parts"
+          },
+          {
+            "sha": "1e8bc2e7960fe0880dab06da3c6b1247b1db72ef",
+            "date": "2027-01-01T19:24:32Z",
+            "author": "Jerome Martinez",
+            "subject": "VP8, VP9, HuffYUV, Lagarith, Fraps, AIC, Canopus: packets parsed in parts"
+          },
+          {
+            "sha": "7ce7d61cfbc60e727c316035426b91d7350c5a46",
+            "date": "2027-01-01T19:24:31Z",
+            "author": "Jerome Martinez",
+            "subject": "AV1: packets parsed in parts"
+          },
+          {
+            "sha": "26f5409ef6f0058f9a4896f19f79c660a1c88dad",
+            "date": "2027-01-01T19:24:30Z",
+            "author": "Jerome Martinez",
+            "subject": "AVC, HEVC, VVC: packets parsed in parts"
+          },
+          {
+            "sha": "0594d56599d748e3450a85ab9a2764c6070140cc",
+            "date": "2027-01-01T19:24:29Z",
+            "author": "Jerome Martinez",
+            "subject": "RealMedia: data chunk not loaded in memory"
+          },
+          {
+            "sha": "438847731577f8776b17352855afe0746b0885fd",
+            "date": "2027-01-01T19:24:28Z",
+            "author": "Jerome Martinez",
+            "subject": "NUT: frames without a parser not loaded in memory"
+          },
+          {
+            "sha": "f5556c74c3f4032ad30e4adf6068c80f4932b9ff",
+            "date": "2027-01-01T19:24:27Z",
+            "author": "Jerome Martinez",
+            "subject": "Parsers: input data sent directly to the sub-parser in progress"
+          },
+          {
+            "sha": "a71241ebc5a6e3c9c07e8e5710dd888828d0cdee",
+            "date": "2027-01-01T19:24:26Z",
+            "author": "Jerome Martinez",
+            "subject": "Parsers: size of an element after a level added before its header"
+          },
+          {
+            "sha": "e915d75d2c6c81d260c43196eb58af636f41c8e1",
+            "date": "2027-01-01T19:24:25Z",
+            "author": "Jerome Martinez",
+            "subject": "JPEG, JPEG 2000: faster search of the end of the image data"
+          },
+          {
+            "sha": "990222a09565238678837b85b902226c14b0dc41",
+            "date": "2027-01-01T19:24:24Z",
+            "author": "Jerome Martinez",
+            "subject": "AVC: buffer of the duplication allocated only if used"
+          },
+          {
+            "sha": "7940036993f4ad25a7ea941c46d679800aebe81f",
+            "date": "2027-01-01T19:24:23Z",
+            "author": "Jerome Martinez",
+            "subject": "MXF, MPEG-4: AVC-Intra frame not copied if there is no demux"
+          },
+          {
+            "sha": "f6db0fe8312235d7caa804081fdf25d2b595074e",
+            "date": "2027-01-01T19:24:22Z",
+            "author": "Jerome Martinez",
+            "subject": "Parsers: no data kept by a finished sub-parser"
+          },
+          {
+            "sha": "8921d5873352c5aa923a6f2388dbb285c8861993",
+            "date": "2027-01-01T19:24:21Z",
+            "author": "Jerome Martinez",
+            "subject": "JPEG 2000: buffer reserved once with the needed size"
+          },
+          {
+            "sha": "215b8c79813ad6e9568ccc66c25915358a385578",
+            "date": "2027-01-01T19:24:20Z",
+            "author": "Jerome Martinez",
+            "subject": "Parsers: buffer reserved once with the needed size"
+          },
+          {
+            "sha": "c7fd3b7cd10e8a6d45c4cf1a84b7c2d5562b40d9",
+            "date": "2027-01-01T19:24:19Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-TS: memory allocated only for the PIDs in use"
+          },
+          {
+            "sha": "6f85dd413741ae5a2f63150af06f8dc12049cdf6",
+            "date": "2027-01-01T19:24:18Z",
+            "author": "Jerome Martinez",
+            "subject": "GIF: image data not loaded in memory"
+          },
+          {
+            "sha": "7385b736f7ca7aa896af3f55cd7c4bd1b3b340a9",
+            "date": "2027-01-01T19:24:17Z",
+            "author": "Jerome Martinez",
+            "subject": "MPEG-PS: frame count of a stream not given to the parser of another stream"
+          },
+          {
+            "sha": "1facf5f0b986d9c6ea99670f780469602b814f9b",
+            "date": "2027-01-01T19:24:16Z",
+            "author": "Jerome Martinez",
+            "subject": "Matroska, MPEG-4, AVI: truncated file detected if the size of the input is known only at its end"
+          },
+          {
+            "sha": "6dc1a70b02bdb756e6d088281ef80c1e12c6dc4e",
+            "date": "2027-01-01T19:24:15Z",
+            "author": "Jerome Martinez",
+            "subject": "Input without seek: jumps requested by a parser no longer ignored"
+          },
+          {
+            "sha": "0a868639311103c134916ae128bdf9cf1242e81b",
+            "date": "2027-01-01T19:24:14Z",
+            "author": "Jerome Martinez",
+            "subject": "AVI: bytes after a chunk read at the right offset if only a part of the file is read"
+          },
+          {
+            "sha": "645836fed03159ca5342ec58e3e03274ed81c0a2",
+            "date": "2027-01-01T18:33:46Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3346 from JeromeMartinez/CompareTools"
+          },
+          {
+            "sha": "74d2e56c997375021c5af5ceadd8211de406d698",
+            "date": "2027-01-01T18:33:31Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3345 from JeromeMartinez/Detection_Extensions_Mime"
+          },
+          {
+            "sha": "fecf62406767ccf8a52cbdb732e129a82106a44c",
+            "date": "2027-01-01T18:33:17Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3344 from JeromeMartinez/CodecID_MoreFormats"
+          },
+          {
+            "sha": "ad0a8fdafd09cb75c3b9a8bcf2b88a916312fb30",
+            "date": "2027-01-01T18:33:03Z",
+            "author": "J\u00e9r\u00f4me Martinez",
+            "subject": "Merge pull request #3343 from JeromeMartinez/Companies_OneTable"
+          },
+          {
+            "sha": "7fcc205e21b73ee5d0812d968c24151d9357ddc4",
+            "date": "2027-01-01T15:56:34Z",
+            "author": "Jerome Martinez",
+            "subject": "XMP: root element of the first versions or with another prefix"
+          },
+          {
+            "sha": "4286a583183f2068fc9e684582554aff1e0b7371",
+            "date": "2027-01-01T15:56:33Z",
+            "author": "Jerome Martinez",
+            "subject": "GZip: comment"
+          },
+          {
+            "sha": "945910b860352e7abe9888e006b12563d75cacd1",
+            "date": "2027-01-01T15:56:32Z",
+            "author": "Jerome Martinez",
+            "subject": "Config: Internet media type of DPX, TTML and WebVTT"
+          },
+          {
+            "sha": "6f1ffd57539024d9df71ceeaca66a60a8471117d",
+            "date": "2027-01-01T15:56:31Z",
+            "author": "Jerome Martinez",
+            "subject": "ID3v2: pictures with a description in UTF-16"
+          },
+          {
+            "sha": "52a0c881bff34213fde844b0a61709e3bc652cd7",
+            "date": "2027-01-01T15:56:30Z",
+            "author": "Jerome Martinez",
+            "subject": "SDP: no detection with a few bytes at the end of the file"
+          },
+          {
+            "sha": "558043cd8881200d344adb357336d8c6146879bc",
+            "date": "2027-01-01T15:56:29Z",
+            "author": "Jerome Martinez",
+            "subject": "Config: more Internet media types"
+          },
+          {
+            "sha": "45f5d1b952d4b052c495026aee213b9d762c5519",
+            "date": "2027-01-01T15:56:28Z",
+            "author": "Jerome Martinez",
+            "subject": "Config: more file name extensions"
+          },
+          {
+            "sha": "3d988f8914d36c8c3c186573992f75e56fb64442",
+            "date": "2027-01-01T15:56:27Z",
+            "author": "Jerome Martinez",
+            "subject": "RAR: detect the RAR 5.0 files"
+          }
+        ],
+        "MediaArea/ZenLib": [],
+        "FFmpeg/FFmpeg": [
+          {
+            "sha": "27540abbd6681f3ba95daeaf0f4d0a883d01601b",
+            "date": "2027-01-02T12:35:02Z",
+            "author": "Niklas Haas",
+            "subject": "avutil/intreadwrite: don't shadow `d` variable"
+          },
+          {
+            "sha": "5bdbb870b6d46964dec553b0960634cf255d1323",
+            "date": "2027-01-02T12:35:02Z",
+            "author": "Niklas Haas",
+            "subject": "avutil/intreadwrite: avoid AV_WN24 double-eval"
+          },
+          {
+            "sha": "a6e01f1f65322b37b3c0f8c02a95f22eeae34a6c",
+            "date": "2027-01-02T12:30:32Z",
+            "author": "Don",
+            "subject": "avfilter/vf_histogram: scroll active output planes and clear incoming columns"
+          },
+          {
+            "sha": "e3a4d4200eda1511dd597b8a46730fdd3756b5af",
+            "date": "2027-01-02T12:30:32Z",
+            "author": "Don",
+            "subject": "avfilter/vf_histogram: map envelope color channels to GBR plane order"
+          },
+          {
+            "sha": "9e861acecb2ef2353f529ab58c8766edffe68d5c",
+            "date": "2027-01-02T12:29:54Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/h264: test the picture timing SEI with frame threads"
+          },
+          {
+            "sha": "cc12be990b0bd1d66818c1426c64b06d8c49706f",
+            "date": "2027-01-02T12:29:54Z",
+            "author": "marcos ashton",
+            "subject": "avcodec/h264_slice: copy the picture timing SEI between frame threads"
+          },
+          {
+            "sha": "846b7851984ee8eb9da24e0e0326f84877f2c088",
+            "date": "2027-01-02T12:29:54Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/h264: test the interlaced flag with frame threads"
+          },
+          {
+            "sha": "5a9b6b612d4cec557de5639a44bd73952523fb72",
+            "date": "2027-01-02T12:29:54Z",
+            "author": "marcos ashton",
+            "subject": "avcodec/h264_slice: copy prev_interlaced_frame between frame threads"
+          },
+          {
+            "sha": "29acd3f994bd90c00849b2873f6749cfdd362321",
+            "date": "2027-01-02T12:29:33Z",
+            "author": "marcos ashton",
+            "subject": "tests/fate/filter-video: limit the threads of the waveform and xfade tests"
+          },
+          {
+            "sha": "cafb25c238a581397b7f15a0509b15331fa868ae",
+            "date": "2027-01-02T12:29:13Z",
+            "author": "Don",
+            "subject": "fftools/sync_queue: use packet DTS to decide when a stream can finish"
+          },
+          {
+            "sha": "8b6fdcf7afac01912c775053f47be29adb19cc47",
+            "date": "2027-01-02T12:28:56Z",
+            "author": "Zekai Ye",
+            "subject": "fftools/ffmpeg_sched: preserve EOF in full pre-mux queues"
+          },
+          {
+            "sha": "d4f93a3bbfccf010dab25cab587bdc090a57853d",
+            "date": "2027-01-02T07:20:49Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/movenc: write one sample description in AVIF"
+          },
+          {
+            "sha": "ae8d4fa7a67f3bbddadd35d1b4318024f8036432",
+            "date": "2027-01-02T07:20:49Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/av1_parser, av1dec: reset chroma siting on unknown position"
+          },
+          {
+            "sha": "d30006aaba5cbf1e05ebf0228e034cf9f185f9be",
+            "date": "2027-01-02T07:20:49Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/movenc: write AVIF colr from the AV1 sequence header"
+          },
+          {
+            "sha": "7e39968309dffe4a3fa2ad177c6342d4a36829dc",
+            "date": "2027-01-02T07:20:49Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avformat/av1: share CBS sequence header parsing with the av1C writer"
+          },
+          {
+            "sha": "03a725b4ee1d1936ac06df35900512d02a081ff7",
+            "date": "2027-01-02T07:20:49Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/cbs_av1: remove the OBU type switches"
+          },
+          {
+            "sha": "189a8a404bfe769904303fb950b077ecf00c3d19",
+            "date": "2027-01-02T06:05:55Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/h264: use the chroma stride for 4:4:4 chroma planes"
+          },
+          {
+            "sha": "5d87cf8ad527b60db8af20425d7ae085cc5ccd53",
+            "date": "2027-01-02T06:05:55Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/svq3: support negative strides"
+          },
+          {
+            "sha": "9455ead38c6492ec87209e59f350e986419725af",
+            "date": "2027-01-02T06:05:55Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/h264: support negative strides"
+          },
+          {
+            "sha": "9a7e809bd1d92da9f1b44d25512f1cab54f85e86",
+            "date": "2027-01-02T06:05:55Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/rv34: fix the B-frame buffer with negative strides"
+          },
+          {
+            "sha": "323bfe095f421804d7fccd43cfc8c7496a92d9e2",
+            "date": "2027-01-02T06:05:55Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/simple_idct: keep the stride signed when dividing by the pixel size"
+          },
+          {
+            "sha": "5b584b8479de8cf7b88026b31ec14a1241ded539",
+            "date": "2027-01-02T06:05:55Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/mpegvideo, vc1: avoid left-shifting negative strides"
+          },
+          {
+            "sha": "8f78914695f4c06ba1c1a817079a012b46d83e07",
+            "date": "2027-01-02T06:05:55Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/mpegvideo: fix scratch buffers with negative strides"
+          },
+          {
+            "sha": "483ff23a6e4ae20cea450994f62a01dbb05790c9",
+            "date": "2027-01-02T02:14:56Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/sbcdec: set the sample rate"
+          },
+          {
+            "sha": "3c59d025cb04439929532047b5d8b553ec74e368",
+            "date": "2027-01-02T02:14:56Z",
+            "author": "Baptiste Coudurier",
+            "subject": "tests/fate/sbc: test mSBC"
+          },
+          {
+            "sha": "af0eb346b33e5218ecb891224aa12c8ab8e81287",
+            "date": "2027-01-02T02:14:56Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/sbcdec: read each sample at once"
+          },
+          {
+            "sha": "344396461fac1edbf61e2f2fd3e47db401d4492c",
+            "date": "2027-01-02T02:14:56Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/sbcdec: decode with full precision"
+          },
+          {
+            "sha": "eab5c0f3beaf2a89fc596ccdd88b97744a0b4d1f",
+            "date": "2027-01-02T02:14:56Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/sbcdec: reset the synthesis history"
+          },
+          {
+            "sha": "6bcbde2dcbd2ae5ac227b2f42a08dd4ddaf349d2",
+            "date": "2027-01-02T02:14:30Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/g726: reset the predictor on flush"
+          },
+          {
+            "sha": "3d1eaf94c779b0cb38f7bd92764625e4050b4b9b",
+            "date": "2027-01-02T02:14:30Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/g726: encode the upper 14 bits of the samples"
+          },
+          {
+            "sha": "d1287a3052525565674f8e47acd309c049bd6844",
+            "date": "2027-01-02T02:14:30Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/g726: clip the decoded samples to 14 bits"
+          },
+          {
+            "sha": "99186ab5379e2b1e96e967b1451777c845be8dd4",
+            "date": "2027-01-02T02:14:30Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/g726: fix scale factor rounding"
+          },
+          {
+            "sha": "53b2c4e24755a484f90811f75cdb41d1577fbc54",
+            "date": "2027-01-02T02:14:30Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/g726: wrap zero predictor coefficients and fix 40 kbit/s quantization"
+          },
+          {
+            "sha": "82e339a69497b62350e8e9439838c58f6cd44522",
+            "date": "2027-01-02T02:14:30Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/g726: wrap the predictor to 16 bits"
+          },
+          {
+            "sha": "5b9943648aa7bf4717e362f54eb8d60923492db0",
+            "date": "2027-01-01T22:38:20Z",
+            "author": "jinbo",
+            "subject": "swscale/loongarch: fix the UYVY chroma tail"
+          },
+          {
+            "sha": "03292c8e0ad9974e7327bbe924ac43ad5f3a2cfc",
+            "date": "2027-01-01T21:58:37Z",
+            "author": "Kacper Michaj\u0142ow",
+            "subject": "tests/fate/mpegts: test the start of a raw stream without seek back"
+          },
+          {
+            "sha": "6709bdfb5b941da45c3e3abd99196f7d0616ad54",
+            "date": "2027-01-01T21:58:37Z",
+            "author": "Kacper Michaj\u0142ow",
+            "subject": "avformat/mpegts: fix the start time of a raw stream without seek back"
+          },
+          {
+            "sha": "b24e93176f9d91f55a61decbc25a132c6a012dd3",
+            "date": "2027-01-01T21:58:37Z",
+            "author": "Kacper Michaj\u0142ow",
+            "subject": "tests/fate/mpegts: test a raw stream with a PCR discontinuity"
+          },
+          {
+            "sha": "af9a7ed76e36c2ba9588c72fd5d4c22f1e03ac6b",
+            "date": "2027-01-01T21:58:37Z",
+            "author": "Kacper Michaj\u0142ow",
+            "subject": "tests/fate/mpegts: test a raw stream with a PCR PID change"
+          },
+          {
+            "sha": "ac8fb547cb9b7c87c80b5bdc8e01c3e6ce793471",
+            "date": "2027-01-01T21:58:37Z",
+            "author": "Kacper Michaj\u0142ow",
+            "subject": "tests/fate/mpegts: test read a raw stream from a pipe"
+          },
+          {
+            "sha": "1df79c3ff653c6fcdea26baec5eb1e0b94288d8b",
+            "date": "2027-01-01T21:58:37Z",
+            "author": "Kacper Michaj\u0142ow",
+            "subject": "tests/fate/mpegts: drop -strict strict from the parameter set tests"
+          },
+          {
+            "sha": "ae92ba1fcde23ec55097ca2a7daff732e0e04755",
+            "date": "2027-01-01T21:58:37Z",
+            "author": "Kacper Michaj\u0142ow",
+            "subject": "tests/fate/mpegts: test the tables with stream_remux"
+          },
+          {
+            "sha": "df2575e333d5d4bbf67fc58094fbe0aa9600ce36",
+            "date": "2027-01-01T21:58:37Z",
+            "author": "Kacper Michaj\u0142ow",
+            "subject": "tests/fate/mpegts: test the PCR with stream_remux"
+          },
+          {
+            "sha": "11f6a2199c69e85fb75e98bfe12bb4a355c5668f",
+            "date": "2027-01-01T21:58:37Z",
+            "author": "Kacper Michaj\u0142ow",
+            "subject": "avformat/mpegts: look for the PCRs of a raw stream from its start"
+          },
+          {
+            "sha": "8283f1cbc99eeaa98312491030a3dd6f697e0bfb",
+            "date": "2027-01-01T21:03:23Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "fate: add missing entries to .gitignore files"
+          },
+          {
+            "sha": "111835349844ce952cdad848778ca2aa6ff07489",
+            "date": "2027-01-01T21:03:23Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "fate: use probe for mov-sidx-open-duration"
+          },
+          {
+            "sha": "171a102320de7cdafece1f7d3cce74be11ca2a87",
+            "date": "2027-01-01T21:03:23Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "fate: use probe for the ogg theora chained tests"
+          },
+          {
+            "sha": "779d7675a0ce2af26fdf3b93f39845d190b3ce3a",
+            "date": "2027-01-01T21:03:23Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "fate: use probe with one thread for fate-mov-zombie"
+          },
+          {
+            "sha": "7c25c32aa5579d5f89d987e4c65ee3e33b6e8855",
+            "date": "2027-01-01T21:03:23Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "fate: use probe in fate-aac-seek-preroll-* tests"
+          },
+          {
+            "sha": "4bbbcaaf972ba8f3d07110ef6a4825707102c115",
+            "date": "2027-01-01T21:03:23Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "fate: use probe for the remaining compatible ffprobe calls"
+          },
+          {
+            "sha": "4862cae0ee761e13e2758e5ac1db294503257698",
+            "date": "2027-01-01T21:03:23Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "fate: use probe for bitexact only ffprobe invocations"
+          },
+          {
+            "sha": "46b42e22fcbb9c2f2baf89de6369c79d821c9235",
+            "date": "2027-01-01T21:03:23Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "fate: use probe in other probe functions"
+          },
+          {
+            "sha": "0dd64a22972f454029a9f16c3520fef9df5a6d50",
+            "date": "2027-01-01T21:03:23Z",
+            "author": "Cl\u00e9ment B\u0153sch",
+            "subject": "fate: fix fate-hls-sched-extaudio with THREADS=random"
+          },
+          {
+            "sha": "758e23f6a57af650b5d6787aaa6a61edf1c1e9ef",
+            "date": "2027-01-01T20:44:16Z",
+            "author": "Baptiste Coudurier",
+            "subject": "fftools/ffmpeg_dec: account for rounding on both audio clocks"
+          },
+          {
+            "sha": "1e7434c9566d4a37e42cb622c597b9645c062322",
+            "date": "2027-01-01T20:44:16Z",
+            "author": "Baptiste Coudurier",
+            "subject": "avcodec/decode: time each frame of a packet decoded in several calls"
+          },
+          {
+            "sha": "54154c8c5035a991109e862a69b685acfab27a0f",
+            "date": "2027-01-01T20:44:16Z",
+            "author": "Baptiste Coudurier",
+            "subject": "fftools/ffmpeg_dec: keep the frames of an audio packet contiguous"
+          },
+          {
+            "sha": "ab38b595415463d812f1db885cbd5b1e1c4a7ff6",
+            "date": "2027-01-01T19:47:51Z",
+            "author": "luoye-cpu",
+            "subject": "avformat/matroskaenc: use the App5 payload size bound"
+          },
+          {
+            "sha": "10fb7459b2d2a127c2d5af6df16b8fa1ae755fd8",
+            "date": "2027-01-01T19:47:51Z",
+            "author": "luoye-cpu",
+            "subject": "avutil/hdr_dynamic_metadata: bound the parsed SMPTE 2094-50 App5 payload"
+          },
+          {
+            "sha": "0fb0db883b5cf34e202d1ada0c11fd45ff9b8976",
+            "date": "2027-01-01T19:47:51Z",
+            "author": "luoye-cpu",
+            "subject": "avcodec/hevcdec: preserve App5 metadata across frame threading"
+          },
+          {
+            "sha": "60f545586edfc23b84aa91b1aeeaee56588ba2e4",
+            "date": "2027-01-01T19:47:51Z",
+            "author": "luoye-cpu",
+            "subject": "avfilter/f_sidedata: add DYNAMIC_HDR_SMPTE_2094_APP5"
+          },
+          {
+            "sha": "06466b96c33370bf009d6e2d36ade5caed8c76cf",
+            "date": "2027-01-01T19:45:42Z",
+            "author": "Ronald S. Bultje",
+            "subject": "avcodec/vp9block: reconstruct whole chroma loopfilter units at edges"
+          },
+          {
+            "sha": "9394096ec4ae26bded0abac7a1f8daca3ae478d3",
+            "date": "2027-01-01T16:14:24Z",
+            "author": "Zhao Zhili",
+            "subject": "tests/api: run the three parser tests in one executable"
+          },
+          {
+            "sha": "941a65eb77592637bc07e2e5fe5e77d32c5ff2d8",
+            "date": "2027-01-01T16:12:46Z",
+            "author": "Zhao Zhili",
+            "subject": "avformat/tests: run both id3v2 tests in one executable"
+          },
+          {
+            "sha": "93e859ef0a8bcb08d906c0aece1879a8d1fb8d42",
+            "date": "2027-01-01T16:11:55Z",
+            "author": "Zhao Zhili",
+            "subject": "avfilter/tests: convert amix and tmedian into API tests"
+          },
+          {
+            "sha": "dcf6da393ffd136f7da7949951281092977a2489",
+            "date": "2027-01-01T16:11:08Z",
+            "author": "Zhao Zhili",
+            "subject": "avcodec/tests/snowenc: use the library for the wavelet transforms"
+          },
+          {
+            "sha": "cd258e117245dfc9e526d4ca257c0d5d902fac41",
+            "date": "2027-01-01T16:10:02Z",
+            "author": "EntropyRoot",
+            "subject": "avfilter/vf_v360: distinguish front and back in fisheye and ball inputs"
+          },
+          {
+            "sha": "58b8741f284b55044cdf5bb189559ac654e7d1ab",
+            "date": "2027-01-01T16:10:02Z",
+            "author": "EntropyRoot",
+            "subject": "avfilter/vf_v360: limit the hequirect input mask to 180 degrees"
+          },
+          {
+            "sha": "b0ccaaa76d955cb2ad5bbe0d1056b6de10da998b",
+            "date": "2027-01-01T16:10:02Z",
+            "author": "EntropyRoot",
+            "subject": "avfilter/vf_v360: mask points outside the equisolid output disk"
+          },
+          {
+            "sha": "0514b2739b5851a53c6b79e85b71d763aab10ac1",
+            "date": "2027-01-01T16:10:02Z",
+            "author": "EntropyRoot",
+            "subject": "avfilter/vf_v360: map the optical axis to the input center"
+          },
+          {
+            "sha": "8b253c8cebaa6969ee536d169e10c5aed55232ac",
+            "date": "2027-01-01T16:10:02Z",
+            "author": "Michael Niedermayer",
+            "subject": "avfilter/vf_v360: mask zero-length remap directions"
+          },
+          {
+            "sha": "db68c88032cd4a6f046421e648edac3433d4f9ce",
+            "date": "2027-01-01T16:07:37Z",
+            "author": "Don",
+            "subject": "swscale/swscale_unscaled: keep ARGB/ABGR to RGB conversion inside the slice"
+          },
+          {
+            "sha": "75bdae9fcfc17775c7421b023c5461e9935c555c",
+            "date": "2027-01-01T16:07:37Z",
+            "author": "Don",
+            "subject": "swscale/rgb2rgb: use unaligned reads and writes in C and x86 scalar paths"
+          },
+          {
+            "sha": "8a9ab7864240aa1fdc72371b59ec6ac0d1d2ce70",
+            "date": "2027-01-01T16:07:15Z",
+            "author": "Don",
+            "subject": "tests/fate/ffmpeg: add tests for bounded buffering across fps gaps"
+          },
+          {
+            "sha": "0df677ce75b4c56246e1d0712f89d966e0dd7d33",
+            "date": "2027-01-01T16:07:15Z",
+            "author": "Don",
+            "subject": "fftools/ffmpeg_sched: do not drain filter inputs when none are requested"
+          },
+          {
+            "sha": "9d5ff0b471b4573545b83e3ca8b80842c76a7dfa",
+            "date": "2027-01-01T16:07:15Z",
+            "author": "Don",
+            "subject": "fftools/ffmpeg_sched: propagate unchoking through filtergraph outputs"
+          },
+          {
+            "sha": "526f8292c6a6f68df4b9ac7a2e3b1fb0d479b16d",
+            "date": "2027-01-01T16:06:56Z",
+            "author": "Don",
+            "subject": "avcodec/libsvtav1: use ff_get_encode_buffer() for output packets"
+          },
+          {
+            "sha": "84d8d63c59008cdfef6818400658d259e022bb6e",
+            "date": "2027-01-01T16:06:40Z",
+            "author": "Don",
+            "subject": "avfilter/vf_histogram: use matching plane linesize when drawing envelope"
+          }
+        ],
+        "quietvoid/dovi_tool": []
+      },
+      "ai_model": "claude-opus-5-6",
+      "ai_effort": "medium",
+      "summary_md": "# DV-Analyzer Nightly: 2027-01-02\n\n**Image:** `xbmc4lyfe/dv-analyzer:2027-01-02-nightly`\n**Previous nightly:** 2027-01-01\n\nThis build picks up upstream changes in **MediaInfoLib** (100 commits) and **FFmpeg/ffprobe** (77 commits). All other components are unchanged.\n\n> The supplied commit lists for MediaInfoLib and FFmpeg are shorter than their stated totals, so this summary covers only the listed commits.\n\n## HDR and Dolby Vision-adjacent highlights\n- **SMPTE 2094-50 App5 metadata (FFmpeg):**\n  - Added `DYNAMIC_HDR_SMPTE_2094_APP5` to the `f_sidedata` filter\n  - Preserved App5 metadata across HEVC frame threading\n  - Bounded the parsed payload size, with the Matroska muxer using the same bound\n- **dovi_tool:** no changes\n\n## MediaInfoLib (26.12, `97e4d6dfc7c1`)\n\n**Parsing and memory use**\n- Large frames or samples are sent directly to their parsers for Matroska, MPEG-4, AVI, MXF, IVF, and FLV, as is JPEG 2000/JPEG XL box content\n- Packets or blocks are parsed in parts for MPEG-4 Visual, H.263, VC-1, AVS3, APV, AV2, Dirac, DV, PCM, SMPTE ST 337, and DTS\n- PNG and WebP image data is no longer loaded in memory\n- AVC/HEVC/VVC slices (raw streams and MPEG-TS) and AV1 raw stream frame content are no longer kept in memory\n\n**Containers**\n- **MPEG-TS:** fixed an out-of-bounds access caused by a wrong PID in a 3D Blu-ray playlist\n- **MPEG-4:**\n  - Fixes for fragment offsets and chunk numbering\n  - Aspect ratio handling when the matrix comes from a rounded display size\n  - Samples are parsed with their `mdat` on non-seekable input\n- **FLV:** fixes for synchronization and for the frame rate of streams with few frames\n- **AVI/RIFF:** handling of MPEG Audio in a PCM stream (SMPTE ST 337) and of padding bytes in big chunks\n\n**Codecs and detection**\n- **AVC/HEVC:** captions are handled when only the start of a slice is parsed\n- **AVC:** fixes for raw stream duplication and duplicated NAL units\n- **AVC, HEVC, MPEG Video, MPEG-4 Visual:** demux of frames from streams missing their start\n- **Dirac:** VC-2 streams are again reported with the format name Dirac\n- **JPEG 2000:** second field handling when a packet is parsed in parts\n- **AVS Video:** no access to the start code list after parsing ends\n- **aptX 100:** no longer detected on random content\n- **Auro-3D:** detection no longer copies samples\n- **Exif:** thumbnail handling with an empty GPS IFD at the same offset or a wrong offset\n\n**Build**\n- Bundled Brotli is now built in `SO_Compile.sh`\n\n## FFmpeg / ffprobe (`27540abbd668`)\n\n**Video codecs**\n- **H.264:** picture timing SEI and `prev_interlaced_frame` are copied between frame threads, and 4:4:4 chroma planes use the chroma stride\n- **Negative strides:** support or fixes across H.264, SVQ3, RV34, MPEG video, VC-1, and `simple_idct`\n- **AV1:** chroma siting is reset on unknown position, and OBU type switches were removed from CBS\n\n**Audio codecs**\n- **SBC decoder:** full-precision decoding, synthesis history reset, sample rate now set, and each sample read at once\n- **G.726:** fixes for predictor wrapping, 40 kbit/s quantization, scale factor rounding, clipping, and reset on flush; the encoder uses the upper 14 bits of samples\n\n**Formats**\n- **MPEG-TS:** PCR lookup and start time fixes for raw streams\n- **AVIF:** `colr` is written from the AV1 sequence header, with a single sample description\n- **AV1:** CBS sequence header parsing is shared with the `av1C` writer\n\n**Tools and filters**\n- **fftools:** fixes for EOF in full pre-mux queues, stream finish decisions based on packet DTS, audio clock rounding, and audio packet frame contiguity\n- **Decoding:** each frame is timed when a packet is decoded over several calls\n- **`vf_histogram`:** fixes for scrolling active output planes, clearing incoming columns, and GBR envelope color mapping\n\n**Platform, utilities, and tests**\n- Fixed the UYVY chroma tail in LoongArch swscale\n- Fixed `AV_WN24` double evaluation and a shadowed variable in `intreadwrite`\n- Expanded FATE coverage for H.264 frame threading, MPEG-TS, and mSBC, and moved many ffprobe tests to the `probe` helper\n\n## No new commits\n- DV-Analyzer\n- BDInfo (0.8.0.1)\n- MediaInfo (26.12)\n- ZenLib (0.4.42)\n- dovi_tool (`9752fa9`)"
+    },
+    {
       "build_date": "2027-01-01",
       "built_at": "2027-01-01T14:14:19Z",
       "cutoff_iso": "",
